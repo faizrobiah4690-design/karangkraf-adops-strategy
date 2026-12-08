@@ -1,0 +1,2559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Mohd Faiz bin Md Nordin">
+  <meta name="description" content="Post-interview forensic AdOps audit, regional competitor benchmark, and 2027 growth roadmap prepared by Mohd Faiz bin Md Nordin for Sinar Karangkraf Sdn. Bhd.">
+  <title>Karangkraf 2027 Strategic Audit &amp; Regional #1 Growth Plan | Mohd Faiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #F2EFE9;
+  --bg-elevated: #FFFFFF;
+  --bg-ink: #14171A;
+  --ink-primary: #111315;
+  --ink-secondary: #3E444D;
+  --ink-muted: #555C65;
+  --ink-on-dark: #FAF8F4;
+  --brand-crimson: #A81A1A;
+  --brand-crimson-soft: #FDF2F2;
+  --signal-emerald: #0F6E66;
+  --signal-emerald-soft: #EEF8F6;
+  --signal-amber: #9A4809;
+  --signal-amber-soft: #FEF6EE;
+  --border-hairline: rgba(17, 19, 21, 0.12);
+  --border-strong: rgba(17, 19, 21, 0.26);
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-subtle: 0 1px 3px rgba(17, 19, 21, 0.06);
+  --shadow-elevated: 0 10px 28px rgba(17, 19, 21, 0.08);
+  --ease-enter: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --container-max: 1240px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--brand-crimson);
+  color: var(--ink-on-dark);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-crimson);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header & Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: var(--bg-paper);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.header-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  text-decoration: none;
+  color: var(--ink-primary);
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background-color: var(--brand-crimson);
+  color: var(--ink-on-dark);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.brand-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.brand-subtitle {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.jump-select {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--ink-primary);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  min-height: 38px;
+  max-width: 240px;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 160ms var(--ease-enter), opacity 160ms var(--ease-enter);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--ink-primary);
+}
+
+.btn-primary {
+  background-color: var(--brand-crimson);
+  border-color: var(--brand-crimson);
+  color: var(--ink-on-dark);
+}
+
+.btn-primary:hover {
+  border-color: var(--ink-primary);
+}
+
+.btn-dark {
+  background-color: var(--bg-ink);
+  border-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+}
+
+.btn[aria-pressed="true"] {
+  background-color: var(--bg-ink);
+  border-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+}
+
+.progress-track {
+  height: 3px;
+  width: 100%;
+  background-color: var(--bg-surface);
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background-color: var(--brand-crimson);
+  transform-origin: left center;
+}
+
+/* Main Layout */
+.report-main {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 28px 24px 72px;
+}
+
+.slide-section {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.slide-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-header {
+  margin-bottom: 24px;
+  max-width: 78ch;
+}
+
+.section-kicker {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand-crimson);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--ink-primary);
+  min-width: 0;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.hero-title {
+  font-size: clamp(32px, 4.4vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+.section-lead {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0;
+  max-width: 70ch;
+}
+
+p {
+  margin: 0 0 12px;
+  max-width: 72ch;
+}
+
+/* Hero / Executive Brief */
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.meta-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.meta-cell {
+  background-color: var(--bg-surface);
+  border-left: 3px solid var(--brand-crimson);
+  padding: 12px 14px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.meta-label {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.meta-val {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin-top: 2px;
+}
+
+.kpi-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.kpi-box {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-top: 3px solid var(--ink-primary);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.kpi-box--accent {
+  border-top-color: var(--brand-crimson);
+}
+
+.kpi-box--emerald {
+  border-top-color: var(--signal-emerald);
+}
+
+.kpi-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+
+.kpi-figure {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink-primary);
+}
+
+.kpi-note {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  margin-top: 6px;
+}
+
+.disclosure-banner {
+  margin-top: 20px;
+  padding: 14px 18px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-left: 4px solid var(--ink-primary);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+/* Filter & Tab Controls */
+.control-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn[aria-pressed="true"],
+.tab-btn[aria-selected="true"] {
+  background-color: var(--brand-crimson);
+  border-color: var(--brand-crimson);
+  color: var(--ink-on-dark);
+}
+
+.tab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-hairline);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  min-height: 38px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Scorecard Grid */
+.audit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.audit-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.audit-card[hidden] {
+  display: none;
+}
+
+.audit-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.audit-grade {
+  flex-shrink: 0;
+  min-width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+}
+
+.grade-critical {
+  background-color: var(--brand-crimson-soft);
+  color: var(--brand-crimson);
+  border-color: var(--brand-crimson);
+}
+
+.grade-high {
+  background-color: var(--signal-amber-soft);
+  color: var(--signal-amber);
+  border-color: var(--signal-amber);
+}
+
+.grade-moat {
+  background-color: var(--signal-emerald-soft);
+  color: var(--signal-emerald);
+  border-color: var(--signal-emerald);
+}
+
+.audit-title {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.audit-status-line {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.audit-summary {
+  font-size: 15px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.audit-toggle {
+  align-self: flex-start;
+  background: transparent;
+  border: none;
+  padding: 4px 0;
+  color: var(--brand-crimson);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.audit-evidence {
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 12px;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+.audit-evidence ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.audit-evidence li {
+  margin-bottom: 6px;
+}
+
+/* Charts & Tables */
+.panel {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.chart-frame {
+  width: 100%;
+  overflow: visible;
+}
+
+.chart-frame svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+}
+
+th, td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--border-hairline);
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--bg-surface);
+  font-weight: 700;
+  color: var(--ink-primary);
+  white-space: nowrap;
+}
+
+.sort-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.row-karangkraf {
+  background-color: var(--brand-crimson-soft);
+  font-weight: 600;
+}
+
+.row-gold {
+  background-color: var(--signal-emerald-soft);
+}
+
+/* Candidate Bar, Capability Matrix, PRJ Grid & Closing Card */
+.candidate-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+.candidate-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.candidate-links a {
+  color: var(--brand-crimson);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.prj-card {
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--signal-emerald);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+.prj-card strong {
+  display: block;
+  color: var(--ink-primary);
+  margin-bottom: 4px;
+}
+
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.cap-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.cap-card--proven {
+  border-top: 4px solid var(--signal-emerald);
+}
+
+.cap-card--growth {
+  border-top: 4px solid var(--brand-crimson);
+}
+
+.cap-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.closing-card {
+  margin-top: 20px;
+  background-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+  border-radius: var(--radius-md);
+  padding: 24px 26px;
+}
+
+.closing-card h3 {
+  color: var(--ink-on-dark);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.closing-card p {
+  color: #E5E7EB;
+  max-width: 78ch;
+}
+
+.closing-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.closing-links a {
+  color: #FAF8F4;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Competitor & Strategy Layouts */
+.split-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 18px;
+}
+
+.pillar-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-top: 4px solid var(--brand-crimson);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.pillar-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.pillar-meta {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand-crimson);
+  margin-bottom: 10px;
+}
+
+.clean-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--ink-secondary);
+  font-size: 14px;
+}
+
+.clean-list li {
+  margin-bottom: 6px;
+}
+
+/* Simulator */
+.sim-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.slider-group {
+  margin-bottom: 16px;
+}
+
+.slider-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.slider-head label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.slider-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--brand-crimson);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sim-layout .kpi-figure {
+  font-size: clamp(20px, 1.9vw, 26px);
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--brand-crimson);
+  cursor: pointer;
+}
+
+.sim-print-summary {
+  display: none;
+}
+
+/* Architecture Interactive Map */
+.arch-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.arch-node-btn {
+  cursor: pointer;
+}
+
+.arch-node-btn:focus-visible rect {
+  stroke: var(--brand-crimson);
+  stroke-width: 3;
+}
+
+/* SQL Playbook */
+.code-box {
+  background-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+  padding: 18px;
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 13.5px;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+.code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* 30-60-90 Grid */
+.horizon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.horizon-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.horizon-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--brand-crimson);
+}
+
+.task-item {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-hairline);
+  font-size: 14px;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-item[hidden] {
+  display: none;
+}
+
+.task-owner {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-top: 4px;
+}
+
+/* Presentation Deck Mode */
+body.deck-mode {
+  background-color: var(--bg-surface);
+}
+
+body.deck-mode .report-main {
+  padding-top: 18px;
+  padding-bottom: 110px;
+}
+
+body.deck-mode.notes-open .report-main {
+  padding-bottom: 260px;
+}
+
+body.deck-mode .slide-section {
+  display: none;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 26px 30px;
+  box-shadow: var(--shadow-elevated);
+  min-height: 540px;
+}
+
+body.deck-mode .slide-section.is-active-slide {
+  display: block;
+}
+
+.deck-controls {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background-color: var(--bg-ink);
+  color: var(--ink-on-dark);
+  border-top: 1px solid var(--border-strong);
+  padding: 12px 24px;
+}
+
+body.deck-mode .deck-controls {
+  display: block;
+}
+
+.deck-controls-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.deck-status {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.presenter-notes-panel {
+  display: none;
+  max-width: var(--container-max);
+  margin: 14px auto 0;
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  border-left: 4px solid var(--brand-crimson);
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-elevated);
+}
+
+body.deck-mode.notes-open .presenter-notes-panel {
+  display: block;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+.site-footer {
+  border-top: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface);
+  padding: 24px;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+}
+
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .hero-grid,
+  .sim-layout,
+  .arch-grid,
+  .horizon-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .report-main {
+    padding: 18px 16px 64px;
+  }
+  .header-inner {
+    padding: 10px 16px;
+  }
+  .audit-grid,
+  .split-2,
+  .kpi-grid-4,
+  .prj-grid,
+  .capability-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .jump-select {
+    max-width: 100%;
+    width: 100%;
+  }
+  body.deck-mode .slide-section {
+    padding: 20px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Print / A4 PDF Export */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 12mm;
+  }
+  body, body.deck-mode {
+    background-color: #FFFFFF !important;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+  .site-header,
+  .deck-controls,
+  .presenter-notes-panel,
+  .filter-group,
+  .audit-toggle,
+  .sim-controls-col,
+  .no-print {
+    display: none !important;
+  }
+  .report-main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  body.deck-mode .slide-section,
+  .slide-section {
+    display: block !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-bottom: 1px solid #D1D5DB !important;
+    padding: 14pt 0 !important;
+    min-height: 0 !important;
+    page-break-inside: auto;
+  }
+  .audit-card,
+  .kpi-box,
+  .panel,
+  .pillar-card,
+  .horizon-card,
+  .prj-card,
+  .cap-card,
+  .closing-card,
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+  .closing-card {
+    background-color: #F9FAFB !important;
+    color: #111315 !important;
+    border: 1px solid #D1D5DB !important;
+  }
+  .closing-card h3,
+  .closing-card p,
+  .closing-links a {
+    color: #111315 !important;
+  }
+  .audit-card[hidden],
+  .task-item[hidden] {
+    display: block !important;
+  }
+  .audit-evidence {
+    display: block !important;
+  }
+  .sim-layout {
+    grid-template-columns: 1fr !important;
+  }
+  .sim-print-summary {
+    display: block !important;
+    margin-bottom: 12pt;
+    padding: 10pt;
+    border: 1px solid #D1D5DB;
+    background-color: #F9FAFB;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#sec-brief" class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>
+          <span class="brand-title">Karangkraf 2027 Strategic Dossier</span>
+          <span class="brand-subtitle">Prepared by Mohd Faiz bin Md Nordin &middot; For Sinar Karangkraf Sdn. Bhd.</span>
+        </span>
+      </a>
+
+      <div class="header-actions no-print">
+        <label for="jump-select" class="sr-only">Jump to section</label>
+        <select id="jump-select" class="jump-select">
+          <option value="sec-brief">1. Executive Brief</option>
+          <option value="sec-audit">2. 6-Pillar Forensic Audit</option>
+          <option value="sec-adstxt">3. Live ads.txt Benchmark</option>
+          <option value="sec-competitors">4. Regional Competitor Matrix</option>
+          <option value="sec-oss">5. Open-Source AdOps Blueprint</option>
+          <option value="sec-strategy">6. Five-Pillar #1 Strategy</option>
+          <option value="sec-simulator">7. Revenue &amp; Yield Simulator</option>
+          <option value="sec-arch">8. Unified Architecture Map</option>
+          <option value="sec-sql">9. Day-1 SQL Playbook</option>
+          <option value="sec-90day">10. 30-60-90 Day Action Plan</option>
+          <option value="sec-roadmap">11. 2027 Quarterly Roadmap</option>
+          <option value="sec-sources">12. Methodology &amp; Sources</option>
+        </select>
+        <button type="button" class="btn btn-dark" id="deck-mode-toggle" aria-pressed="false">Presentation Deck Mode</button>
+        <button type="button" class="btn" id="export-pdf-btn">Print View</button>
+        <a class="btn btn-primary" id="download-pdf-link" href="./Karangkraf-2027-Regional-No1-Strategy-Report.pdf" download="Karangkraf-2027-Regional-No1-Strategy-Report.pdf">Download A4 PDF</a>
+      </div>
+    </div>
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill" id="reading-progress"></div>
+    </div>
+  </header>
+
+  <main class="report-main">
+<!-- SECTION 1: EXECUTIVE BRIEF -->
+<section id="sec-brief" class="slide-section is-active-slide" data-slide-title="Executive Brief & Strategic Thesis" data-notes="Assalamualaikum Puan Saila and hiring team. Thank you for meeting me on 12 November in Shah Alam and reviewing my portfolio on 20 November. Because I did not bring a structured strategy presentation to the interview, I ran a live forensic audit across Karangkraf's ad stack, ads.txt files, B2B media kit, and regional peers. While I am newer to formal corporate media marketing, my clinical research audit background, HSEQ SOP discipline, SKM Level 3 credential, and working MarTech systems show how I will learn fast and deliver measurable Day-1 fixes." aria-labelledby="h-brief">
+  <div class="hero-grid">
+    <div>
+      <p class="section-kicker">Post-Interview Strategic Follow-Up Dossier</p>
+      <h1 id="h-brief" class="hero-title">Turning Karangkraf into Southeast Asia's Premier Data-Driven Media &amp; Commerce Network</h1>
+      <p class="section-lead">Prepared by <strong>Mohd Faiz bin Md Nordin</strong> for <strong>Puan Saila &amp; the Sinar Karangkraf Hiring Team</strong> following our <strong>12 November 2026</strong> interview in Shah Alam for the <strong>Executive (Data Analyst &amp; Digital Ad Operations)</strong> role.</p>
+      <div class="meta-strip">
+        <div class="meta-cell">
+          <span class="meta-label">Prepared By</span>
+          <span class="meta-val">Mohd Faiz bin Md Nordin</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Prepared For</span>
+          <span class="meta-val">Puan Saila &amp; Sinar Karangkraf Team</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Audit &amp; Compliance Anchor</span>
+          <span class="meta-val">Live 8 Dec 2026 Audit &middot; PDPA 2024/2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-grid-4">
+      <div class="kpi-box kpi-box--accent">
+        <span class="kpi-label">SPO Bloat Reduction Target</span>
+        <span class="kpi-figure tabular-nums">-85%</span>
+        <span class="kpi-note">Trim 7,854&ndash;9,877 ads.txt lines to &lt;400 curated direct paths</span>
+      </div>
+      <div class="kpi-box kpi-box--emerald">
+        <span class="kpi-label">Active Viewability Floor</span>
+        <span class="kpi-figure tabular-nums">52% &rarr; 72%</span>
+        <span class="kpi-note">Replace 17 cluttered article slots with 8 lazy-loaded high-impact units</span>
+      </div>
+      <div class="kpi-box">
+        <span class="kpi-label">Karangkraf ID Auth Share</span>
+        <span class="kpi-figure tabular-nums">18%</span>
+        <span class="kpi-note">Authenticated 1P PPID inventory across Sinar, Mall &amp; App</span>
+      </div>
+      <div class="kpi-box kpi-box--emerald">
+        <span class="kpi-label">Modeled Annual Uplift</span>
+        <span class="kpi-figure tabular-nums" id="hero-uplift-readout">RM 6.99M</span>
+        <span class="kpi-note">Live base-case projection (configurable in Simulator)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="disclosure-banner">
+    <strong>Evidence &amp; Modeling Disclosure:</strong> All technical diagnostics (HTTP statuses, <code>ads.txt</code> line counts, Prebid/GAM scripts, DOM slot counts, and broken assets) were directly observed on <strong>8 December 2026</strong>. Market stats cite MDA/MSA/MAA Q1 2026, Similarweb, and Malaysia PDPA Amendment Act 2024. Revenue figures in Section 7 are <strong>illustrative modeled scenarios</strong> calibrated to public traffic benchmarks, not internal Karangkraf financials.
+  </div>
+
+  <div class="candidate-bar">
+    <span><strong>Candidate Credentials:</strong> SKM Tahap 3 Operasi Pemasaran Digital (<em>Terampil</em>, Oct 2026) &middot; Google Marketing Analytics (<strong>99.37%</strong>) &middot; Clinical Research &amp; HSEQ Audit Background &middot; 6 Live MarTech Systems</span>
+    <span class="candidate-links">
+      <a href="https://faiz-martech-portfolio.pages.dev" target="_blank" rel="noopener noreferrer">MarTech Portfolio</a>
+      <a href="https://www.linkedin.com/in/mohd-faiz-md-nordin-896205283" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="tel:+60183904690">018-3904690</a>
+    </span>
+  </div>
+</section>
+
+<!-- SECTION 2: 6-PILLAR FORENSIC AUDIT SCORECARD -->
+<section id="sec-audit" class="slide-section" data-slide-title="6-Pillar Live Forensic Audit Scorecard" data-notes="Walk the panel through what was directly verified on 8 Dec 2026. Do not criticize editorial—praise the A- content moat (Sinar Harian, Grup Buku +15%, World #QuranHour, seeNI JV) and frame the D/F technical gaps as immediate, high-ROI AdOps wins we can fix inside 30 to 45 days." aria-labelledby="h-audit">
+  <div class="section-header">
+    <p class="section-kicker">Forensic Diagnostics (8 December 2026)</p>
+    <h2 id="h-audit" class="section-title">Six-Pillar Audit of Karangkraf's Digital &amp; AdOps Stack</h2>
+    <p class="section-lead">Filter by severity and expand any pillar to inspect verified URLs, script observations, revenue leakage, and Day-1 remediation steps.</p>
+  </div>
+
+  <div class="control-bar">
+    <div class="filter-group" role="group" aria-label="Filter audit pillars by severity">
+      <button type="button" class="filter-btn" data-audit-filter="all" aria-pressed="true">All Pillars (6)</button>
+      <button type="button" class="filter-btn" data-audit-filter="critical" aria-pressed="false">Critical Gaps (3)</button>
+      <button type="button" class="filter-btn" data-audit-filter="high" aria-pressed="false">High Priority (2)</button>
+      <button type="button" class="filter-btn" data-audit-filter="moat" aria-pressed="false">Core Moat (1)</button>
+    </div>
+  </div>
+
+  <div class="audit-grid">
+    <article class="audit-card" data-severity="critical">
+      <div class="audit-top">
+        <div>
+          <h3 class="audit-title">Programmatic Supply Path Hygiene</h3>
+          <div class="audit-status-line">CRITICAL &middot; Sinar Harian, Sinar Daily, SinarPlus</div>
+        </div>
+        <div class="audit-grade grade-critical" aria-label="Grade D plus">D+</div>
+      </div>
+      <p class="audit-summary">Severe <code>ads.txt</code> bloat (7,854 to 9,877 lines) with 17%&ndash;30% exact duplicate entries and ~80%+ reseller paths dilutes DSP bid density and CPMs.</p>
+      <button type="button" class="audit-toggle" aria-expanded="false">Inspect Forensic Evidence</button>
+      <div class="audit-evidence" hidden>
+        <ul>
+          <li><strong>Live Counts (8 Dec 2026):</strong> <code>sinardaily.my/ads.txt</code> = 9,877 lines (2,802 duplicates, 595 SSPs); <code>sinarplus.sinarharian.com.my/ads.txt</code> = 9,548 lines (2,906 duplicates, 576 SSPs); <code>sinarharian.com.my/ads.txt</code> = 7,854 lines (1,340 duplicates, 564 SSPs, 82.7% RESELLER).</li>
+          <li><strong>Wrapper &amp; Errors:</strong> Managed via <code>MANAGERDOMAIN=anymanager.io</code> (AnyMind Prebid <code>prebid_2026_10_12_11_17_34.js</code>) alongside Pubstack PBS, Sparteo, Vidoomy, GliaCloud. Console fires deprecated <code>document.browsingTopics()</code> error and Sharethrough DNS <code>ERR_NAME_NOT_RESOLVED</code>.</li>
+          <li><strong>Day-1 Fix:</strong> Deduplicate all <code>ads.txt</code> files, enforce strict <code>DIRECT</code> priority (&lt;400 lines), and remove dead bidder endpoints.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="audit-card" data-severity="critical">
+      <div class="audit-top">
+        <div>
+          <h3 class="audit-title">Ad Quality &amp; Subscription Leakage</h3>
+          <div class="audit-status-line">CRITICAL &middot; Sinar Harian Article to Premium Funnel</div>
+        </div>
+        <div class="audit-grade grade-critical" aria-label="Grade D">D</div>
+      </div>
+      <p class="audit-summary">Navigating from a Sinar Harian article to a Sinar Premium story spawned 2 unsolicited affiliate pop-up tabs to Shopee, hijacking high-intent paying traffic.</p>
+      <button type="button" class="audit-toggle" aria-expanded="false">Inspect Forensic Evidence</button>
+      <div class="audit-evidence" hidden>
+        <ul>
+          <li><strong>Redirect Evidence:</strong> Live browser click spawned two background tabs landing on <code>shopee.com.my/verify/traffic/error</code> carrying <code>utm_medium=affiliates&amp;utm_source=an_12480240000&amp;utm_content=ADX-v2_13843_56805_...</code>.</li>
+          <li><strong>Slot Density:</strong> Homepage loads 7 GPT slots (72 iframes); free articles load <strong>17 GPT slots</strong>, sticky bottom anchor, floating <code>&gt; baca lgi</code> video player, and 2 floating side tabs.</li>
+          <li><strong>Day-1 Fix:</strong> Block pop-under/redirect affiliate line items in GAM/AnyMind immediately; cap article slots at 8 lazy-loaded units; zero third-party popups on <code>/berita-premium</code>.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="audit-card" data-severity="critical">
+      <div class="audit-top">
+        <div>
+          <h3 class="audit-title">B2B Ad Sales Portal &amp; Corporate UX</h3>
+          <div class="audit-status-line">CRITICAL &middot; advertising.karangkraf.com &amp; karangkraf.com</div>
+        </div>
+        <div class="audit-grade grade-critical" aria-label="Grade F">F</div>
+      </div>
+      <p class="audit-summary">Agency media buyers inspecting <code>advertising.karangkraf.com</code> encounter 2015&ndash;2021 media assets, broken cloud images, dead nav links, and pre-seeNI branding.</p>
+      <button type="button" class="audit-toggle" aria-expanded="false">Inspect Forensic Evidence</button>
+      <div class="audit-evidence" hidden>
+        <ul>
+          <li><strong>Stale Assets:</strong> Hero showcases <em>"Belanjawan 2021"</em>; video embeds feature <em>Sinar Turbo 2015</em>, <em>Iklan Raya 2018</em>, and a 404 YouTube thumbnail. Navigation still displays legacy <em>Ideaktiv</em> branding despite the late-October 2026 rebrand to <strong>seeNI</strong>.</li>
+          <li><strong>Broken Infrastructure:</strong> <code>Our Solutions</code> and <code>Contact Us</code> nav links resolve to <code>#</code>; Azure Blob masthead throws <code>ERR_NAME_NOT_RESOLVED</code>; legacy footer image returns <code>HTTP 522</code>.</li>
+          <li><strong>Corporate Site Gaps:</strong> <code>karangkraf.com</code> footer social icons point to <code>#</code>; events stop at 23/10/2025; no main-nav link to <code>karangkrafmall.com</code>.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="audit-card" data-severity="high">
+      <div class="audit-top">
+        <div>
+          <h3 class="audit-title">MarTech &amp; First-Party Data Silos</h3>
+          <div class="audit-status-line">HIGH PRIORITY &middot; Network-Wide Identity &amp; PDPA</div>
+        </div>
+        <div class="audit-grade grade-high" aria-label="Grade C minus">C-</div>
+      </div>
+      <p class="audit-summary">Karangkraf already pays for enterprise MarTech (Netcore Smartech + Hansel CDP, Newsroom BI, Pubstack, ID5, Clarity), but properties run separate GA4 IDs with no unified PPID.</p>
+      <button type="button" class="audit-toggle" aria-expanded="false">Inspect Forensic Evidence</button>
+      <div class="audit-evidence" hidden>
+        <ul>
+          <li><strong>Fragmented Measurement:</strong> <code>karangkraf.com</code> runs GA4 <code>G-1GZ4RC9CZ1</code> and legacy <code>GTM-BS3J</code>, whereas <code>advertising.karangkraf.com</code> runs GA4 <code>G-4XQVP7W437</code>.</li>
+          <li><strong>Disconnected Identity:</strong> Google One Tap, Netcore Smartech, iZooto push, Sinar Premium (RM7.90/mo &ndash; RM205.90/yr), and Karangkraf Mall logins are not stitched into a single hashed <strong>Karangkraf ID</strong> or GAM <code>PPID</code>.</li>
+          <li><strong>PDPA 2024/2026 Exposure:</strong> Direct processor liability and RM1M fine ceiling require unified Consent Management (CMP) + DPO audit logs before activating 1P audience PMPs.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="audit-card" data-severity="high">
+      <div class="audit-top">
+        <div>
+          <h3 class="audit-title">AI Search (GEO/AEO) &amp; Technical SEO</h3>
+          <div class="audit-status-line">HIGH PRIORITY &middot; Crawlability &amp; LLM Citations</div>
+        </div>
+        <div class="audit-grade grade-high" aria-label="Grade D plus">D+</div>
+      </div>
+      <p class="audit-summary">Zero AI-crawler governance (<code>/llms.txt</code> returns HTTP 404 on both flagship domains), retired crawler directives, and missing sitemap pointer in <code>robots.txt</code>.</p>
+      <button type="button" class="audit-toggle" aria-expanded="false">Inspect Forensic Evidence</button>
+      <div class="audit-evidence" hidden>
+        <ul>
+          <li><strong>Live Checks (8 Dec 2026):</strong> <code>sinarharian.com.my/llms.txt</code> and <code>karangkraf.com/llms.txt</code> both return <code>HTTP 404</code>.</li>
+          <li><strong><code>robots.txt</code> Hygiene:</strong> <code>sinarharian.com.my/robots.txt</code> omits a <code>Sitemap:</code> line, permits <code>Google-Extended</code> unconditionally, and still lists retired <code>User-agent: grapeshot</code> (shut down Sept 2024). Error/404 templates emit insecure <code>http://</code> Open Graph tags.</li>
+          <li><strong>Day-1 Fix:</strong> Ship curated <code>/llms.txt</code> indexes for Sinar Harian, Sinar Daily, and Karangkraf Mall; enforce HTTPS canonicals and AI-bot access telemetry.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="audit-card" data-severity="moat">
+      <div class="audit-top">
+        <div>
+          <h3 class="audit-title">Brand Equity, Content &amp; Commerce Moat</h3>
+          <div class="audit-status-line">CORE MOAT &middot; Multi-Vertical Malay &amp; Nusantara Reach</div>
+        </div>
+        <div class="audit-grade grade-moat" aria-label="Grade A minus">A-</div>
+      </div>
+      <p class="audit-summary">Karangkraf holds unmatched Malay-language trust, 2025 brand rejuvenation under 2nd-gen leadership, growing D2C book sales, and a 49% JV in newly rebranded seeNI.</p>
+      <button type="button" class="audit-toggle" aria-expanded="false">Inspect Forensic Evidence</button>
+      <div class="audit-evidence" hidden>
+        <ul>
+          <li><strong>Flagship Scale:</strong> Sinar Harian commands ~7M&ndash;8.7M monthly visits (1m 48s duration, 2.21 pages/visit, 48.5% bounce via Similarweb) plus ~466K YouTube subscribers and multi-million social reach.</li>
+          <li><strong>D2C &amp; Purpose Anchors:</strong> Grup Buku Karangkraf (+15% sales growth across Alaf 21, Buku Prima, Karya Bestari) drives BookTok/TikTok Shop/Shopee conversion and PBAKL crowds; <em>World #QuranHour</em> anchors regional Nusantara authority.</li>
+          <li><strong>Strategic Synergy:</strong> 49% stake in Astro's <strong>seeNI</strong> (rebranded Oct 2026: Mingguan Wanita, Nona, Remaja, Rasa, Pa&amp;Ma) unlocks cross-vertical clean-room audience packaging.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- SECTION 3: LIVE ADS.TXT BENCHMARK -->
+<section id="sec-adstxt" class="slide-section" data-slide-title="Live ads.txt Competitive SPO Benchmark" data-notes="This slide proves analytical rigor. On 8 Dec 2026 we fetched live ads.txt files across all 10 domains. Notice The Straits Times runs just 182 lines with 0 duplicates and 67 SSPs. Sinar Daily sits at 9,877 lines with 2,802 exact duplicates. Every duplicate and reseller hop steals bid latency and CPM transparency from Karangkraf." aria-labelledby="h-adstxt">
+  <div class="section-header">
+    <p class="section-kicker">Supply Path Optimization (Live Fetch 8 Dec 2026)</p>
+    <h2 id="h-adstxt" class="section-title">Karangkraf vs. Malaysian &amp; Regional Publisher <code>ads.txt</code> Hygiene</h2>
+    <p class="section-lead">Switch metrics and cohorts to compare Karangkraf properties directly against Media Prima (REV), Star Media Group, Kompas, and SPH Media.</p>
+  </div>
+
+  <div class="panel">
+    <div class="control-bar">
+      <div class="filter-group" role="group" aria-label="Select ads.txt metric">
+        <button type="button" class="filter-btn" data-spo-metric="total" aria-pressed="true">Total Records</button>
+        <button type="button" class="filter-btn" data-spo-metric="dupes" aria-pressed="false">Exact Duplicates</button>
+        <button type="button" class="filter-btn" data-spo-metric="ssps" aria-pressed="false">Unique SSPs</button>
+        <button type="button" class="filter-btn" data-spo-metric="resellerPct" aria-pressed="false">Reseller Share %</button>
+      </div>
+      <div class="filter-group" role="group" aria-label="Filter publisher cohort">
+        <button type="button" class="filter-btn" data-spo-cohort="all" aria-pressed="true">All 10 Domains</button>
+        <button type="button" class="filter-btn" data-spo-cohort="karangkraf" aria-pressed="false">Karangkraf &amp; JV</button>
+        <button type="button" class="filter-btn" data-spo-cohort="malaysia" aria-pressed="false">Malaysia Peers</button>
+        <button type="button" class="filter-btn" data-spo-cohort="regional" aria-pressed="false">Regional Peers</button>
+      </div>
+    </div>
+
+    <div class="chart-frame">
+      <svg id="spo-chart-svg" viewBox="0 0 920 390" role="img" aria-labelledby="spo-svg-title">
+        <title id="spo-svg-title">Competitive ads.txt Supply Path Optimization Chart</title>
+      </svg>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th><button type="button" class="sort-btn" data-sort-key="domain">Domain <span aria-hidden="true">&varr;</span></button></th>
+            <th>Group</th>
+            <th class="tabular-nums"><button type="button" class="sort-btn" data-sort-key="total">Total Lines <span aria-hidden="true">&varr;</span></button></th>
+            <th class="tabular-nums"><button type="button" class="sort-btn" data-sort-key="dupes">Exact Dupes <span aria-hidden="true">&varr;</span></button></th>
+            <th class="tabular-nums"><button type="button" class="sort-btn" data-sort-key="direct">Direct <span aria-hidden="true">&varr;</span></button></th>
+            <th class="tabular-nums"><button type="button" class="sort-btn" data-sort-key="resellerPct">Reseller % <span aria-hidden="true">&varr;</span></button></th>
+            <th class="tabular-nums"><button type="button" class="sort-btn" data-sort-key="ssps">Unique SSPs <span aria-hidden="true">&varr;</span></button></th>
+          </tr>
+        </thead>
+        <tbody id="spo-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: REGIONAL COMPETITIVE INTELLIGENCE -->
+<section id="sec-competitors" class="slide-section" data-slide-title="Regional Competitive Intelligence & White Space" data-notes="Explain how each competitor wins today and why Karangkraf has an uncontested asymmetric wedge: nobody owns a unified Bahasa Malaysia plus Islamic lifestyle, journalism, and physical-to-digital commerce graph across Malaysia and the Nusantara region." aria-labelledby="h-competitors">
+  <div class="section-header">
+    <p class="section-kicker">Market &amp; Competitor Teardown</p>
+    <h2 id="h-competitors" class="section-title">What Regional Leaders Do Well &amp; Where Karangkraf Wins</h2>
+    <p class="section-lead">Malaysia digital ADEX grew +28.6% YoY to RM442M in Q1 2026 (RM736.5M market view), with Social (44.5%), Video (27.2%), Display (12%&ndash;14%), and 68%&ndash;73% programmatic penetration. Select a rival to inspect their playbook.</p>
+  </div>
+
+  <div class="panel">
+    <div class="tab-list" role="tablist" aria-label="Competitor profiles">
+      <button type="button" class="tab-btn" role="tab" aria-selected="true" data-comp-tab="rev">REV Media Group</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp-tab="astro">Astro &amp; seeNI JV</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp-tab="star">Star Media Group</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp-tab="kg">KG Media (Indonesia)</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-comp-tab="sph">SPH Media (Singapore)</button>
+    </div>
+    <div id="comp-panel-body"></div>
+  </div>
+</section>
+
+<!-- SECTION 5: OPEN-SOURCE MARKETING & ADOPS BLUEPRINT -->
+<section id="sec-oss" class="slide-section" data-slide-title="Open-Source Engineering & My Working MarTech Systems" data-notes="Rather than reinventing the wheel, I learn fast by combining proven open-source publisher tools (Prebid, dbt-core, OpenAEO) with zero-cost MarTech automation patterns I have already built and shipped across PRJ-01 to PRJ-06." aria-labelledby="h-oss">
+  <div class="section-header">
+    <p class="section-kicker">Verified Frameworks &amp; GitHub Benchmarks</p>
+    <h2 id="h-oss" class="section-title">Open-Source Engineering &amp; Growth Frameworks Adapted for Karangkraf</h2>
+    <p class="section-lead">Proven repositories and industry playbooks filtered for commercial safety and operational fit inside a lean Malaysian publisher AdOps team.</p>
+  </div>
+
+  <div class="panel">
+    <div class="table-wrap" style="margin-top:0;">
+      <table>
+        <thead>
+          <tr>
+            <th>Repository / Framework</th>
+            <th>Core Methodology</th>
+            <th>Karangkraf Operational Application</th>
+            <th>Target Outcome</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>prebid/Prebid.js &amp; Prebid Server</strong></td>
+            <td>Hybrid client + S2S header bidding wrapper, timeout governance (&le;800ms), first-party <code>ortb2</code> data modules</td>
+            <td>Supplement AnyMind wrapper telemetry with strict bidder timeout pruning, lazy-load <code>fetchMarginPercent</code>, and GAM <code>PPID</code> + ID5 enrichment</td>
+            <td>Lower mobile latency, raise viewability to 70%+, cut wasted bid requests</td>
+          </tr>
+          <tr>
+            <td><strong>dbt-labs/dbt-core</strong></td>
+            <td>Version-controlled SQL transformation pipelines, automated data quality tests, lineage graphs</td>
+            <td>Model unified daily revenue tables joining GAM, Prebid/Pubstack, GA4, Netcore, and Karangkraf Mall orders inside BigQuery</td>
+            <td>Eliminate manual CSV reconciliation; catch &gt;5% SSP billing discrepancies daily</td>
+          </tr>
+          <tr>
+            <td><strong>graphed-inc/marketing-skills (OpenAEO)</strong></td>
+            <td>AI Search (GEO/AEO) visibility audits, <code>/llms.txt</code> indexing, render-parity &amp; unbranded prompt tracking</td>
+            <td>Publish structured <code>/llms.txt</code> across Sinar Harian, Sinar Daily, and Karangkraf Mall; benchmark AI citations for Malay/Islamic queries</td>
+            <td>Capture zero-click AI search referrals &amp; protect content licensing</td>
+          </tr>
+          <tr>
+            <td><strong>indranilbanerjee/digital-marketing-pro</strong></td>
+            <td>Multi-dimensional SEO/GEO audits, competitor telemetry, structured growth reporting</td>
+            <td>Automate weekly editorial SEO/AEO scorecards and B2B advertiser proof-of-performance reports for Sinar Karangkraf sales</td>
+            <td>Shorten agency RFP turnaround from days to hours</td>
+          </tr>
+          <tr>
+            <td><strong>Ditectrev Digital Growth Engine</strong></td>
+            <td>5-stage lifecycle funnel: Attract &rarr; Engage &rarr; Convert &rarr; Retain &rarr; Expand</td>
+            <td>Connect top-of-funnel Sinar Harian news traffic &rarr; Sinar Daily/Newsletter &rarr; Karangkraf ID &rarr; Sinar Premium + Karangkraf Mall repeat basket</td>
+            <td>Convert anonymous readers into multi-product LTV subscribers</td>
+          </tr>
+          <tr>
+            <td><strong>ds4cabs/AwesomeMarketing &amp; bestofmarketing</strong></td>
+            <td>SWOT/PESTLE market positioning, segmentation matrices, attribution analytics</td>
+            <td>Standardize 6 vertical PMP audience personas (Islamic Finance, Halal F&amp;B, Parenting, Auto, Umrah/Travel, Govt/GLC)</td>
+            <td>Command +38% to +55% PMP CPM premiums over open exchange</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:20px; margin-top:22px; margin-bottom:6px;">How My Existing Zero-Cost Systems (PRJ-01 to PRJ-06) Map to Karangkraf</h3>
+    <p style="font-size:14px; color:var(--ink-secondary); margin-bottom:0;">Built independently on Google Sheets, Apps Script, Looker Studio, and serverless webhooks at RM 0/month middleware cost (documented at <a href="https://faiz-martech-portfolio.pages.dev" target="_blank" rel="noopener noreferrer" style="color:var(--brand-crimson); font-weight:600;">faiz-martech-portfolio.pages.dev</a>).</p>
+    <div class="prj-grid">
+      <div class="prj-card">
+        <strong>PRJ-02: Broken-Link &amp; Net POAS Monitor</strong>
+        Hourly HTTP 404/500 crawler directly adapts to catch broken <code>advertising.karangkraf.com</code> assets (HTTP 522 / Azure Blob) and dead landing links before media buyers see them.
+      </div>
+      <div class="prj-card">
+        <strong>PRJ-05: TikTok Shop &amp; Shopee Settlement Ledger</strong>
+        7-tab RM 0.00 variance ledger directly adapts to reconcile <em>Karangkraf Mall</em>, BookTok, and Shopee net cash after fees, vouchers, SST 8%, and RTS returns.
+      </div>
+      <div class="prj-card">
+        <strong>PRJ-06: Attribution Deduplication Engine</strong>
+        Detects +60.8% platform over-claiming against bank-settled cash; adapts to triangulate GAM, GA4, Meta, and TikTok reports against actual Sinar Premium and Mall cash.
+      </div>
+      <div class="prj-card">
+        <strong>PRJ-01 &amp; PRJ-04: Sub-10s B2B Lead Router &amp; WhatsApp CAPI</strong>
+        RM 0/month webhook corporate-domain qualifier and 7-day Meta Messaging CAPI loop; adapts to route <code>advertising.karangkraf.com</code> agency RFPs and track WhatsApp sales.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: 5-PILLAR REGIONAL #1 STRATEGY -->
+<section id="sec-strategy" class="slide-section" data-slide-title="Five-Pillar Strategy to Become Regional #1" data-notes="These five pillars sequence our transformation cleanly: Fix the pipe first (Pillar 1), unify identity under PDPA (Pillar 2), fix our B2B front door and launch SME self-serve (Pillar 3), monetize books and Quran commerce directly inside editorial (Pillar 4), and scale across Nusantara plus AI Search (Pillar 5)." aria-labelledby="h-strategy">
+  <div class="section-header">
+    <p class="section-kicker">2027&ndash;2028 Strategic Masterplan</p>
+    <h2 id="h-strategy" class="section-title">Five Pillars to Make Karangkraf Southeast Asia's #1 Malay Media-Commerce Leader</h2>
+    <p class="section-lead">Sequenced from Day-1 AdOps hygiene through regional Nusantara expansion so every phase self-funds the next.</p>
+  </div>
+
+  <div class="pillar-grid">
+    <article class="pillar-card">
+      <div class="pillar-meta">Pillar 1 &middot; Days 1&ndash;45</div>
+      <h3>Project CleanPipe: Programmatic &amp; UX Reset</h3>
+      <ul class="clean-list">
+        <li>Eliminate unsolicited Shopee affiliate pop-unders immediately via AnyMind/GAM blocklists.</li>
+        <li>Prune <code>ads.txt</code> from 7,854&ndash;9,877 lines to &lt;400 deduplicated high-yield direct &amp; select reseller paths.</li>
+        <li>Reduce article slots from 17 to 8 viewability-first, lazy-loaded placements with &le;800ms Prebid timeouts.</li>
+        <li>Deploy geo-tiered GAM Unified Pricing Rules (Klang Valley, Tier-2 States, SG/BN/ID diaspora).</li>
+      </ul>
+    </article>
+
+    <article class="pillar-card">
+      <div class="pillar-meta">Pillar 2 &middot; Months 2&ndash;5</div>
+      <h3>Karangkraf ID &amp; PDPA-First Audience Graph</h3>
+      <ul class="clean-list">
+        <li>Stitch Netcore Smartech, Google One Tap, Sinar Premium, SinarLife App, and Karangkraf Mall into one hashed <strong>Karangkraf ID</strong> &rarr; GAM <code>PPID</code>.</li>
+        <li>Embed Malaysia PDPA Amendment 2024/2026 compliance: granular CMP consent, DPO audit logs, vendor DPAs, 72h breach telemetry.</li>
+        <li>Negotiate a privacy-safe clean-room data bridge with 49%-owned <strong>seeNI</strong> (Mingguan Wanita, Pa&amp;Ma, Nona, Remaja).</li>
+        <li>Package 6 vertical 1P PMPs: Islamic Finance, Halal F&amp;B, Parenting, Auto/Telco, Travel/Umrah, Govt/GLC.</li>
+      </ul>
+    </article>
+
+    <article class="pillar-card">
+      <div class="pillar-meta">Pillar 3 &middot; Months 2&ndash;8</div>
+      <h3>Karangkraf Ads Portal &amp; Halal SME Self-Serve</h3>
+      <ul class="clean-list">
+        <li>Rebuild broken <code>advertising.karangkraf.com</code> within 45 days featuring live reach metrics, 2027 rate cards, and seeNI-updated case studies.</li>
+        <li>Launch interactive RFP &amp; audience-estimator tool for agency planners (matching MDA Q1 2026 Social + Video demand).</li>
+        <li>Phase 2: Roll out self-serve SME ad manager targeting Malaysia's Halal F&amp;B, Modest Fashion, and EdTech SMEs with automated Bahasa Malaysia creatives.</li>
+      </ul>
+    </article>
+
+    <article class="pillar-card">
+      <div class="pillar-meta">Pillar 4 &middot; Months 4&ndash;10</div>
+      <h3>Karangkraf Plus Media-to-Commerce Flywheel</h3>
+      <ul class="clean-list">
+        <li>Evolve Sinar Premium (RM71.90/yr) into <strong>Karangkraf Plus</strong>: ad-free news + Karangkraf Mall member rebates + PBAKL fast-track + <em>My #QuranTime</em> digital access.</li>
+        <li>Embed contextual native commerce widgets (Alaf 21 novels, Karya Bestari Al-Qurans) inside matching Sinar Plus &amp; Sinar Bestari stories.</li>
+        <li>Connect BookTok/TikTok Shop &amp; Shopee campaign UTMs back into BigQuery for true ROAS attribution.</li>
+      </ul>
+    </article>
+
+    <article class="pillar-card">
+      <div class="pillar-meta">Pillar 5 &middot; Months 6&ndash;12</div>
+      <h3>Nusantara Scale &amp; AI Search (GEO/AEO) Authority</h3>
+      <ul class="clean-list">
+        <li>Ship structured <code>/llms.txt</code>, clean HTTPS schema markup, and unbranded Bahasa Malaysia + English AEO benchmarks across ChatGPT, Perplexity, and Gemini.</li>
+        <li>Package <em>World #QuranHour</em> and <em>Sinar Daily</em> ASEAN desks as cross-border sponsorships spanning Malaysia, Brunei, Singapore, and Indonesia.</li>
+        <li>Monetize AI licensing &amp; verified factual journalism feeds while blocking uncredited scrapers.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- SECTION 7: INTERACTIVE REVENUE & ADOPS YIELD SIMULATOR -->
+<section id="sec-simulator" class="slide-section" data-slide-title="Interactive Revenue & AdOps Yield Simulator" data-notes="Invite the panel to test assumptions live. Even under conservative settings, cleaning SPO, eliminating pop-under leaks, activating 18% authenticated Karangkraf ID PMPs, and bundling Sinar Premium with Karangkraf Mall generates RM 6.99M+ in illustrative annual incremental revenue with near-zero new software spend." aria-labelledby="h-sim">
+  <div class="section-header">
+    <p class="section-kicker">Interactive Financial &amp; Yield Model</p>
+    <h2 id="h-sim" class="section-title">Model Karangkraf's Annual Incremental Revenue Potential</h2>
+    <p class="section-lead">Adjust traffic, programmatic lift, authenticated identity share, and commerce assumptions to inspect modeled upside.</p>
+  </div>
+
+  <div class="disclosure-banner" style="margin-top:0; margin-bottom:20px;">
+    <strong>Non-Proprietary Scenario Model:</strong> Baseline traffic (22M monthly network pageviews across Sinar Harian, Sinar Daily, SinarPlus, and lifestyle touchpoints) is calibrated to public Similarweb averages; revenue outputs are illustrative mathematical projections for strategic planning.
+  </div>
+
+  <div class="sim-print-summary" id="sim-print-summary"></div>
+
+  <div class="sim-layout">
+    <div class="panel sim-controls-col">
+      <div class="filter-group" style="margin-bottom:18px;" role="group" aria-label="Simulator scenario presets">
+        <button type="button" class="filter-btn" data-sim-preset="conservative" aria-pressed="false">Conservative</button>
+        <button type="button" class="filter-btn" data-sim-preset="base" aria-pressed="true">Base Case</button>
+        <button type="button" class="filter-btn" data-sim-preset="stretch" aria-pressed="false">Regional #1 Stretch</button>
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-pv">Monthly Network Pageviews</label>
+          <span class="slider-val tabular-nums" id="val-pv">22.0M</span>
+        </div>
+        <input id="sim-pv" type="range" min="15" max="45" step="0.5" value="22">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-ecpm">Baseline Blended Display eCPM (RM)</label>
+          <span class="slider-val tabular-nums" id="val-ecpm">RM 4.20</span>
+        </div>
+        <input id="sim-ecpm" type="range" min="2.5" max="8.0" step="0.1" value="4.2">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-lift">SPO + Floor + Viewability eCPM Lift (%)</label>
+          <span class="slider-val tabular-nums" id="val-lift">+24%</span>
+        </div>
+        <input id="sim-lift" type="range" min="5" max="40" step="1" value="24">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-auth">Karangkraf ID Authenticated Share (%)</label>
+          <span class="slider-val tabular-nums" id="val-auth">18%</span>
+        </div>
+        <input id="sim-auth" type="range" min="5" max="35" step="1" value="18">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-subs">Karangkraf Plus Incremental Paid Subs</label>
+          <span class="slider-val tabular-nums" id="val-subs">20,000</span>
+        </div>
+        <input id="sim-subs" type="range" min="5000" max="60000" step="1000" value="20000">
+      </div>
+
+      <div class="slider-group" style="margin-bottom:0;">
+        <div class="slider-head">
+          <label for="sim-comm">Mall Contextual &amp; Retail Media Uplift (RM M/yr)</label>
+          <span class="slider-val tabular-nums" id="val-comm">RM 2.40M</span>
+        </div>
+        <input id="sim-comm" type="range" min="0.5" max="8.0" step="0.1" value="2.4">
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="kpi-grid-4" style="margin-bottom:18px;">
+        <div class="kpi-box kpi-box--accent">
+          <span class="kpi-label">Annual Incremental Revenue</span>
+          <span class="kpi-figure tabular-nums" id="sim-total-yr">RM 6.99M</span>
+          <span class="kpi-note">Combined AdOps, 1P PMP, Subs &amp; Commerce</span>
+        </div>
+        <div class="kpi-box kpi-box--emerald">
+          <span class="kpi-label">Effective Page RPM Shift</span>
+          <span class="kpi-figure tabular-nums" id="sim-rpm-shift">RM 12.60 &rarr; RM 16.49</span>
+          <span class="kpi-note">At normalized 3.0 viewability-weighted slots/pv</span>
+        </div>
+        <div class="kpi-box">
+          <span class="kpi-label">Monthly Programmatic + 1P Uplift</span>
+          <span class="kpi-figure tabular-nums" id="sim-prog-mo">RM 262.9K</span>
+          <span class="kpi-note">SPO cleanup + +38% PMP CPM on auth traffic</span>
+        </div>
+        <div class="kpi-box">
+          <span class="kpi-label">Est. Annual Subs + Commerce</span>
+          <span class="kpi-figure tabular-nums" id="sim-nonad-yr">RM 3.84M</span>
+          <span class="kpi-note">Subs modeled at RM 71.90/yr Sinar Premium base</span>
+        </div>
+      </div>
+
+      <div class="chart-frame">
+        <svg id="sim-bridge-svg" viewBox="0 0 760 270" role="img" aria-labelledby="sim-svg-title">
+          <title id="sim-svg-title">Modeled Annual Incremental Revenue Breakdown</title>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 8: UNIFIED DATA & ADOPS TECHNICAL ARCHITECTURE -->
+<section id="sec-arch" class="slide-section" data-slide-title="Unified Data & AdOps Architecture" data-notes="Emphasize pragmatism: we do not rip and replace Karangkraf's existing investments. We keep GAM, AnyMind/Pubstack, Netcore Smartech, Newsroom BI, and ID5, then build the missing glue layer—a PDPA CMP, Karangkraf ID PPID bridge, and BigQuery plus dbt warehouse." aria-labelledby="h-arch">
+  <div class="section-header">
+    <p class="section-kicker">Systems Integration Blueprint</p>
+    <h2 id="h-arch" class="section-title">Connecting Karangkraf's Existing MarTech into One Revenue Graph</h2>
+    <p class="section-lead">Click any architecture layer to inspect which tools Karangkraf already owns, what glue layer is added, and who owns the SLA.</p>
+  </div>
+
+  <div class="arch-grid">
+    <div class="panel">
+      <div class="chart-frame">
+        <svg id="arch-map-svg" viewBox="0 0 740 430" role="group" aria-labelledby="arch-svg-title">
+          <title id="arch-svg-title">Karangkraf Unified Data and AdOps Architecture Map</title>
+          <defs>
+            <marker id="arrow-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ink-muted)" />
+            </marker>
+          </defs>
+
+          <!-- Layer 1 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="touchpoints" aria-label="Layer 1: Audience Touchpoints">
+            <rect x="20" y="16" width="700" height="68" rx="6" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+            <text x="40" y="42" font-size="14" font-weight="700" fill="var(--brand-crimson)">LAYER 1 &middot; AUDIENCE TOUCHPOINTS</text>
+            <text x="40" y="65" font-size="14" fill="var(--ink-primary)">Sinar Harian &bull; Sinar Daily &bull; SinarPlus &bull; Karangkraf Mall &bull; SinarLife App &bull; seeNI Clean Room</text>
+          </g>
+
+          <line x1="370" y1="84" x2="370" y2="104" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 2 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="identity" aria-label="Layer 2: PDPA Consent and Karangkraf ID">
+            <rect x="20" y="106" width="700" height="68" rx="6" fill="var(--brand-crimson-soft)" stroke="var(--brand-crimson)" stroke-width="2" />
+            <text x="40" y="132" font-size="14" font-weight="700" fill="var(--brand-crimson)">LAYER 2 &middot; PDPA CMP &amp; KARANGKRAF ID GRAPH</text>
+            <text x="40" y="155" font-size="14" fill="var(--ink-primary)">PDPA 2024/2026 Granular Consent &bull; Google One Tap &bull; Netcore Smartech &bull; ID5 &bull; Hashed GAM PPID</text>
+          </g>
+
+          <line x1="370" y1="174" x2="370" y2="194" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 3 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="yield" aria-label="Layer 3: Programmatic Yield Engine">
+            <rect x="20" y="196" width="700" height="68" rx="6" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+            <text x="40" y="222" font-size="14" font-weight="700" fill="var(--brand-crimson)">LAYER 3 &middot; PROGRAMMATIC YIELD &amp; AD QUALITY</text>
+            <text x="40" y="245" font-size="14" fill="var(--ink-primary)">GAM 360 / AdX &bull; Hybrid Prebid (&le;800ms) &bull; Pubstack Telemetry &bull; Geo-Tiered UPR &bull; Clean ads.txt (&lt;400)</text>
+          </g>
+
+          <line x1="370" y1="264" x2="370" y2="284" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 4 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="warehouse" aria-label="Layer 4: BigQuery and dbt Warehouse">
+            <rect x="20" y="286" width="700" height="68" rx="6" fill="var(--signal-emerald-soft)" stroke="var(--signal-emerald)" stroke-width="1.5" />
+            <text x="40" y="312" font-size="14" font-weight="700" fill="var(--signal-emerald)">LAYER 4 &middot; BIGQUERY + DBT REVENUE WAREHOUSE</text>
+            <text x="40" y="335" font-size="14" fill="var(--ink-primary)">GAM Data Transfer + Prebid Logs + Unified GA4 + Newsroom BI + Mall Orders &rarr; Automated QA Tests</text>
+          </g>
+
+          <line x1="370" y1="354" x2="370" y2="374" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 5 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="activation" aria-label="Layer 5: Commercial and Executive Activation">
+            <rect x="20" y="376" width="700" height="44" rx="6" fill="var(--bg-ink)" stroke="var(--bg-ink)" stroke-width="1.5" />
+            <text x="40" y="403" font-size="14" font-weight="700" fill="var(--ink-on-dark)">LAYER 5 &middot; 6x 1P PMPs &bull; Karangkraf Ads Self-Serve &bull; Looker Yield Alerts &bull; AEO / llms.txt</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="panel" id="arch-inspector" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- SECTION 9: DAY-1 DATA ANALYST SQL PLAYBOOK -->
+<section id="sec-sql" class="slide-section" data-slide-title="Starter SQL & Automated Anomaly Guardrails" data-notes="These are starter BigQuery SQL and anomaly templates designed to complement Google Sheets, Apps Script, and Looker Studio alerts I already build today. I will validate every field name and threshold against Karangkraf's actual GAM, AnyMind, and GA4 schema with Senior AdOps and Engineering." aria-labelledby="h-sql">
+  <div class="section-header">
+    <p class="section-kicker">Production AdOps Analytics</p>
+    <h2 id="h-sql" class="section-title">Four Starter SQL Guardrails Ready to Adapt in Week 1</h2>
+    <p class="section-lead">Copy-ready BigQuery / dbt anomaly templates to adapt alongside Karangkraf's schema under senior AdOps review, paired with the zero-cost Google Sheets and Looker Studio alerts I already build today.</p>
+  </div>
+
+  <div class="panel">
+    <div class="tab-list" role="tablist" aria-label="SQL Guardrail Queries">
+      <button type="button" class="tab-btn" role="tab" aria-selected="true" data-sql-tab="discrepancy">GAM vs. SSP Discrepancy</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sql-tab="latency">Prebid Latency &amp; Win Rate</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sql-tab="floors">Geo-Tiered Floor Elasticity</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sql-tab="paywall">Paywall &amp; Redirect Leak Guard</button>
+    </div>
+
+    <div class="code-header">
+      <div>
+        <h3 id="sql-title" style="font-size:20px;"></h3>
+        <p id="sql-desc" style="margin:4px 0 0; font-size:14px; color:var(--ink-secondary);"></p>
+      </div>
+      <button type="button" class="btn no-print" id="copy-sql-btn">Copy SQL</button>
+    </div>
+    <pre class="code-box"><code id="sql-code-block"></code></pre>
+  </div>
+</section>
+
+<!-- SECTION 10: 30-60-90 DAY EXECUTION PLAN -->
+<section id="sec-90day" class="slide-section" data-slide-title="Capability Fit & 30-60-90 Day Ramp Plan" data-notes="Be completely candid with the panel: I am newer to formal corporate media marketing, so I will spend Weeks 1-2 shadowing senior AdOps, Editorial, IT, and Commercial leads before touching live GAM tags. At the same time, my clinical research data accuracy, HSEQ SOP discipline, SKM Level 3 credential, and PRJ-01 to PRJ-06 automation experience mean I can ship zero-risk QA checks, Looker Studio dashboards, and ads.txt diff sheets from Week 1." aria-labelledby="h-90day">
+  <div class="section-header">
+    <p class="section-kicker">Honest Capability Fit &amp; Execution Contract</p>
+    <h2 id="h-90day" class="section-title">What I Bring on Day 1, Where I Am Learning, and My 90-Day Ramp Plan</h2>
+    <p class="section-lead">Transparent alignment between my proven analytical/automation strengths and my structured Week-1 learning commitment inside Karangkraf's team.</p>
+  </div>
+
+  <div class="capability-grid">
+    <article class="cap-card cap-card--proven">
+      <h3>What I Bring on Day 1 (Proven &amp; Transferable)</h3>
+      <ul class="clean-list">
+        <li><strong>Audit-Grade Data Accuracy:</strong> Former Clinical Research Nurse (protocol compliance, audit-ready reporting, zero-falsification governance) and HSEQ Executive (SOP design, SLA tracking) &mdash; built for PDPA 2024/2026 hygiene and zero-variance reporting.</li>
+        <li><strong>Certified Analytics &amp; MarTech Execution:</strong> SKM Tahap 3 Operasi Pemasaran Digital (<em>Terampil</em>, Oct 2026), 6 Google-Coursera certificates (<strong>99.37%</strong> in Marketing Analytics &amp; Measurement), and 6 working automation builds (<code>PRJ-01</code>&ndash;<code>PRJ-06</code>).</li>
+        <li><strong>Bilingual Malay Content &amp; Social Fluency:</strong> Hands-on TikTok Affiliate video creator (<code>@pesanpesan_exhort</code>: 10s/15s/30s BM hooks) and local business digital marketing since 2021.</li>
+      </ul>
+    </article>
+
+    <article class="cap-card cap-card--growth">
+      <h3>Where I Am Growing &amp; How I Will Adapt Fast</h3>
+      <ul class="clean-list">
+        <li><strong>Candid Career-Transition Honesty:</strong> While I am newer to formal corporate publisher marketing and do not claim prior solo tenure on enterprise GAM 360 or high-traffic Prebid wrappers, I study quickly and verify every assumption with live telemetry.</li>
+        <li><strong>Shadow-First Tag Discipline:</strong> In Weeks 1&ndash;2, I will shadow Senior AdOps, Commercial, Editorial, and IT teams to master Karangkraf's internal AnyMind, GAM, Netcore, and approval SOPs before proposing live production changes.</li>
+        <li><strong>Zero-Risk Early Value:</strong> Every Week-1 deliverable (<code>ads.txt</code> deduplication diffs, 404/522 asset crawlers, daily Looker Studio dashboards, PDPA pixel logs) is non-destructive, reversible, and peer-reviewed.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="control-bar">
+    <div class="filter-group" role="group" aria-label="Filter 90-day tasks by workstream">
+      <button type="button" class="filter-btn" data-plan-filter="all" aria-pressed="true">All Workstreams</button>
+      <button type="button" class="filter-btn" data-plan-filter="adops" aria-pressed="false">AdOps &amp; Yield</button>
+      <button type="button" class="filter-btn" data-plan-filter="data" aria-pressed="false">Data Analytics</button>
+      <button type="button" class="filter-btn" data-plan-filter="growth" aria-pressed="false">B2B &amp; Commerce</button>
+      <button type="button" class="filter-btn" data-plan-filter="pdpa" aria-pressed="false">PDPA &amp; AI Search</button>
+    </div>
+  </div>
+
+  <div class="horizon-grid">
+    <div class="horizon-card">
+      <h3>Days 1&ndash;30: Shadow, Audit &amp; Zero-Risk Hygiene</h3>
+      <div class="task-item" data-stream="adops">
+        <strong>Log &amp; Escalate Affiliate Pop-Under Repro</strong>
+        Shadow Senior AdOps to reproduce Shopee redirect tags and verify blocklists with AnyMind AM on Sinar Harian &amp; Premium routes.
+        <span class="task-owner">Support: Senior AdOps + AnyMind AM &middot; Exit: 0 unsolicited popups</span>
+      </div>
+      <div class="task-item" data-stream="adops">
+        <strong>Prepare Deduplicated <code>ads.txt</code> Diff Sheet</strong>
+        Generate clean &lt;400-line candidate list for Senior AdOps/IT sign-off; flag Sharethrough dead DNS and deprecated Topics script.
+        <span class="task-owner">Support: Senior AdOps + IT Web &middot; Exit: Approved clean file diff</span>
+      </div>
+      <div class="task-item" data-stream="data">
+        <strong>Deploy Link Monitor &amp; Daily Yield Sheet</strong>
+        Adapt <code>PRJ-02</code> HTTP 404/522 monitor and build unified GA4 + GAM + Pubstack daily Looker Studio / BigQuery baseline.
+        <span class="task-owner">Owner: Mohd Faiz (Data Analyst) &middot; Exit: Daily automated morning digest</span>
+      </div>
+      <div class="task-item" data-stream="pdpa">
+        <strong>Compile PDPA 2024/2026 Pixel Register</strong>
+        Inventory Netcore, Clarity, ID5, TikTok &amp; Meta pixels across portals and document vendor data flows for DPO review.
+        <span class="task-owner">Support: Data Analyst + DPO &middot; Exit: Audit-ready register</span>
+      </div>
+    </div>
+
+    <div class="horizon-card">
+      <h3>Days 31&ndash;60: Co-Execute Yield &amp; Portal Fixes</h3>
+      <div class="task-item" data-stream="adops">
+        <strong>Support 8-Slot Lazy-Load A/B Reporting</strong>
+        Track Active View, Prebid latency (&le;800ms), and geo-tiered UPR eCPM lift alongside Senior AdOps and Product teams.
+        <span class="task-owner">Co-Owner: Senior AdOps + Product &middot; Exit: Active View &ge;68%</span>
+      </div>
+      <div class="task-item" data-stream="growth">
+        <strong>QA &amp; Content Support for <code>advertising.karangkraf.com</code></strong>
+        Deliver 2027 reach benchmarks, broken-asset QA list, and updated seeNI references so B2B Sales &amp; Web can relaunch quickly.
+        <span class="task-owner">Co-Owner: B2B Sales + Web Team &middot; Exit: 0 broken portal assets</span>
+      </div>
+      <div class="task-item" data-stream="data">
+        <strong>Assist Karangkraf ID &amp; PPID Field Mapping</strong>
+        Work with Engineering to map Google One Tap, Netcore Smartech, and Sinar Premium IDs into hashed GAM PPID specs.
+        <span class="task-owner">Co-Owner: Engineering + Data &middot; Exit: 10%+ pilot match rate</span>
+      </div>
+      <div class="task-item" data-stream="pdpa">
+        <strong>Draft <code>/llms.txt</code> &amp; Clean Sitemap Specs</strong>
+        Prepare curated <code>/llms.txt</code> and cleaned <code>robots.txt</code> (remove retired grapeshot, add Sitemap) for SEO &amp; IT deployment.
+        <span class="task-owner">Co-Owner: SEO + IT Web &middot; Exit: HTTP 200 validated</span>
+      </div>
+    </div>
+
+    <div class="horizon-card">
+      <h3>Days 61&ndash;90: Scale Dashboards &amp; Commerce ROI</h3>
+      <div class="task-item" data-stream="adops">
+        <strong>Assist Commercial 1P PMP Packaging</strong>
+        Deliver audience sizing, delivery pacing, and post-campaign wrap reports for the 6 vertical PMP segments.
+        <span class="task-owner">Support: Commercial Sales + AdOps &middot; Exit: First 5 agency PMP bookings</span>
+      </div>
+      <div class="task-item" data-stream="growth">
+        <strong>Reconcile BookTok, Shopee &amp; Mall ROAS</strong>
+        Adapt <code>PRJ-05</code>/<code>PRJ-06</code> zero-variance settlement templates to track Karangkraf Mall &amp; Grup Buku editorial UTMs.
+        <span class="task-owner">Owner: Mohd Faiz + Grup Buku &middot; Exit: Weekly net-cash ROAS log</span>
+      </div>
+      <div class="task-item" data-stream="data">
+        <strong>Support seeNI Clean-Room &amp; Yield Alerts</strong>
+        Assist overlap modeling with Astro's seeNI verticals (Mingguan Wanita, Pa&amp;Ma, Nona) and automate discrepancy alerts.
+        <span class="task-owner">Co-Owner: Data + seeNI Lead &middot; Exit: Joint Q3 media insights</span>
+      </div>
+      <div class="task-item" data-stream="growth">
+        <strong>Model Karangkraf Plus &amp; Document SOPs</strong>
+        Build sensitivity analysis for Sinar Premium + Mall bundle pricing and leave documented AdOps &amp; QA SOPs for the team.
+        <span class="task-owner">Support: Subscription Lead + Management &middot; Exit: Approved Q3 pricing spec</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 11: 2027 QUARTERLY ROADMAP -->
+<section id="sec-roadmap" class="slide-section" data-slide-title="2027 Quarterly Roadmap to Regional #1" data-notes="Zoom out to the 12-month horizon: by Q4 2027, Karangkraf moves from fixing leaks in Malaysia to operating an automated SME ad manager, a bundled media-commerce subscription, and cross-border Nusantara sponsorships anchored by World #QuranHour and Sinar Daily." aria-labelledby="h-roadmap">
+  <div class="section-header">
+    <p class="section-kicker">12-Month Regional Trajectory</p>
+    <h2 id="h-roadmap" class="section-title">2027 Quarterly Roadmap from CleanPipe to Nusantara Leadership</h2>
+    <p class="section-lead">Quarterly milestones linking AdOps infrastructure, first-party data monetization, and regional expansion across Malaysia, Brunei, Singapore, and Indonesia.</p>
+  </div>
+
+  <div class="panel">
+    <div class="table-wrap" style="margin-top:0;">
+      <table>
+        <thead>
+          <tr>
+            <th>Quarter</th>
+            <th>Strategic Theme</th>
+            <th>Key Deliverables</th>
+            <th>Success Gate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Q1 2027</strong></td>
+            <td>Core Hygiene &amp; B2B Reset</td>
+            <td>CleanPipe SPO (&lt;400 <code>ads.txt</code> lines), zero affiliate pop-unders, 8-slot lazy load, unified BigQuery + dbt AdOps warehouse, relaunched <code>advertising.karangkraf.com</code></td>
+            <td>Active View &ge;68%; &ge;18% programmatic eCPM lift; 0 broken portal assets</td>
+          </tr>
+          <tr>
+            <td><strong>Q2 2027</strong></td>
+            <td>Identity Graph &amp; First-Party PMPs</td>
+            <td>Karangkraf ID SSO + GAM PPID live across Sinar + Mall + App; PDPA DPO consent center; 6 vertical 1P PMPs; seeNI clean-room audience bridge; <code>/llms.txt</code> AEO baseline</td>
+            <td>15%+ authenticated impressions; +38% PMP CPM premium over open exchange</td>
+          </tr>
+          <tr>
+            <td><strong>Q3 2027</strong></td>
+            <td>Commerce Flywheel &amp; SME Self-Serve</td>
+            <td>Launch <strong>Karangkraf Plus</strong> bundle (Sinar Premium + Mall + PBAKL); Halal SME self-serve ad manager pilot; contextual book/Al-Quran cards inside editorial</td>
+            <td>20K+ paid Plus members; positive self-serve SME recurring ROAS</td>
+          </tr>
+          <tr>
+            <td><strong>Q4 2027</strong></td>
+            <td>Nusantara Expansion &amp; AEO Dominance</td>
+            <td>Cross-border ASEAN sponsorships around <em>World #QuranHour</em> &amp; <em>Sinar Daily</em>; Bahasa Malaysia + English AI Search citation leadership; automated yield optimization</td>
+            <td>#1 Malay digital publisher RPM &amp; authenticated reach benchmark in region</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 12: AUDIT METHODOLOGY & SOURCES -->
+<section id="sec-sources" class="slide-section" data-slide-title="Verified Sources & Candidate Commitment" data-notes="Thank you Puan Saila and the Sinar Karangkraf team for reviewing this follow-up dossier. Even if the hiring window has moved forward, I hope these live findings help protect Sinar Premium conversions and programmatic yield—and if a slot remains open, I am ready to shadow, learn quickly, and deliver from Day 1." aria-labelledby="h-sources">
+  <div class="section-header">
+    <p class="section-kicker">Transparency &amp; Reproducibility</p>
+    <h2 id="h-sources" class="section-title">Verified Data Sources &amp; Live Audit Log</h2>
+    <p class="section-lead">Every technical finding in this presentation is reproducible from public endpoints inspected on 8 December 2026 and audited industry disclosures.</p>
+  </div>
+
+  <div class="split-2">
+    <div class="panel">
+      <h3 style="font-size:20px; margin-bottom:10px;">Live Forensic Endpoints (8 Dec 2026)</h3>
+      <ul class="clean-list">
+        <li><strong>Karangkraf Group &amp; Media Kit:</strong> <code>karangkraf.com</code> (WordPress 7.1.5, GA4 <code>G-1GZ4RC9CZ1</code>, Netcore Smartech/Hansel, Meta Pixel <code>1659452824068016</code>, Innity, Comscore) &amp; <code>advertising.karangkraf.com</code> (GA4 <code>G-4XQVP7W437</code>).</li>
+        <li><strong>Flagship News &amp; Commerce:</strong> <code>sinarharian.com.my</code> (7 homepage / 17 article GPT slots, AnyMind Prebid, Pubstack, Sparteo, Vidoomy, GliaCloud, ID5, Newsroom BI, Clarity, iZooto, TikTok Pixel), <code>karangkrafmall.com</code>, <code>sinardaily.my</code>, <code>mingguanwanita.my</code>, <code>rasa.my</code>.</li>
+        <li><strong>10-Domain <code>ads.txt</code> &amp; Crawler Benchmark:</strong> Live HTTP fetch &amp; deduplication parser across <code>sinardaily.my</code>, <code>sinarplus.sinarharian.com.my</code>, <code>sinarharian.com.my</code>, <code>mingguanwanita.my</code>, <code>thestar.com.my</code>, <code>bharian.com.my</code>, <code>hmetro.com.my</code>, <code>says.com</code>, <code>kompas.com</code>, and <code>straitstimes.com</code>; plus <code>robots.txt</code> and <code>llms.txt</code> status checks.</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h3 style="font-size:20px; margin-bottom:10px;">Industry, Regulatory &amp; OSS Benchmarks</h3>
+      <ul class="clean-list">
+        <li><strong>Malaysia Digital ADEX:</strong> MDA / MSA / MAA Q1 2026 &amp; 2025 Quarterly Digital Adex Reports (+28.6% YoY to RM442M reported / ~RM736.5M market view; Social 44.5%, Video 27.2%, Display 12%&ndash;14%).</li>
+        <li><strong>Publisher Benchmarks &amp; Corporate Context:</strong> Similarweb public traffic metrics for <code>sinarharian.com.my</code> (7M&ndash;8.7M visits), Karangkraf 2025 corporate rebrand under Firdaus &amp; Farah Hussamuddin, Astro/Karangkraf JV rebrand from Nu Ideaktiv to <strong>seeNI</strong> (Oct 2026), Sinar Premium public pricing (RM7.90/mo &ndash; RM205.90/yr).</li>
+        <li><strong>Regulatory &amp; Open-Source Stack:</strong> Malaysia Personal Data Protection (Amendment) Act 2024 (phased 2025&ndash;2026: RM1M penalty cap, DPO mandate, 72h breach rule); Prebid.js/Prebid Server, dbt-core, OpenAEO, Digital Growth Engine.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="closing-card">
+    <h3>Closing Commitment from Mohd Faiz bin Md Nordin</h3>
+    <p>While I am newer to formal corporate media marketing, my background in clinical research data integrity, HSEQ SOP auditing, SKM Level 3 Digital Marketing Operations (<em>Terampil</em>), and building working zero-cost MarTech systems means I learn fast, follow governance rigorously, and deliver measurable work from Week 1. Thank you to <strong>Puan Saila</strong> and the <strong>Sinar Karangkraf Hiring Team</strong> for your consideration since our 12 November interview.</p>
+    <div class="closing-links">
+      <a href="https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/" target="_blank" rel="noopener noreferrer">Live Interactive Deck</a>
+      <a href="./Karangkraf-2027-Regional-No1-Strategy-Report.pdf" download="Karangkraf-2027-Regional-No1-Strategy-Report.pdf">Download A4 PDF Report</a>
+      <a href="https://faiz-martech-portfolio.pages.dev" target="_blank" rel="noopener noreferrer">MarTech Portfolio (PRJ-01 to PRJ-06)</a>
+      <a href="mailto:mfaiz.mdnordin@gmail.com">mfaiz.mdnordin@gmail.com</a>
+      <a href="tel:+60183904690">018-3904690 (WhatsApp / Call)</a>
+      <a href="https://www.linkedin.com/in/mohd-faiz-md-nordin-896205283" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/faizrobiah4690-design" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <div class="deck-controls no-print" role="region" aria-label="Presentation deck controls">
+    <div class="deck-controls-inner">
+      <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+        <span class="deck-status tabular-nums" id="deck-counter">Slide 1 / 12</span>
+        <span class="deck-status" id="deck-slide-title">Executive Brief</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="btn" id="deck-prev">Previous</button>
+        <button type="button" class="btn btn-primary" id="deck-next">Next</button>
+        <button type="button" class="btn" id="deck-notes-toggle" aria-pressed="false">Presenter Notes</button>
+        <button type="button" class="btn" id="deck-exit">Report View</button>
+      </div>
+    </div>
+    <div class="presenter-notes-panel" id="presenter-notes-panel">
+      <strong style="display:block; margin-bottom:4px; color:var(--brand-crimson);">45-Second Talking Points</strong>
+      <p id="presenter-notes-text" style="margin:0; max-width:none;"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Prepared by <strong>Mohd Faiz bin Md Nordin</strong> for Puan Saila &amp; the Sinar Karangkraf Hiring Team (Follow-Up to 12 Nov 2026 Interview)</span>
+      <span class="candidate-links">
+        <a href="https://faiz-martech-portfolio.pages.dev" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        <a href="https://www.linkedin.com/in/mohd-faiz-md-nordin-896205283" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:mfaiz.mdnordin@gmail.com">mfaiz.mdnordin@gmail.com</a>
+        <a href="tel:+60183904690">018-3904690</a>
+        <span>&middot; Verified 8 Dec 2026</span>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+(function () {
+  'use strict';
+
+  var SPO_DATA = [
+    { domain: 'sinardaily.my', group: 'Karangkraf', cohort: 'karangkraf', total: 9877, dupes: 2802, direct: 1400, resellerPct: 79.7, ssps: 595 },
+    { domain: 'sinarplus.sinarharian.com.my', group: 'Karangkraf', cohort: 'karangkraf', total: 9548, dupes: 2906, direct: 1375, resellerPct: 79.3, ssps: 576 },
+    { domain: 'sinarharian.com.my', group: 'Karangkraf', cohort: 'karangkraf', total: 7854, dupes: 1340, direct: 792, resellerPct: 82.7, ssps: 564 },
+    { domain: 'mingguanwanita.my', group: 'Karangkraf / seeNI JV', cohort: 'karangkraf', total: 4893, dupes: 0, direct: 1039, resellerPct: 78.8, ssps: 524 },
+    { domain: 'thestar.com.my', group: 'Star Media Group', cohort: 'malaysia', total: 3588, dupes: 0, direct: 912, resellerPct: 74.3, ssps: 373 },
+    { domain: 'bharian.com.my', group: 'Media Prima / REV', cohort: 'malaysia', total: 3047, dupes: 956, direct: 483, resellerPct: 83.9, ssps: 278 },
+    { domain: 'hmetro.com.my', group: 'Media Prima / REV', cohort: 'malaysia', total: 2328, dupes: 548, direct: 480, resellerPct: 78.9, ssps: 248 },
+    { domain: 'says.com', group: 'REV Media Group', cohort: 'malaysia', total: 1555, dupes: 296, direct: 264, resellerPct: 82.0, ssps: 210 },
+    { domain: 'kompas.com', group: 'KG Media (ID)', cohort: 'regional', total: 11520, dupes: 6300, direct: 2063, resellerPct: 81.5, ssps: 507 },
+    { domain: 'straitstimes.com', group: 'SPH Media (SG)', cohort: 'regional', total: 182, dupes: 0, direct: 65, resellerPct: 64.3, ssps: 67 }
+  ];
+
+  var COMPETITORS = {
+    rev: {
+      name: 'REV Media Group (Media Prima)',
+      model: 'High-reach digital conglomerate spanning SAYS, OhBulan, Vocket, Berita Harian, and Harian Metro (~80%+ digital reach claim).',
+      weapon: 'REV ID single sign-on stitched across 30+ sites, Wowshop, Jom Heboh, and Big Tree DOOH, paired with REV Ad Manager (RAM) AI self-serve for SMEs.',
+      adopt: 'Build a unified SSO identity graph (Karangkraf ID) and phase-2 Halal SME self-serve ad manager that captures direct SME ringgits.',
+      wedge: 'REV relies on viral/tabloid volume and fragmented reseller pipes (says.com 82% reseller). Karangkraf owns higher editorial trust, Islamic authority, and owned D2C book/Quran commerce.'
+    },
+    astro: {
+      name: 'Astro Malaysia & seeNI JV',
+      model: 'Pay-TV, Sooka/Astro Go streaming, Astro Awani, vernacular radio, plus 51% controlling stake in seeNI (rebranded from Nu Ideaktiv in Oct 2026).',
+      weapon: 'Household-level login telemetry enabling Addressable CTV, dynamic audio insertion, and lifestyle reach across Mingguan Wanita, Pa&Ma, Nona, and Remaja.',
+      adopt: 'Treat our 49% seeNI stake as a strategic data clean-room partner rather than a siloed subsidiary.',
+      wedge: 'Karangkraf controls the Malay daily news frequency (Sinar Harian) and physical/D2C book retail funnel (Karangkraf Mall + PBAKL) that Astro lacks.'
+    },
+    star: {
+      name: 'Star Media Group',
+      model: 'Malaysia\'s premier English-language daily (The Star) focusing on corporate, StarBiz, and affluent urban segments.',
+      weapon: 'Clean 0-duplicate ads.txt (3,588 lines), aggressive Private Marketplace (PMP) floor discipline, and deterministic contextual taxonomy.',
+      adopt: 'Enforce strict PMP floor discipline, zero duplicate SPO lines, and contextual category packages for Tier-1 enterprise buyers.',
+      wedge: 'The Star skews urban English; Karangkraf dominates mass Bahasa Malaysia + semi-urban/heartland + English Sinar Daily bilingual reach.'
+    },
+    kg: {
+      name: 'KG Media / Kompas Gramedia (Indonesia)',
+      model: 'Indonesia\'s largest multi-platform media, book publishing (Gramedia), research, and events conglomerate.',
+      weapon: 'Successful paid journalism paywall (Kompas.id) alongside 100+ web property SSO first-party data.',
+      adopt: 'Mirror KG Media\'s dual engine: link book publishing + editorial journalism + events into one authenticated subscription and 1P data fly-wheel.',
+      wedge: 'KG Media carries heavy legacy ads.txt bloat (11,520 lines, 6,300 duplicates). Karangkraf can leapfrog on AdOps cleanliness and Malaysia-Brunei-Singapore Islamic verticalization.'
+    },
+    sph: {
+      name: 'SPH Media (Singapore)',
+      model: 'Public-trust restructured media publisher operating The Straits Times, Lianhe Zaobao, and Berita Harian (SG).',
+      weapon: 'Regional gold-standard SPO hygiene: straitstimes.com runs just 182 ads.txt lines, 0 duplicates, 67 SSPs, and 64.3% reseller share, protecting premium CPMs.',
+      adopt: 'Use SPH Media\'s 182-line ads.txt discipline as Karangkraf\'s target north star for Project CleanPipe.',
+      wedge: 'SPH operates inside a mature city-state ceiling; Karangkraf has high-growth Malaysian youth, Halal SME, and cross-border Nusantara expansion headroom.'
+    }
+  };
+
+  var ARCH_DETAILS = {
+    touchpoints: {
+      title: 'Layer 1: Audience Touchpoints',
+      existing: 'Sinar Harian, Sinar Daily, SinarPlus, Sinar Bestari, Karangkraf Mall, SinarLife App, and 49%-owned seeNI portals.',
+      added: 'Standardized UTM governance, single cross-domain GA4 measurement plan, and contextual commerce embeds on lifestyle/education pages.',
+      owner: 'Owner: Editorial Product + Web Engineering · SLA: 99.9% tag parity'
+    },
+    identity: {
+      title: 'Layer 2: PDPA Consent & Karangkraf ID Graph',
+      existing: 'Netcore Smartech + Hansel CDP, Google One Tap GSI, ID5 telemetry, Sinar Premium & Karangkraf Mall logins.',
+      added: 'PDPA Amendment 2024/2026 Consent Management Platform (CMP), deterministic hashed Karangkraf ID, GAM PPID transmission, and seeNI clean-room overlap.',
+      owner: 'Owner: Data Analyst + DPO / Legal · SLA: 100% consent-gated activation'
+    },
+    yield: {
+      title: 'Layer 3: Programmatic Yield & Ad Quality',
+      existing: 'Google Ad Manager (GAM), AnyMind Prebid wrapper, Pubstack telemetry, Sparteo, Vidoomy, FreeWheel.',
+      added: 'Clean <400-line ads.txt, zero pop-under/redirect affiliate demand, 8-slot lazy-loaded layout, <=800ms timeout cap, geo-tiered Unified Pricing Rules.',
+      owner: 'Owner: Digital Ad Operations · SLA: Active View >=70%, Discrepancy <5%'
+    },
+    warehouse: {
+      title: 'Layer 4: BigQuery + dbt Revenue Warehouse',
+      existing: 'Newsroom BI events, Microsoft Clarity behavior data, raw GAM & SSP CSV/API exports.',
+      added: 'Automated daily BigQuery ingestion modeled with dbt-core SQL tests joining AdX/Prebid revenue, GA4 sessions, Premium subs, and Mall orders.',
+      owner: 'Owner: Data Analyst · SLA: Daily 08:30 MYT Slack/Email health digest'
+    },
+    activation: {
+      title: 'Layer 5: Commercial & Executive Activation',
+      existing: 'Direct sales team (advertising@sinarharian.com.my), Sinar Premium tiers (RM7.90–RM205.90), Shopee/TikTok Shop.',
+      added: 'Rebuilt advertising.karangkraf.com portal, 6 vertical 1P PMPs, Karangkraf Plus bundle, Looker Studio executive KPI suite, and /llms.txt AEO monitor.',
+      owner: 'Owner: AdOps + Commercial Sales + Management · SLA: Weekly yield & ROAS review'
+    }
+  };
+
+  var SQL_PLAYBOOK = {
+    discrepancy: {
+      title: 'Daily GAM vs. SSP Revenue & Impression Discrepancy Guard',
+      desc: 'Flags any SSP partner or domain where impression discrepancy or net revenue variance exceeds 5% day-over-day.',
+      sql: "WITH gam AS (\n  SELECT date, site_domain, ssp_partner, SUM(impressions) AS gam_imps, SUM(net_rev_myr) AS gam_myr\n  FROM `karangkraf_dw.mart_gam_daily`\n  WHERE date >= DATE_SUB(CURRENT_DATE('Asia/Kuala_Lumpur'), INTERVAL 7 DAY)\n  GROUP BY 1, 2, 3\n),\nssp AS (\n  SELECT date, site_domain, ssp_partner, SUM(impressions) AS ssp_imps, SUM(net_rev_myr) AS ssp_myr\n  FROM `karangkraf_dw.stg_ssp_exports`\n  WHERE date >= DATE_SUB(CURRENT_DATE('Asia/Kuala_Lumpur'), INTERVAL 7 DAY)\n  GROUP BY 1, 2, 3\n)\nSELECT\n  g.date, g.site_domain, g.ssp_partner,\n  g.gam_imps, s.ssp_imps,\n  SAFE_DIVIDE(g.gam_imps - s.ssp_imps, g.gam_imps) AS imp_disc_pct,\n  ROUND(g.gam_myr - s.ssp_myr, 2) AS rev_gap_myr\nFROM gam g\nJOIN ssp s USING (date, site_domain, ssp_partner)\nWHERE ABS(SAFE_DIVIDE(g.gam_imps - s.ssp_imps, g.gam_imps)) > 0.05\n   OR ABS(SAFE_DIVIDE(g.gam_myr - s.ssp_myr, NULLIF(g.gam_myr, 0))) > 0.05\nORDER BY g.date DESC, ABS(rev_gap_myr) DESC;"
+    },
+    latency: {
+      title: 'Prebid Header Bidding Timeout & Bidder Efficiency Monitor',
+      desc: 'Identifies high-latency bidders breaching the 800ms mobile threshold with low win rates so AdOps can prune dead weight.',
+      sql: "SELECT\n  bidder_code,\n  device_category,\n  COUNT(*) AS bid_requests,\n  ROUND(AVG(response_time_ms), 0) AS avg_latency_ms,\n  ROUND(APPROX_QUANTILES(response_time_ms, 100)[OFFSET(95)], 0) AS p95_latency_ms,\n  ROUND(SAFE_DIVIDE(COUNTIF(is_timeout), COUNT(*)) * 100, 2) AS timeout_rate_pct,\n  ROUND(SAFE_DIVIDE(COUNTIF(is_win), COUNT(*)) * 100, 2) AS win_rate_pct,\n  ROUND(SUM(winning_cpm_myr) / 1000, 2) AS won_revenue_myr\nFROM `karangkraf_dw.fct_pubstack_auctions`\nWHERE event_date = DATE_SUB(CURRENT_DATE('Asia/Kuala_Lumpur'), INTERVAL 1 DAY)\nGROUP BY 1, 2\nHAVING avg_latency_ms > 800 OR (timeout_rate_pct > 15.0 AND win_rate_pct < 1.5)\nORDER BY timeout_rate_pct DESC, bid_requests DESC;"
+    },
+    floors: {
+      title: 'Geo-Tiered Floor Price Elasticity (Klang Valley vs. States vs. Nusantara)',
+      desc: 'Measures fill rate vs. eCPM lift across Malaysia regions and diaspora markets to tune GAM Unified Pricing Rules weekly.',
+      sql: "SELECT\n  CASE\n    WHEN geo_region IN ('Selangor', 'Kuala Lumpur', 'Putrajaya') THEN 'Tier-1 Klang Valley'\n    WHEN country_code IN ('SG', 'BN') THEN 'Tier-1 SG/Brunei Diaspora'\n    WHEN country_code = 'MY' THEN 'Tier-2 Malaysia States'\n    ELSE 'Rest of Nusantara / RoW'\n  END AS geo_tier,\n  ad_unit_group,\n  SUM(ad_requests) AS requests,\n  ROUND(SAFE_DIVIDE(SUM(impressions), SUM(ad_requests)) * 100, 2) AS fill_rate_pct,\n  ROUND(SAFE_DIVIDE(SUM(active_view_viewable), SUM(active_view_measurable)) * 100, 2) AS viewability_pct,\n  ROUND(SAFE_DIVIDE(SUM(net_rev_myr) * 1000, SUM(impressions)), 2) AS effective_ecpm_myr\nFROM `karangkraf_dw.mart_gam_geo_daily`\nWHERE date >= DATE_SUB(CURRENT_DATE('Asia/Kuala_Lumpur'), INTERVAL 14 DAY)\nGROUP BY 1, 2\nORDER BY geo_tier, effective_ecpm_myr DESC;"
+    },
+    paywall: {
+      title: 'Sinar Premium Conversion & Affiliate Redirect Leak Guard',
+      desc: 'Tracks paywall drop-offs and abnormal outbound tab exits to catch rogue pop-under scripts within an hour of deployment.',
+      sql: "SELECT\n  DATE_TRUNC(event_timestamp, HOUR) AS hour_myt,\n  COUNTIF(event_name = 'premium_article_view') AS premium_views,\n  COUNTIF(event_name = 'paywall_cta_click') AS cta_clicks,\n  COUNTIF(event_name = 'unsolicited_tab_blur' OR outbound_domain LIKE '%shopee%') AS suspect_exits,\n  COUNTIF(event_name = 'subscription_purchase') AS paid_conversions,\n  ROUND(SAFE_DIVIDE(COUNTIF(event_name = 'subscription_purchase'), NULLIF(COUNTIF(event_name = 'premium_article_view'), 0)) * 100, 2) AS cvr_pct\nFROM `karangkraf_dw.fct_ga4_funnel_events`\nWHERE event_timestamp >= TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR)\nGROUP BY 1\nHAVING suspect_exits > 20 OR cvr_pct < 0.35\nORDER BY hour_myt DESC;"
+    }
+  };
+
+  /* 1. Scroll progress & Jump selector */
+  var progressFill = document.getElementById('reading-progress');
+  var jumpSelect = document.getElementById('jump-select');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide-section'));
+
+  function updateScrollProgress() {
+    if (document.body.classList.contains('deck-mode')) {
+      var activeIdx = slides.findIndex(function (s) { return s.classList.contains('is-active-slide'); });
+      var pct = slides.length ? ((activeIdx + 1) / slides.length) * 100 : 0;
+      progressFill.style.width = pct.toFixed(1) + '%';
+      return;
+    }
+    var docH = document.documentElement.scrollHeight - window.innerHeight;
+    var pctScroll = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+    progressFill.style.width = pctScroll.toFixed(1) + '%';
+  }
+
+  window.addEventListener('scroll', updateScrollProgress, { passive: true });
+
+  if (jumpSelect) {
+    jumpSelect.addEventListener('change', function () {
+      var id = jumpSelect.value;
+      var targetIdx = slides.findIndex(function (s) { return s.id === id; });
+      if (targetIdx === -1) return;
+      if (document.body.classList.contains('deck-mode')) {
+        setActiveSlide(targetIdx);
+      } else {
+        slides[targetIdx].scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  /* 2. Deck Mode & Presenter Notes */
+  var currentSlideIdx = 0;
+  var deckToggleBtn = document.getElementById('deck-mode-toggle');
+  var deckPrevBtn = document.getElementById('deck-prev');
+  var deckNextBtn = document.getElementById('deck-next');
+  var deckExitBtn = document.getElementById('deck-exit');
+  var deckNotesToggle = document.getElementById('deck-notes-toggle');
+  var deckCounter = document.getElementById('deck-counter');
+  var deckTitle = document.getElementById('deck-slide-title');
+  var notesText = document.getElementById('presenter-notes-text');
+
+  function setActiveSlide(idx) {
+    currentSlideIdx = Math.max(0, Math.min(slides.length - 1, idx));
+    slides.forEach(function (s, i) {
+      s.classList.toggle('is-active-slide', i === currentSlideIdx);
+    });
+    var activeSlide = slides[currentSlideIdx];
+    if (deckCounter) deckCounter.textContent = 'Slide ' + (currentSlideIdx + 1) + ' / ' + slides.length;
+    if (deckTitle) deckTitle.textContent = activeSlide.getAttribute('data-slide-title') || '';
+    if (notesText) notesText.textContent = activeSlide.getAttribute('data-notes') || '';
+    if (jumpSelect) jumpSelect.value = activeSlide.id;
+    if (deckPrevBtn) deckPrevBtn.disabled = currentSlideIdx === 0;
+    if (deckNextBtn) deckNextBtn.disabled = currentSlideIdx === slides.length - 1;
+    updateScrollProgress();
+    window.scrollTo({ top: 0 });
+  }
+
+  function toggleDeckMode(forceState) {
+    var enable = typeof forceState === 'boolean' ? forceState : !document.body.classList.contains('deck-mode');
+    document.body.classList.toggle('deck-mode', enable);
+    if (deckToggleBtn) {
+      deckToggleBtn.setAttribute('aria-pressed', enable ? 'true' : 'false');
+      deckToggleBtn.textContent = enable ? 'Exit Deck Mode' : 'Presentation Deck Mode';
+    }
+    if (enable) {
+      setActiveSlide(currentSlideIdx);
+    } else {
+      document.body.classList.remove('notes-open');
+      if (deckNotesToggle) deckNotesToggle.setAttribute('aria-pressed', 'false');
+      updateScrollProgress();
+    }
+  }
+
+  if (deckToggleBtn) deckToggleBtn.addEventListener('click', function () { toggleDeckMode(); });
+  if (deckExitBtn) deckExitBtn.addEventListener('click', function () { toggleDeckMode(false); });
+  if (deckPrevBtn) deckPrevBtn.addEventListener('click', function () { setActiveSlide(currentSlideIdx - 1); });
+  if (deckNextBtn) deckNextBtn.addEventListener('click', function () { setActiveSlide(currentSlideIdx + 1); });
+  if (deckNotesToggle) {
+    deckNotesToggle.addEventListener('click', function () {
+      var open = document.body.classList.toggle('notes-open');
+      deckNotesToggle.setAttribute('aria-pressed', open ? 'true' : 'false');
+    });
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (!document.body.classList.contains('deck-mode')) return;
+    var tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowRight' || (e.key === ' ' && tag !== 'BUTTON')) {
+      e.preventDefault();
+      setActiveSlide(currentSlideIdx + 1);
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      setActiveSlide(currentSlideIdx - 1);
+    } else if (e.key === 'Escape') {
+      toggleDeckMode(false);
+    }
+  });
+
+  var printBtn = document.getElementById('export-pdf-btn');
+  if (printBtn) {
+    printBtn.addEventListener('click', function () {
+      var wasDeck = document.body.classList.contains('deck-mode');
+      if (wasDeck) toggleDeckMode(false);
+      window.print();
+    });
+  }
+
+  /* 3. Audit Scorecard Filters & Accordions */
+  var auditFilterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-audit-filter]'));
+  var auditCards = Array.prototype.slice.call(document.querySelectorAll('.audit-card'));
+
+  auditFilterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-audit-filter');
+      auditFilterBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      auditCards.forEach(function (card) {
+        var sev = card.getAttribute('data-severity');
+        card.hidden = !(f === 'all' || sev === f);
+      });
+    });
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('.audit-toggle')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      btn.textContent = expanded ? 'Inspect Forensic Evidence' : 'Hide Forensic Evidence';
+      panel.hidden = expanded;
+    });
+  });
+
+  /* 4. Live ads.txt Benchmark SVG + Sortable Table */
+  var spoMetric = 'total';
+  var spoCohort = 'all';
+  var spoSortKey = 'total';
+  var spoSortAsc = false;
+
+  var spoSvg = document.getElementById('spo-chart-svg');
+  var spoTbody = document.getElementById('spo-table-body');
+
+  function formatMetricVal(val, metric) {
+    if (metric === 'resellerPct') return val.toFixed(1) + '%';
+    return val.toLocaleString('en-US');
+  }
+
+  function renderSpo() {
+    var rows = SPO_DATA.filter(function (r) {
+      return spoCohort === 'all' || r.cohort === spoCohort;
+    }).slice();
+
+    rows.sort(function (a, b) {
+      var va = a[spoSortKey];
+      var vb = b[spoSortKey];
+      if (typeof va === 'string') return spoSortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+      return spoSortAsc ? va - vb : vb - va;
+    });
+
+    if (spoTbody) {
+      spoTbody.innerHTML = rows.map(function (r) {
+        var cls = r.cohort === 'karangkraf' ? 'row-karangkraf' : (r.domain === 'straitstimes.com' ? 'row-gold' : '');
+        return '<tr class="' + cls + '">' +
+          '<td><code>' + r.domain + '</code></td>' +
+          '<td>' + r.group + '</td>' +
+          '<td class="tabular-nums">' + r.total.toLocaleString('en-US') + '</td>' +
+          '<td class="tabular-nums">' + r.dupes.toLocaleString('en-US') + '</td>' +
+          '<td class="tabular-nums">' + r.direct.toLocaleString('en-US') + '</td>' +
+          '<td class="tabular-nums">' + r.resellerPct.toFixed(1) + '%</td>' +
+          '<td class="tabular-nums">' + r.ssps.toLocaleString('en-US') + '</td>' +
+          '</tr>';
+      }).join('');
+    }
+
+    if (spoSvg) {
+      var chartRows = rows.slice().sort(function (a, b) { return b[spoMetric] - a[spoMetric]; });
+      var maxVal = Math.max.apply(null, chartRows.map(function (r) { return r[spoMetric]; }).concat([1]));
+      if (spoMetric === 'resellerPct') maxVal = 100;
+
+      var topPad = 24;
+      var rowH = 34;
+      var leftX = 245;
+      var barMaxW = 575;
+      var totalH = topPad + chartRows.length * rowH + 22;
+      spoSvg.setAttribute('viewBox', '0 0 920 ' + totalH);
+
+      var svgParts = ['<title id="spo-svg-title">Competitive ads.txt Supply Path Optimization Chart</title>'];
+      chartRows.forEach(function (r, idx) {
+        var y = topPad + idx * rowH;
+        var val = r[spoMetric];
+        var w = Math.max(4, (val / maxVal) * barMaxW);
+        var fill = r.cohort === 'karangkraf' ? 'var(--brand-crimson)' : (r.domain === 'straitstimes.com' ? 'var(--signal-emerald)' : 'var(--ink-secondary)');
+        svgParts.push(
+          '<text x="' + (leftX - 12) + '" y="' + (y + 16) + '" text-anchor="end" font-size="13" font-weight="' + (r.cohort === 'karangkraf' ? '700' : '500') + '" fill="var(--ink-primary)">' + r.domain + '</text>' +
+          '<rect x="' + leftX + '" y="' + (y + 3) + '" width="' + barMaxW + '" height="18" rx="3" fill="var(--bg-surface)" />' +
+          '<rect x="' + leftX + '" y="' + (y + 3) + '" width="' + w.toFixed(1) + '" height="18" rx="3" fill="' + fill + '" />' +
+          '<text x="' + (leftX + w + 8) + '" y="' + (y + 16) + '" font-size="13" font-weight="700" fill="var(--ink-primary)">' + formatMetricVal(val, spoMetric) + '</text>'
+        );
+      });
+      spoSvg.innerHTML = svgParts.join('');
+    }
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-spo-metric]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      spoMetric = btn.getAttribute('data-spo-metric');
+      spoSortKey = spoMetric;
+      spoSortAsc = false;
+      document.querySelectorAll('[data-spo-metric]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      renderSpo();
+    });
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-spo-cohort]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      spoCohort = btn.getAttribute('data-spo-cohort');
+      document.querySelectorAll('[data-spo-cohort]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      renderSpo();
+    });
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-sort-key]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-sort-key');
+      if (spoSortKey === key) spoSortAsc = !spoSortAsc;
+      else { spoSortKey = key; spoSortAsc = key === 'domain'; }
+      renderSpo();
+    });
+  });
+
+  /* 5. Competitor Tabs */
+  var compBody = document.getElementById('comp-panel-body');
+  function renderCompetitor(key) {
+    var c = COMPETITORS[key];
+    if (!c || !compBody) return;
+    compBody.innerHTML =
+      '<h3 style="font-size:22px; margin-bottom:12px;">' + c.name + '</h3>' +
+      '<div class="split-2">' +
+        '<div><p><strong>Operating Model:</strong> ' + c.model + '</p>' +
+        '<p><strong>Signature AdOps / Data Weapon:</strong> ' + c.weapon + '</p></div>' +
+        '<div><p><strong>Playbook to Adopt:</strong> ' + c.adopt + '</p>' +
+        '<p style="color:var(--brand-crimson);"><strong>Karangkraf Asymmetric Wedge:</strong> ' + c.wedge + '</p></div>' +
+      '</div>';
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-comp-tab]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('[data-comp-tab]').forEach(function (b) { b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+      renderCompetitor(btn.getAttribute('data-comp-tab'));
+    });
+  });
+
+  /* 6. Interactive Revenue & Yield Simulator */
+  var SIM_PRESETS = {
+    conservative: { pv: 18, ecpm: 3.5, lift: 15, auth: 10, subs: 10000, comm: 1.2 },
+    base: { pv: 22, ecpm: 4.2, lift: 24, auth: 18, subs: 20000, comm: 2.4 },
+    stretch: { pv: 32, ecpm: 5.0, lift: 32, auth: 28, subs: 45000, comm: 5.5 }
+  };
+
+  var elPv = document.getElementById('sim-pv');
+  var elEcpm = document.getElementById('sim-ecpm');
+  var elLift = document.getElementById('sim-lift');
+  var elAuth = document.getElementById('sim-auth');
+  var elSubs = document.getElementById('sim-subs');
+  var elComm = document.getElementById('sim-comm');
+
+  function fmtRm(val) {
+    if (val >= 1e6) return 'RM ' + (val / 1e6).toFixed(2) + 'M';
+    if (val >= 1e3) return 'RM ' + (val / 1e3).toFixed(1) + 'K';
+    return 'RM ' + val.toFixed(0);
+  }
+
+  function updateSimulator() {
+    if (!elPv) return;
+    var pv = parseFloat(elPv.value);
+    var ecpm = parseFloat(elEcpm.value);
+    var liftPct = parseFloat(elLift.value) / 100;
+    var authPct = parseFloat(elAuth.value) / 100;
+    var subs = parseFloat(elSubs.value);
+    var commM = parseFloat(elComm.value);
+
+    document.getElementById('val-pv').textContent = pv.toFixed(1) + 'M';
+    document.getElementById('val-ecpm').textContent = 'RM ' + ecpm.toFixed(2);
+    document.getElementById('val-lift').textContent = '+' + Math.round(liftPct * 100) + '%';
+    document.getElementById('val-auth').textContent = Math.round(authPct * 100) + '%';
+    document.getElementById('val-subs').textContent = subs.toLocaleString('en-US');
+    document.getElementById('val-comm').textContent = 'RM ' + commM.toFixed(2) + 'M';
+
+    var slotsPerPv = 3.0;
+    var impsInThousandsMo = pv * 1000 * slotsPerPv;
+    var baseProgMo = impsInThousandsMo * ecpm;
+    var spoUpliftMo = baseProgMo * liftPct;
+    var idUpliftMo = (baseProgMo + spoUpliftMo) * authPct * 0.38;
+    var progUpliftMo = spoUpliftMo + idUpliftMo;
+
+    var spoYr = spoUpliftMo * 12;
+    var idYr = idUpliftMo * 12;
+    var subsYr = subs * 71.90;
+    var commYr = commM * 1e6;
+    var totalYr = spoYr + idYr + subsYr + commYr;
+
+    var baseRpm = ecpm * slotsPerPv;
+    var newRpm = ((baseProgMo + progUpliftMo) / (pv * 1000));
+
+    document.getElementById('sim-total-yr').textContent = fmtRm(totalYr);
+    document.getElementById('hero-uplift-readout').textContent = fmtRm(totalYr);
+    document.getElementById('sim-rpm-shift').textContent = 'RM ' + baseRpm.toFixed(2) + ' \u2192 RM ' + newRpm.toFixed(2);
+    document.getElementById('sim-prog-mo').textContent = fmtRm(progUpliftMo);
+    document.getElementById('sim-nonad-yr').textContent = fmtRm(subsYr + commYr);
+
+    var printSummary = document.getElementById('sim-print-summary');
+    if (printSummary) {
+      printSummary.innerHTML = '<strong>Active Scenario Inputs:</strong> ' + pv.toFixed(1) + 'M monthly pageviews &middot; RM ' +
+        ecpm.toFixed(2) + ' base eCPM &middot; +' + Math.round(liftPct * 100) + '% SPO/Viewability lift &middot; ' +
+        Math.round(authPct * 100) + '% Karangkraf ID auth share &middot; ' + subs.toLocaleString('en-US') +
+        ' incremental subs &middot; RM ' + commM.toFixed(2) + 'M Mall uplift.';
+    }
+
+    var bridgeSvg = document.getElementById('sim-bridge-svg');
+    if (bridgeSvg) {
+      var bars = [
+        { label: 'SPO & Viewability Lift', val: spoYr, color: 'var(--ink-secondary)' },
+        { label: 'Karangkraf ID 1P PMP', val: idYr, color: 'var(--brand-crimson)' },
+        { label: 'Karangkraf Plus Subs', val: subsYr, color: 'var(--signal-amber)' },
+        { label: 'Mall & Retail Media', val: commYr, color: 'var(--signal-emerald)' },
+        { label: 'Total Annual Uplift', val: totalYr, color: 'var(--bg-ink)' }
+      ];
+      var maxB = Math.max(totalYr, 1);
+      var parts = ['<title id="sim-svg-title">Modeled Annual Incremental Revenue Breakdown</title>'];
+      bars.forEach(function (b, i) {
+        var y = 20 + i * 48;
+        var w = Math.max(6, (b.val / maxB) * 410);
+        parts.push(
+          '<text x="200" y="' + (y + 18) + '" text-anchor="end" font-size="13.5" font-weight="' + (i === 4 ? '700' : '600') + '" fill="var(--ink-primary)">' + b.label + '</text>' +
+          '<rect x="214" y="' + (y + 3) + '" width="410" height="22" rx="3" fill="var(--bg-surface)" />' +
+          '<rect x="214" y="' + (y + 3) + '" width="' + w.toFixed(1) + '" height="22" rx="3" fill="' + b.color + '" />' +
+          '<text x="' + (224 + w) + '" y="' + (y + 19) + '" font-size="13.5" font-weight="700" fill="var(--ink-primary)">' + fmtRm(b.val) + '</text>'
+        );
+      });
+      bridgeSvg.innerHTML = parts.join('');
+    }
+  }
+
+  [elPv, elEcpm, elLift, elAuth, elSubs, elComm].forEach(function (el) {
+    if (el) el.addEventListener('input', updateSimulator);
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-sim-preset]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var p = SIM_PRESETS[btn.getAttribute('data-sim-preset')];
+      if (!p) return;
+      document.querySelectorAll('[data-sim-preset]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      elPv.value = p.pv;
+      elEcpm.value = p.ecpm;
+      elLift.value = p.lift;
+      elAuth.value = p.auth;
+      elSubs.value = p.subs;
+      elComm.value = p.comm;
+      updateSimulator();
+    });
+  });
+
+  /* 7. Architecture Node Inspector */
+  var archInspector = document.getElementById('arch-inspector');
+  function renderArchNode(key) {
+    var d = ARCH_DETAILS[key];
+    if (!d || !archInspector) return;
+    archInspector.innerHTML =
+      '<p class="section-kicker" style="margin-bottom:4px;">Architecture Specification</p>' +
+      '<h3 style="font-size:21px; margin-bottom:12px;">' + d.title + '</h3>' +
+      '<p><strong>Existing Karangkraf Tools Retained:</strong> ' + d.existing + '</p>' +
+      '<p><strong>New Integration Layer Added:</strong> ' + d.added + '</p>' +
+      '<p style="margin-bottom:0; color:var(--brand-crimson); font-weight:600;">' + d.owner + '</p>';
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-arch-node]')).forEach(function (node) {
+    node.addEventListener('click', function () { renderArchNode(node.getAttribute('data-arch-node')); });
+    node.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        renderArchNode(node.getAttribute('data-arch-node'));
+      }
+    });
+  });
+
+  /* 8. SQL Playbook Tabs & Copy */
+  var sqlTitle = document.getElementById('sql-title');
+  var sqlDesc = document.getElementById('sql-desc');
+  var sqlCode = document.getElementById('sql-code-block');
+  var copySqlBtn = document.getElementById('copy-sql-btn');
+
+  function renderSql(key) {
+    var s = SQL_PLAYBOOK[key];
+    if (!s || !sqlCode) return;
+    sqlTitle.textContent = s.title;
+    sqlDesc.textContent = s.desc;
+    sqlCode.textContent = s.sql;
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-sql-tab]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('[data-sql-tab]').forEach(function (b) { b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+      renderSql(btn.getAttribute('data-sql-tab'));
+    });
+  });
+
+  if (copySqlBtn) {
+    copySqlBtn.addEventListener('click', function () {
+      var text = sqlCode ? sqlCode.textContent : '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          copySqlBtn.textContent = 'Copied';
+          setTimeout(function () { copySqlBtn.textContent = 'Copy SQL'; }, 1600);
+        });
+      }
+    });
+  }
+
+  /* 9. 90-Day Plan Workstream Filter */
+  var planBtns = Array.prototype.slice.call(document.querySelectorAll('[data-plan-filter]'));
+  var taskItems = Array.prototype.slice.call(document.querySelectorAll('.task-item'));
+
+  planBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var stream = btn.getAttribute('data-plan-filter');
+      planBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      taskItems.forEach(function (item) {
+        item.hidden = !(stream === 'all' || item.getAttribute('data-stream') === stream);
+      });
+    });
+  });
+
+  /* Initial Render */
+  renderSpo();
+  renderCompetitor('rev');
+  updateSimulator();
+  renderArchNode('identity');
+  renderSql('discrepancy');
+  updateScrollProgress();
+})();
+
+  </script>
+</body>
+</html>

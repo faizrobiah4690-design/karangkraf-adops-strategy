@@ -1,0 +1,404 @@
+<!-- SECTION 7: INTERACTIVE REVENUE & ADOPS YIELD SIMULATOR -->
+<section id="sec-simulator" class="slide-section" data-slide-title="Interactive Revenue & AdOps Yield Simulator" data-notes="Invite the panel to test assumptions live. Even under conservative settings, cleaning SPO, eliminating pop-under leaks, activating 18% authenticated Karangkraf ID PMPs, and bundling Sinar Premium with Karangkraf Mall generates RM 6.99M+ in illustrative annual incremental revenue with near-zero new software spend." aria-labelledby="h-sim">
+  <div class="section-header">
+    <p class="section-kicker">Interactive Financial &amp; Yield Model</p>
+    <h2 id="h-sim" class="section-title">Model Karangkraf's Annual Incremental Revenue Potential</h2>
+    <p class="section-lead">Adjust traffic, programmatic lift, authenticated identity share, and commerce assumptions to inspect modeled upside.</p>
+  </div>
+
+  <div class="disclosure-banner" style="margin-top:0; margin-bottom:20px;">
+    <strong>Non-Proprietary Scenario Model:</strong> Baseline traffic (22M monthly network pageviews across Sinar Harian, Sinar Daily, SinarPlus, and lifestyle touchpoints) is calibrated to public Similarweb averages; revenue outputs are illustrative mathematical projections for strategic planning.
+  </div>
+
+  <div class="sim-print-summary" id="sim-print-summary"></div>
+
+  <div class="sim-layout">
+    <div class="panel sim-controls-col">
+      <div class="filter-group" style="margin-bottom:18px;" role="group" aria-label="Simulator scenario presets">
+        <button type="button" class="filter-btn" data-sim-preset="conservative" aria-pressed="false">Conservative</button>
+        <button type="button" class="filter-btn" data-sim-preset="base" aria-pressed="true">Base Case</button>
+        <button type="button" class="filter-btn" data-sim-preset="stretch" aria-pressed="false">Regional #1 Stretch</button>
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-pv">Monthly Network Pageviews</label>
+          <span class="slider-val tabular-nums" id="val-pv">22.0M</span>
+        </div>
+        <input id="sim-pv" type="range" min="15" max="45" step="0.5" value="22">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-ecpm">Baseline Blended Display eCPM (RM)</label>
+          <span class="slider-val tabular-nums" id="val-ecpm">RM 4.20</span>
+        </div>
+        <input id="sim-ecpm" type="range" min="2.5" max="8.0" step="0.1" value="4.2">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-lift">SPO + Floor + Viewability eCPM Lift (%)</label>
+          <span class="slider-val tabular-nums" id="val-lift">+24%</span>
+        </div>
+        <input id="sim-lift" type="range" min="5" max="40" step="1" value="24">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-auth">Karangkraf ID Authenticated Share (%)</label>
+          <span class="slider-val tabular-nums" id="val-auth">18%</span>
+        </div>
+        <input id="sim-auth" type="range" min="5" max="35" step="1" value="18">
+      </div>
+
+      <div class="slider-group">
+        <div class="slider-head">
+          <label for="sim-subs">Karangkraf Plus Incremental Paid Subs</label>
+          <span class="slider-val tabular-nums" id="val-subs">20,000</span>
+        </div>
+        <input id="sim-subs" type="range" min="5000" max="60000" step="1000" value="20000">
+      </div>
+
+      <div class="slider-group" style="margin-bottom:0;">
+        <div class="slider-head">
+          <label for="sim-comm">Mall Contextual &amp; Retail Media Uplift (RM M/yr)</label>
+          <span class="slider-val tabular-nums" id="val-comm">RM 2.40M</span>
+        </div>
+        <input id="sim-comm" type="range" min="0.5" max="8.0" step="0.1" value="2.4">
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="kpi-grid-4" style="margin-bottom:18px;">
+        <div class="kpi-box kpi-box--accent">
+          <span class="kpi-label">Annual Incremental Revenue</span>
+          <span class="kpi-figure tabular-nums" id="sim-total-yr">RM 6.99M</span>
+          <span class="kpi-note">Combined AdOps, 1P PMP, Subs &amp; Commerce</span>
+        </div>
+        <div class="kpi-box kpi-box--emerald">
+          <span class="kpi-label">Effective Page RPM Shift</span>
+          <span class="kpi-figure tabular-nums" id="sim-rpm-shift">RM 12.60 &rarr; RM 16.49</span>
+          <span class="kpi-note">At normalized 3.0 viewability-weighted slots/pv</span>
+        </div>
+        <div class="kpi-box">
+          <span class="kpi-label">Monthly Programmatic + 1P Uplift</span>
+          <span class="kpi-figure tabular-nums" id="sim-prog-mo">RM 262.9K</span>
+          <span class="kpi-note">SPO cleanup + +38% PMP CPM on auth traffic</span>
+        </div>
+        <div class="kpi-box">
+          <span class="kpi-label">Est. Annual Subs + Commerce</span>
+          <span class="kpi-figure tabular-nums" id="sim-nonad-yr">RM 3.84M</span>
+          <span class="kpi-note">Subs modeled at RM 71.90/yr Sinar Premium base</span>
+        </div>
+      </div>
+
+      <div class="chart-frame">
+        <svg id="sim-bridge-svg" viewBox="0 0 760 270" role="img" aria-labelledby="sim-svg-title">
+          <title id="sim-svg-title">Modeled Annual Incremental Revenue Breakdown</title>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 8: UNIFIED DATA & ADOPS TECHNICAL ARCHITECTURE -->
+<section id="sec-arch" class="slide-section" data-slide-title="Unified Data & AdOps Architecture" data-notes="Emphasize pragmatism: we do not rip and replace Karangkraf's existing investments. We keep GAM, AnyMind/Pubstack, Netcore Smartech, Newsroom BI, and ID5, then build the missing glue layer—a PDPA CMP, Karangkraf ID PPID bridge, and BigQuery plus dbt warehouse." aria-labelledby="h-arch">
+  <div class="section-header">
+    <p class="section-kicker">Systems Integration Blueprint</p>
+    <h2 id="h-arch" class="section-title">Connecting Karangkraf's Existing MarTech into One Revenue Graph</h2>
+    <p class="section-lead">Click any architecture layer to inspect which tools Karangkraf already owns, what glue layer is added, and who owns the SLA.</p>
+  </div>
+
+  <div class="arch-grid">
+    <div class="panel">
+      <div class="chart-frame">
+        <svg id="arch-map-svg" viewBox="0 0 740 430" role="group" aria-labelledby="arch-svg-title">
+          <title id="arch-svg-title">Karangkraf Unified Data and AdOps Architecture Map</title>
+          <defs>
+            <marker id="arrow-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ink-muted)" />
+            </marker>
+          </defs>
+
+          <!-- Layer 1 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="touchpoints" aria-label="Layer 1: Audience Touchpoints">
+            <rect x="20" y="16" width="700" height="68" rx="6" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+            <text x="40" y="42" font-size="14" font-weight="700" fill="var(--brand-crimson)">LAYER 1 &middot; AUDIENCE TOUCHPOINTS</text>
+            <text x="40" y="65" font-size="14" fill="var(--ink-primary)">Sinar Harian &bull; Sinar Daily &bull; SinarPlus &bull; Karangkraf Mall &bull; SinarLife App &bull; seeNI Clean Room</text>
+          </g>
+
+          <line x1="370" y1="84" x2="370" y2="104" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 2 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="identity" aria-label="Layer 2: PDPA Consent and Karangkraf ID">
+            <rect x="20" y="106" width="700" height="68" rx="6" fill="var(--brand-crimson-soft)" stroke="var(--brand-crimson)" stroke-width="2" />
+            <text x="40" y="132" font-size="14" font-weight="700" fill="var(--brand-crimson)">LAYER 2 &middot; PDPA CMP &amp; KARANGKRAF ID GRAPH</text>
+            <text x="40" y="155" font-size="14" fill="var(--ink-primary)">PDPA 2024/2026 Granular Consent &bull; Google One Tap &bull; Netcore Smartech &bull; ID5 &bull; Hashed GAM PPID</text>
+          </g>
+
+          <line x1="370" y1="174" x2="370" y2="194" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 3 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="yield" aria-label="Layer 3: Programmatic Yield Engine">
+            <rect x="20" y="196" width="700" height="68" rx="6" fill="var(--bg-surface)" stroke="var(--border-strong)" stroke-width="1.5" />
+            <text x="40" y="222" font-size="14" font-weight="700" fill="var(--brand-crimson)">LAYER 3 &middot; PROGRAMMATIC YIELD &amp; AD QUALITY</text>
+            <text x="40" y="245" font-size="14" fill="var(--ink-primary)">GAM 360 / AdX &bull; Hybrid Prebid (&le;800ms) &bull; Pubstack Telemetry &bull; Geo-Tiered UPR &bull; Clean ads.txt (&lt;400)</text>
+          </g>
+
+          <line x1="370" y1="264" x2="370" y2="284" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 4 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="warehouse" aria-label="Layer 4: BigQuery and dbt Warehouse">
+            <rect x="20" y="286" width="700" height="68" rx="6" fill="var(--signal-emerald-soft)" stroke="var(--signal-emerald)" stroke-width="1.5" />
+            <text x="40" y="312" font-size="14" font-weight="700" fill="var(--signal-emerald)">LAYER 4 &middot; BIGQUERY + DBT REVENUE WAREHOUSE</text>
+            <text x="40" y="335" font-size="14" fill="var(--ink-primary)">GAM Data Transfer + Prebid Logs + Unified GA4 + Newsroom BI + Mall Orders &rarr; Automated QA Tests</text>
+          </g>
+
+          <line x1="370" y1="354" x2="370" y2="374" stroke="var(--ink-muted)" stroke-width="2" marker-end="url(#arrow-head)" />
+
+          <!-- Layer 5 -->
+          <g class="arch-node-btn" tabindex="0" role="button" data-arch-node="activation" aria-label="Layer 5: Commercial and Executive Activation">
+            <rect x="20" y="376" width="700" height="44" rx="6" fill="var(--bg-ink)" stroke="var(--bg-ink)" stroke-width="1.5" />
+            <text x="40" y="403" font-size="14" font-weight="700" fill="var(--ink-on-dark)">LAYER 5 &middot; 6x 1P PMPs &bull; Karangkraf Ads Self-Serve &bull; Looker Yield Alerts &bull; AEO / llms.txt</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="panel" id="arch-inspector" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- SECTION 9: DAY-1 DATA ANALYST SQL PLAYBOOK -->
+<section id="sec-sql" class="slide-section" data-slide-title="Starter SQL & Automated Anomaly Guardrails" data-notes="These are starter BigQuery SQL and anomaly templates designed to complement Google Sheets, Apps Script, and Looker Studio alerts I already build today. I will validate every field name and threshold against Karangkraf's actual GAM, AnyMind, and GA4 schema with Senior AdOps and Engineering." aria-labelledby="h-sql">
+  <div class="section-header">
+    <p class="section-kicker">Production AdOps Analytics</p>
+    <h2 id="h-sql" class="section-title">Four Starter SQL Guardrails Ready to Adapt in Week 1</h2>
+    <p class="section-lead">Copy-ready BigQuery / dbt anomaly templates to adapt alongside Karangkraf's schema under senior AdOps review, paired with the zero-cost Google Sheets and Looker Studio alerts I already build today.</p>
+  </div>
+
+  <div class="panel">
+    <div class="tab-list" role="tablist" aria-label="SQL Guardrail Queries">
+      <button type="button" class="tab-btn" role="tab" aria-selected="true" data-sql-tab="discrepancy">GAM vs. SSP Discrepancy</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sql-tab="latency">Prebid Latency &amp; Win Rate</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sql-tab="floors">Geo-Tiered Floor Elasticity</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sql-tab="paywall">Paywall &amp; Redirect Leak Guard</button>
+    </div>
+
+    <div class="code-header">
+      <div>
+        <h3 id="sql-title" style="font-size:20px;"></h3>
+        <p id="sql-desc" style="margin:4px 0 0; font-size:14px; color:var(--ink-secondary);"></p>
+      </div>
+      <button type="button" class="btn no-print" id="copy-sql-btn">Copy SQL</button>
+    </div>
+    <pre class="code-box"><code id="sql-code-block"></code></pre>
+  </div>
+</section>
+
+<!-- SECTION 10: 30-60-90 DAY EXECUTION PLAN -->
+<section id="sec-90day" class="slide-section" data-slide-title="Capability Fit & 30-60-90 Day Ramp Plan" data-notes="Be completely candid with the panel: I am newer to formal corporate media marketing, so I will spend Weeks 1-2 shadowing senior AdOps, Editorial, IT, and Commercial leads before touching live GAM tags. At the same time, my clinical research data accuracy, HSEQ SOP discipline, SKM Level 3 credential, and PRJ-01 to PRJ-06 automation experience mean I can ship zero-risk QA checks, Looker Studio dashboards, and ads.txt diff sheets from Week 1." aria-labelledby="h-90day">
+  <div class="section-header">
+    <p class="section-kicker">Honest Capability Fit &amp; Execution Contract</p>
+    <h2 id="h-90day" class="section-title">What I Bring on Day 1, Where I Am Learning, and My 90-Day Ramp Plan</h2>
+    <p class="section-lead">Transparent alignment between my proven analytical/automation strengths and my structured Week-1 learning commitment inside Karangkraf's team.</p>
+  </div>
+
+  <div class="capability-grid">
+    <article class="cap-card cap-card--proven">
+      <h3>What I Bring on Day 1 (Proven &amp; Transferable)</h3>
+      <ul class="clean-list">
+        <li><strong>Audit-Grade Data Accuracy:</strong> Former Clinical Research Nurse (protocol compliance, audit-ready reporting, zero-falsification governance) and HSEQ Executive (SOP design, SLA tracking) &mdash; built for PDPA 2024/2026 hygiene and zero-variance reporting.</li>
+        <li><strong>Certified Analytics &amp; MarTech Execution:</strong> SKM Tahap 3 Operasi Pemasaran Digital (<em>Terampil</em>, Oct 2026), 6 Google-Coursera certificates (<strong>99.37%</strong> in Marketing Analytics &amp; Measurement), and 6 working automation builds (<code>PRJ-01</code>&ndash;<code>PRJ-06</code>).</li>
+        <li><strong>Bilingual Malay Content &amp; Social Fluency:</strong> Hands-on TikTok Affiliate video creator (<code>@pesanpesan_exhort</code>: 10s/15s/30s BM hooks) and local business digital marketing since 2021.</li>
+      </ul>
+    </article>
+
+    <article class="cap-card cap-card--growth">
+      <h3>Where I Am Growing &amp; How I Will Adapt Fast</h3>
+      <ul class="clean-list">
+        <li><strong>Candid Career-Transition Honesty:</strong> While I am newer to formal corporate publisher marketing and do not claim prior solo tenure on enterprise GAM 360 or high-traffic Prebid wrappers, I study quickly and verify every assumption with live telemetry.</li>
+        <li><strong>Shadow-First Tag Discipline:</strong> In Weeks 1&ndash;2, I will shadow Senior AdOps, Commercial, Editorial, and IT teams to master Karangkraf's internal AnyMind, GAM, Netcore, and approval SOPs before proposing live production changes.</li>
+        <li><strong>Zero-Risk Early Value:</strong> Every Week-1 deliverable (<code>ads.txt</code> deduplication diffs, 404/522 asset crawlers, daily Looker Studio dashboards, PDPA pixel logs) is non-destructive, reversible, and peer-reviewed.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="control-bar">
+    <div class="filter-group" role="group" aria-label="Filter 90-day tasks by workstream">
+      <button type="button" class="filter-btn" data-plan-filter="all" aria-pressed="true">All Workstreams</button>
+      <button type="button" class="filter-btn" data-plan-filter="adops" aria-pressed="false">AdOps &amp; Yield</button>
+      <button type="button" class="filter-btn" data-plan-filter="data" aria-pressed="false">Data Analytics</button>
+      <button type="button" class="filter-btn" data-plan-filter="growth" aria-pressed="false">B2B &amp; Commerce</button>
+      <button type="button" class="filter-btn" data-plan-filter="pdpa" aria-pressed="false">PDPA &amp; AI Search</button>
+    </div>
+  </div>
+
+  <div class="horizon-grid">
+    <div class="horizon-card">
+      <h3>Days 1&ndash;30: Shadow, Audit &amp; Zero-Risk Hygiene</h3>
+      <div class="task-item" data-stream="adops">
+        <strong>Log &amp; Escalate Affiliate Pop-Under Repro</strong>
+        Shadow Senior AdOps to reproduce Shopee redirect tags and verify blocklists with AnyMind AM on Sinar Harian &amp; Premium routes.
+        <span class="task-owner">Support: Senior AdOps + AnyMind AM &middot; Exit: 0 unsolicited popups</span>
+      </div>
+      <div class="task-item" data-stream="adops">
+        <strong>Prepare Deduplicated <code>ads.txt</code> Diff Sheet</strong>
+        Generate clean &lt;400-line candidate list for Senior AdOps/IT sign-off; flag Sharethrough dead DNS and deprecated Topics script.
+        <span class="task-owner">Support: Senior AdOps + IT Web &middot; Exit: Approved clean file diff</span>
+      </div>
+      <div class="task-item" data-stream="data">
+        <strong>Deploy Link Monitor &amp; Daily Yield Sheet</strong>
+        Adapt <code>PRJ-02</code> HTTP 404/522 monitor and build unified GA4 + GAM + Pubstack daily Looker Studio / BigQuery baseline.
+        <span class="task-owner">Owner: Mohd Faiz (Data Analyst) &middot; Exit: Daily automated morning digest</span>
+      </div>
+      <div class="task-item" data-stream="pdpa">
+        <strong>Compile PDPA 2024/2026 Pixel Register</strong>
+        Inventory Netcore, Clarity, ID5, TikTok &amp; Meta pixels across portals and document vendor data flows for DPO review.
+        <span class="task-owner">Support: Data Analyst + DPO &middot; Exit: Audit-ready register</span>
+      </div>
+    </div>
+
+    <div class="horizon-card">
+      <h3>Days 31&ndash;60: Co-Execute Yield &amp; Portal Fixes</h3>
+      <div class="task-item" data-stream="adops">
+        <strong>Support 8-Slot Lazy-Load A/B Reporting</strong>
+        Track Active View, Prebid latency (&le;800ms), and geo-tiered UPR eCPM lift alongside Senior AdOps and Product teams.
+        <span class="task-owner">Co-Owner: Senior AdOps + Product &middot; Exit: Active View &ge;68%</span>
+      </div>
+      <div class="task-item" data-stream="growth">
+        <strong>QA &amp; Content Support for <code>advertising.karangkraf.com</code></strong>
+        Deliver 2027 reach benchmarks, broken-asset QA list, and updated seeNI references so B2B Sales &amp; Web can relaunch quickly.
+        <span class="task-owner">Co-Owner: B2B Sales + Web Team &middot; Exit: 0 broken portal assets</span>
+      </div>
+      <div class="task-item" data-stream="data">
+        <strong>Assist Karangkraf ID &amp; PPID Field Mapping</strong>
+        Work with Engineering to map Google One Tap, Netcore Smartech, and Sinar Premium IDs into hashed GAM PPID specs.
+        <span class="task-owner">Co-Owner: Engineering + Data &middot; Exit: 10%+ pilot match rate</span>
+      </div>
+      <div class="task-item" data-stream="pdpa">
+        <strong>Draft <code>/llms.txt</code> &amp; Clean Sitemap Specs</strong>
+        Prepare curated <code>/llms.txt</code> and cleaned <code>robots.txt</code> (remove retired grapeshot, add Sitemap) for SEO &amp; IT deployment.
+        <span class="task-owner">Co-Owner: SEO + IT Web &middot; Exit: HTTP 200 validated</span>
+      </div>
+    </div>
+
+    <div class="horizon-card">
+      <h3>Days 61&ndash;90: Scale Dashboards &amp; Commerce ROI</h3>
+      <div class="task-item" data-stream="adops">
+        <strong>Assist Commercial 1P PMP Packaging</strong>
+        Deliver audience sizing, delivery pacing, and post-campaign wrap reports for the 6 vertical PMP segments.
+        <span class="task-owner">Support: Commercial Sales + AdOps &middot; Exit: First 5 agency PMP bookings</span>
+      </div>
+      <div class="task-item" data-stream="growth">
+        <strong>Reconcile BookTok, Shopee &amp; Mall ROAS</strong>
+        Adapt <code>PRJ-05</code>/<code>PRJ-06</code> zero-variance settlement templates to track Karangkraf Mall &amp; Grup Buku editorial UTMs.
+        <span class="task-owner">Owner: Mohd Faiz + Grup Buku &middot; Exit: Weekly net-cash ROAS log</span>
+      </div>
+      <div class="task-item" data-stream="data">
+        <strong>Support seeNI Clean-Room &amp; Yield Alerts</strong>
+        Assist overlap modeling with Astro's seeNI verticals (Mingguan Wanita, Pa&amp;Ma, Nona) and automate discrepancy alerts.
+        <span class="task-owner">Co-Owner: Data + seeNI Lead &middot; Exit: Joint Q3 media insights</span>
+      </div>
+      <div class="task-item" data-stream="growth">
+        <strong>Model Karangkraf Plus &amp; Document SOPs</strong>
+        Build sensitivity analysis for Sinar Premium + Mall bundle pricing and leave documented AdOps &amp; QA SOPs for the team.
+        <span class="task-owner">Support: Subscription Lead + Management &middot; Exit: Approved Q3 pricing spec</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 11: 2027 QUARTERLY ROADMAP -->
+<section id="sec-roadmap" class="slide-section" data-slide-title="2027 Quarterly Roadmap to Regional #1" data-notes="Zoom out to the 12-month horizon: by Q4 2027, Karangkraf moves from fixing leaks in Malaysia to operating an automated SME ad manager, a bundled media-commerce subscription, and cross-border Nusantara sponsorships anchored by World #QuranHour and Sinar Daily." aria-labelledby="h-roadmap">
+  <div class="section-header">
+    <p class="section-kicker">12-Month Regional Trajectory</p>
+    <h2 id="h-roadmap" class="section-title">2027 Quarterly Roadmap from CleanPipe to Nusantara Leadership</h2>
+    <p class="section-lead">Quarterly milestones linking AdOps infrastructure, first-party data monetization, and regional expansion across Malaysia, Brunei, Singapore, and Indonesia.</p>
+  </div>
+
+  <div class="panel">
+    <div class="table-wrap" style="margin-top:0;">
+      <table>
+        <thead>
+          <tr>
+            <th>Quarter</th>
+            <th>Strategic Theme</th>
+            <th>Key Deliverables</th>
+            <th>Success Gate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Q1 2027</strong></td>
+            <td>Core Hygiene &amp; B2B Reset</td>
+            <td>CleanPipe SPO (&lt;400 <code>ads.txt</code> lines), zero affiliate pop-unders, 8-slot lazy load, unified BigQuery + dbt AdOps warehouse, relaunched <code>advertising.karangkraf.com</code></td>
+            <td>Active View &ge;68%; &ge;18% programmatic eCPM lift; 0 broken portal assets</td>
+          </tr>
+          <tr>
+            <td><strong>Q2 2027</strong></td>
+            <td>Identity Graph &amp; First-Party PMPs</td>
+            <td>Karangkraf ID SSO + GAM PPID live across Sinar + Mall + App; PDPA DPO consent center; 6 vertical 1P PMPs; seeNI clean-room audience bridge; <code>/llms.txt</code> AEO baseline</td>
+            <td>15%+ authenticated impressions; +38% PMP CPM premium over open exchange</td>
+          </tr>
+          <tr>
+            <td><strong>Q3 2027</strong></td>
+            <td>Commerce Flywheel &amp; SME Self-Serve</td>
+            <td>Launch <strong>Karangkraf Plus</strong> bundle (Sinar Premium + Mall + PBAKL); Halal SME self-serve ad manager pilot; contextual book/Al-Quran cards inside editorial</td>
+            <td>20K+ paid Plus members; positive self-serve SME recurring ROAS</td>
+          </tr>
+          <tr>
+            <td><strong>Q4 2027</strong></td>
+            <td>Nusantara Expansion &amp; AEO Dominance</td>
+            <td>Cross-border ASEAN sponsorships around <em>World #QuranHour</em> &amp; <em>Sinar Daily</em>; Bahasa Malaysia + English AI Search citation leadership; automated yield optimization</td>
+            <td>#1 Malay digital publisher RPM &amp; authenticated reach benchmark in region</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 12: AUDIT METHODOLOGY & SOURCES -->
+<section id="sec-sources" class="slide-section" data-slide-title="Verified Sources & Candidate Commitment" data-notes="Thank you Puan Saila and the Sinar Karangkraf team for reviewing this follow-up dossier. Even if the hiring window has moved forward, I hope these live findings help protect Sinar Premium conversions and programmatic yield—and if a slot remains open, I am ready to shadow, learn quickly, and deliver from Day 1." aria-labelledby="h-sources">
+  <div class="section-header">
+    <p class="section-kicker">Transparency &amp; Reproducibility</p>
+    <h2 id="h-sources" class="section-title">Verified Data Sources &amp; Live Audit Log</h2>
+    <p class="section-lead">Every technical finding in this presentation is reproducible from public endpoints inspected on 8 December 2026 and audited industry disclosures.</p>
+  </div>
+
+  <div class="split-2">
+    <div class="panel">
+      <h3 style="font-size:20px; margin-bottom:10px;">Live Forensic Endpoints (8 Dec 2026)</h3>
+      <ul class="clean-list">
+        <li><strong>Karangkraf Group &amp; Media Kit:</strong> <code>karangkraf.com</code> (WordPress 7.1.5, GA4 <code>G-1GZ4RC9CZ1</code>, Netcore Smartech/Hansel, Meta Pixel <code>1659452824068016</code>, Innity, Comscore) &amp; <code>advertising.karangkraf.com</code> (GA4 <code>G-4XQVP7W437</code>).</li>
+        <li><strong>Flagship News &amp; Commerce:</strong> <code>sinarharian.com.my</code> (7 homepage / 17 article GPT slots, AnyMind Prebid, Pubstack, Sparteo, Vidoomy, GliaCloud, ID5, Newsroom BI, Clarity, iZooto, TikTok Pixel), <code>karangkrafmall.com</code>, <code>sinardaily.my</code>, <code>mingguanwanita.my</code>, <code>rasa.my</code>.</li>
+        <li><strong>10-Domain <code>ads.txt</code> &amp; Crawler Benchmark:</strong> Live HTTP fetch &amp; deduplication parser across <code>sinardaily.my</code>, <code>sinarplus.sinarharian.com.my</code>, <code>sinarharian.com.my</code>, <code>mingguanwanita.my</code>, <code>thestar.com.my</code>, <code>bharian.com.my</code>, <code>hmetro.com.my</code>, <code>says.com</code>, <code>kompas.com</code>, and <code>straitstimes.com</code>; plus <code>robots.txt</code> and <code>llms.txt</code> status checks.</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h3 style="font-size:20px; margin-bottom:10px;">Industry, Regulatory &amp; OSS Benchmarks</h3>
+      <ul class="clean-list">
+        <li><strong>Malaysia Digital ADEX:</strong> MDA / MSA / MAA Q1 2026 &amp; 2025 Quarterly Digital Adex Reports (+28.6% YoY to RM442M reported / ~RM736.5M market view; Social 44.5%, Video 27.2%, Display 12%&ndash;14%).</li>
+        <li><strong>Publisher Benchmarks &amp; Corporate Context:</strong> Similarweb public traffic metrics for <code>sinarharian.com.my</code> (7M&ndash;8.7M visits), Karangkraf 2025 corporate rebrand under Firdaus &amp; Farah Hussamuddin, Astro/Karangkraf JV rebrand from Nu Ideaktiv to <strong>seeNI</strong> (Oct 2026), Sinar Premium public pricing (RM7.90/mo &ndash; RM205.90/yr).</li>
+        <li><strong>Regulatory &amp; Open-Source Stack:</strong> Malaysia Personal Data Protection (Amendment) Act 2024 (phased 2025&ndash;2026: RM1M penalty cap, DPO mandate, 72h breach rule); Prebid.js/Prebid Server, dbt-core, OpenAEO, Digital Growth Engine.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="closing-card">
+    <h3>Closing Commitment from Mohd Faiz bin Md Nordin</h3>
+    <p>While I am newer to formal corporate media marketing, my background in clinical research data integrity, HSEQ SOP auditing, SKM Level 3 Digital Marketing Operations (<em>Terampil</em>), and building working zero-cost MarTech systems means I learn fast, follow governance rigorously, and deliver measurable work from Week 1. Thank you to <strong>Puan Saila</strong> and the <strong>Sinar Karangkraf Hiring Team</strong> for your consideration since our 12 November interview.</p>
+    <div class="closing-links">
+      <a href="https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/" target="_blank" rel="noopener noreferrer">Live Interactive Deck</a>
+      <a href="./Karangkraf-2027-Regional-No1-Strategy-Report.pdf" download="Karangkraf-2027-Regional-No1-Strategy-Report.pdf">Download A4 PDF Report</a>
+      <a href="https://faiz-martech-portfolio.pages.dev" target="_blank" rel="noopener noreferrer">MarTech Portfolio (PRJ-01 to PRJ-06)</a>
+      <a href="mailto:mfaiz.mdnordin@gmail.com">mfaiz.mdnordin@gmail.com</a>
+      <a href="tel:+60183904690">018-3904690 (WhatsApp / Call)</a>
+      <a href="https://www.linkedin.com/in/mohd-faiz-md-nordin-896205283" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/faizrobiah4690-design" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+</section>

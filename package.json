@@ -1,0 +1,13 @@
+{
+  "name": "karangkraf-strategy-audit-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Karangkraf Marketing & Digital Ad Operations Audit, Regional #1 Strategy, and Interactive Presentation",
+  "scripts": {
+    "verify": "node scripts/verify-deliverables.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "playwright-core": "^1.50.1"
+  }
+}

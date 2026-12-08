@@ -1,0 +1,4 @@
+node_modules/
+follow-up-email.md
+*.log
+.DS_Store
