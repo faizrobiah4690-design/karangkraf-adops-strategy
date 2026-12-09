@@ -49,9 +49,11 @@ ${css}
           <option value="sec-roadmap">11. 2027 Quarterly Roadmap</option>
           <option value="sec-sources">12. Methodology &amp; Sources</option>
         </select>
-        <button type="button" class="btn btn-dark" id="deck-mode-toggle" aria-pressed="false">Presentation Deck Mode</button>
-        <button type="button" class="btn" id="export-pdf-btn">Print View</button>
-        <a class="btn btn-primary" id="download-pdf-link" href="./Karangkraf-2027-Regional-No1-Strategy-Report.pdf" download="Karangkraf-2027-Regional-No1-Strategy-Report.pdf">Download A4 PDF</a>
+        <a class="btn" id="study-page-link" href="./study.html">Research &amp; Strategy Page</a>
+        <a class="btn" id="easy-pdf-link" href="./Karangkraf-2027-Easy-Read-Executive-Brief.pdf" download="Karangkraf-2027-Easy-Read-Executive-Brief.pdf">Easy-Read PDF</a>
+        <a class="btn btn-primary" id="download-pdf-link" href="./Karangkraf-2027-Regional-No1-Strategy-Report.pdf" download="Karangkraf-2027-Regional-No1-Strategy-Report.pdf">Full Report PDF</a>
+        <button type="button" class="btn" id="export-pdf-btn">Print</button>
+        <button type="button" class="btn btn-dark" id="deck-mode-toggle" aria-pressed="false">Deck Mode</button>
       </div>
     </div>
     <div class="progress-track" aria-hidden="true">

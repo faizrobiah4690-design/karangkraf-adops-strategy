@@ -3,8 +3,10 @@
 **Prepared By:** Mohd Faiz bin Md Nordin (`mfaiz.mdnordin@gmail.com` | `018-3904690`)  
 **Prepared For:** Puan Saila & Hiring Team, Sinar Karangkraf Sdn. Bhd. (Follow-Up to 12 November 2026 Interview in Shah Alam & 20 November 2026 Portfolio Submission)  
 **Role:** Executive (Data Analyst & Digital Ad Operations)  
-**Live Interactive Presentation:** `https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/`  
-**Direct A4 PDF Report:** `https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/Karangkraf-2027-Regional-No1-Strategy-Report.pdf`  
+**Live Interactive Research Portal (`study.html`):** `https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/study.html`  
+**Live Interactive Strategy Deck & Simulator:** `https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/`  
+**Easy-Read Executive Brief PDF (9-Spread A4 Landscape):** `https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/Karangkraf-2027-Easy-Read-Executive-Brief.pdf`  
+**Full Boardroom A4 PDF Report:** `https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/Karangkraf-2027-Regional-No1-Strategy-Report.pdf`  
 **MarTech Portfolio:** `https://faiz-martech-portfolio.pages.dev` (`PRJ-01`–`PRJ-06`)  
 **Audit Date:** 8 December 2026  
 **Scope:** Kumpulan Karangkraf / Sinar Karangkraf (`karangkraf.com`, `advertising.karangkraf.com`, `sinarharian.com.my`, `sinardaily.my`, `sinarplus.sinarharian.com.my`, `karangkrafmall.com`, and 49%-owned JV `seeNI` via `mingguanwanita.my` / `rasa.my`)
@@ -66,6 +68,12 @@ However, a live forensic audit on **8 December 2026** reveals severe technical, 
 3. **Pillar 3 — `Karangkraf Ads` Portal & Halal SME Self-Serve (Months 2–8):** Relaunch `advertising.karangkraf.com` in 45 days with live reach + estimator tools; deploy a Phase-2 Halal SME self-serve ad manager modeled on REV Ad Manager.
 4. **Pillar 4 — `Karangkraf Plus` Media-to-Commerce Flywheel (Months 4–10):** Bundle Sinar Premium (RM71.90/yr base) with Karangkraf Mall perks, PBAKL fast-track, and *My #QuranTime*; place contextual book/Al-Quran cards inside editorial; unify BookTok/Shopee attribution into BigQuery.
 5. **Pillar 5 — Nusantara Regional Scale & AEO Leadership (Months 6–12):** Deploy `/llms.txt` + structured schema, capture Bahasa Malaysia & English AI Search citations, and commercialize *World #QuranHour* and *Sinar Daily* ASEAN sponsorships across Malaysia, Brunei, Singapore, and Indonesia.
+
+### 3.1 Illustrative Modeled Yield Scenarios (Aligned Across All Deliverables)
+*Disclosure: Figures below are illustrative modeled scenarios calibrated to Karangkraf's 22M monthly network pageview baseline (`3.0` viewability-weighted slots/pageview), not internal Karangkraf financials.*
+- **Conservative Scenario:** **RM 2.36M** annual incremental uplift.
+- **Base Case Scenario:** **RM 4.92M** annual incremental uplift (**RM 90.0K/mo** programmatic + 1P PMP uplift shifting effective page RPM from **RM 12.60 -> RM 16.69**, plus **RM 3.84M/yr** across 20,000 *Karangkraf Plus* subscribers and *Karangkraf Mall* retail media).
+- **Regional #1 Stretch Scenario:** **RM 11.39M** annual incremental uplift.
 
 ---
 

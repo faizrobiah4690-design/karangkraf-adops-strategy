@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Mohd Faiz bin Md Nordin">
+  <title>Karangkraf 2027 Easy-Read Executive Brief | Mohd Faiz bin Md Nordin</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F4;
+      --bg-elevated: #FFFFFF;
+      --bg-surface: #F2EFE9;
+      --bg-ink: #14171A;
+      --ink-primary: #111315;
+      --ink-secondary: #3E444D;
+      --ink-muted: #555C65;
+      --ink-on-dark: #FAF8F4;
+      --brand-crimson: #A81A1A;
+      --brand-crimson-soft: #FDF2F2;
+      --signal-emerald: #0F6E66;
+      --signal-emerald-soft: #EEF8F6;
+      --signal-amber: #9A4809;
+      --signal-amber-soft: #FEF6EE;
+      --border-hairline: rgba(17, 19, 21, 0.14);
+      --border-strong: rgba(17, 19, 21, 0.28);
+      --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --radius-sm: 4px;
+      --radius-md: 7px;
+    }
+
+    @page {
+      size: A4 landscape;
+      margin: 11mm;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-paper);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 10pt;
+      line-height: 1.44;
+      overflow-x: clip;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    code {
+      font-family: 'Cascadia Mono', 'Consolas', monospace;
+      font-size: 0.88em;
+      background-color: var(--bg-surface);
+      padding: 1px 4px;
+      border-radius: 3px;
+      color: var(--ink-primary);
+      overflow-wrap: break-word;
+    }
+
+    a {
+      color: var(--brand-crimson);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Spread Geometry: 100% A4 Landscape 1-Page Units */
+    .brief-shell {
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    @media screen {
+      body {
+        padding: 18px;
+        background-color: #E7E3DA;
+      }
+      .brief-shell {
+        max-width: 275mm;
+      }
+      .spread {
+        background-color: var(--bg-paper);
+        padding: 14px 18px;
+        margin-bottom: 18px;
+        border: 1px solid var(--border-strong);
+        box-shadow: 0 4px 16px rgba(17, 19, 21, 0.08);
+      }
+    }
+
+    .spread {
+      width: 100%;
+      height: 183mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+      background-color: var(--bg-paper);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .spread:not(:last-child) {
+      break-after: page;
+      page-break-after: page;
+    }
+
+    /* Editorial Headings (Zero em-dashes in h1-h4) */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--ink-primary);
+      margin: 0;
+      min-width: 0;
+      overflow-wrap: break-word;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+    }
+
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--brand-crimson);
+      margin: 0 0 3px;
+    }
+
+    .spread-head {
+      border-bottom: 1.5px solid var(--border-strong);
+      padding-bottom: 6px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .spread-head h2 {
+      font-size: 17.5pt;
+      font-weight: 700;
+    }
+
+    .spread-sub {
+      font-size: 9.5pt;
+      color: var(--ink-secondary);
+      margin: 3px 0 0;
+    }
+
+    .spread-tag {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Masthead for Spread 1 */
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 7px;
+      border-bottom: 2px solid var(--brand-crimson);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      background-color: var(--brand-crimson);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16pt;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 13pt;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.15;
+    }
+
+    .brand-meta {
+      font-size: 8.8pt;
+      color: var(--ink-secondary);
+    }
+
+    .masthead-contact {
+      text-align: right;
+      font-size: 8.8pt;
+      color: var(--ink-secondary);
+      line-height: 1.35;
+    }
+
+    .hero-title {
+      font-size: 20.5pt;
+      font-weight: 700;
+      margin: 2px 0 4px;
+    }
+
+    .hero-lead {
+      font-size: 10pt;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.42;
+    }
+
+    /* Grids (all minmax(0, 1fr)) */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .grid-sim-arch {
+      display: grid;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+      gap: 14px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .grid-3x2 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    /* Surfaces */
+    .card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      min-width: 0;
+    }
+
+    .card-surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 9px 12px;
+      min-width: 0;
+    }
+
+    .kpi-card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--ink-primary);
+      border-radius: var(--radius-md);
+      padding: 9px 11px;
+      min-width: 0;
+    }
+
+    .kpi-card--crimson {
+      border-top-color: var(--brand-crimson);
+      background-color: var(--brand-crimson-soft);
+    }
+
+    .kpi-card--emerald {
+      border-top-color: var(--signal-emerald);
+      background-color: var(--signal-emerald-soft);
+    }
+
+    .kpi-label {
+      display: block;
+      font-size: 8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+
+    .kpi-val {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 19pt;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.15;
+      margin: 3px 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-note {
+      display: block;
+      font-size: 8.6pt;
+      color: var(--ink-secondary);
+      line-height: 1.32;
+    }
+
+    .finding-card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-left: 4px solid var(--brand-crimson);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      min-width: 0;
+    }
+
+    .finding-card h3 {
+      font-size: 12pt;
+      margin-bottom: 4px;
+    }
+
+    .finding-card p {
+      margin: 0;
+      font-size: 9.4pt;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+    }
+
+    .disclosure {
+      background-color: var(--bg-surface);
+      border-left: 3px solid var(--ink-secondary);
+      border-radius: var(--radius-sm);
+      padding: 7px 11px;
+      font-size: 8.8pt;
+      color: var(--ink-secondary);
+      line-height: 1.38;
+    }
+
+    /* Audit Scorecard (Spread 2) */
+    .audit-card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .audit-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 5px;
+    }
+
+    .audit-top h3 {
+      font-size: 11.5pt;
+      font-weight: 700;
+    }
+
+    .audit-scope {
+      font-size: 8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .grade-box {
+      flex-shrink: 0;
+      min-width: 34px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-display);
+      font-size: 13pt;
+      font-weight: 700;
+      padding: 0 6px;
+    }
+
+    .grade-critical {
+      background-color: var(--brand-crimson-soft);
+      color: var(--brand-crimson);
+      border: 1px solid var(--brand-crimson);
+    }
+
+    .grade-high {
+      background-color: var(--signal-amber-soft);
+      color: var(--signal-amber);
+      border: 1px solid var(--signal-amber);
+    }
+
+    .grade-moat {
+      background-color: var(--signal-emerald-soft);
+      color: var(--signal-emerald);
+      border: 1px solid var(--signal-emerald);
+    }
+
+    .audit-body {
+      font-size: 8.8pt;
+      color: var(--ink-secondary);
+      line-height: 1.38;
+      margin: 0;
+    }
+
+    .audit-fix {
+      font-size: 8.6pt;
+      color: var(--ink-primary);
+      background-color: var(--bg-surface);
+      padding: 5px 7px;
+      border-radius: var(--radius-sm);
+      line-height: 1.34;
+    }
+
+    /* Tables: Zero Clipping / Fixed Layout / Explicit Colgroup */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      overflow: visible;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+    }
+
+    th, td {
+      padding: 5.5px 7px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-hairline);
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+      overflow: visible;
+      white-space: normal;
+      font-size: 8.9pt;
+      line-height: 1.35;
+    }
+
+    thead th {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-weight: 700;
+      font-size: 8.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1.5px solid var(--border-strong);
+    }
+
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    tr.row-kk td {
+      background-color: var(--brand-crimson-soft);
+    }
+
+    tr.row-gold td {
+      background-color: var(--signal-emerald-soft);
+    }
+
+    /* Charts */
+    .chart-box {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 8px 12px;
+    }
+
+    .chart-box svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Pillar Grid (Spread 5) */
+    .pillar-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .pillar-bottom {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .pillar-card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--brand-crimson);
+      border-radius: var(--radius-md);
+      padding: 9px 11px;
+      min-width: 0;
+    }
+
+    .pillar-meta {
+      font-size: 8.2pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-crimson);
+      margin-bottom: 2px;
+    }
+
+    .pillar-card h3 {
+      font-size: 11.5pt;
+      margin-bottom: 5px;
+    }
+
+    .clean-list {
+      margin: 0;
+      padding-left: 15px;
+      font-size: 8.9pt;
+      color: var(--ink-secondary);
+      line-height: 1.38;
+    }
+
+    .clean-list li + li {
+      margin-top: 3px;
+    }
+
+    /* Architecture Stack (Spread 6) */
+    .arch-row {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-left: 4px solid var(--brand-crimson);
+      border-radius: var(--radius-sm);
+      padding: 6.5px 10px;
+      margin-bottom: 6px;
+    }
+
+    .arch-row--emerald {
+      border-left-color: var(--signal-emerald);
+      background-color: var(--signal-emerald-soft);
+    }
+
+    .arch-row--dark {
+      background-color: var(--bg-ink);
+      color: var(--ink-on-dark);
+      border-color: var(--bg-ink);
+      border-left-color: var(--brand-crimson);
+      margin-bottom: 0;
+    }
+
+    .arch-title {
+      font-weight: 700;
+      font-size: 9pt;
+      color: var(--brand-crimson);
+      margin-bottom: 2px;
+    }
+
+    .arch-row--emerald .arch-title {
+      color: var(--signal-emerald);
+    }
+
+    .arch-row--dark .arch-title {
+      color: #FDE68A;
+    }
+
+    .arch-text {
+      font-size: 8.4pt;
+      color: var(--ink-secondary);
+      line-height: 1.33;
+      margin: 0;
+    }
+
+    .arch-row--dark .arch-text {
+      color: var(--ink-on-dark);
+    }
+
+    .arch-sla {
+      font-size: 8pt;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .arch-row--dark .arch-sla {
+      color: #CBD5E1;
+    }
+
+    /* PRJ Cards (Spread 7) */
+    .prj-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-left: 3px solid var(--signal-emerald);
+      border-radius: var(--radius-sm);
+      padding: 7px 10px;
+      font-size: 8.7pt;
+      color: var(--ink-secondary);
+      line-height: 1.35;
+      min-width: 0;
+    }
+
+    .prj-card strong {
+      display: block;
+      color: var(--ink-primary);
+      font-size: 9.1pt;
+      margin-bottom: 2px;
+    }
+
+    /* Capability & 30-60-90 (Spread 8) */
+    .cap-card {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--signal-emerald);
+      border-radius: var(--radius-md);
+      padding: 8px 11px;
+      min-width: 0;
+    }
+
+    .cap-card--amber {
+      border-top-color: var(--signal-amber);
+    }
+
+    .cap-card h3 {
+      font-size: 11.2pt;
+      margin-bottom: 4px;
+    }
+
+    .horizon-col {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 8px 10px;
+      min-width: 0;
+    }
+
+    .horizon-col h3 {
+      font-size: 11pt;
+      color: var(--brand-crimson);
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+
+    .task-item {
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border-hairline);
+      font-size: 8.5pt;
+      color: var(--ink-secondary);
+      line-height: 1.32;
+    }
+
+    .task-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .task-item strong {
+      display: block;
+      color: var(--ink-primary);
+      font-size: 8.8pt;
+    }
+
+    .task-exit {
+      display: block;
+      font-size: 8pt;
+      color: var(--signal-emerald);
+      font-weight: 600;
+      margin-top: 1px;
+    }
+
+    /* Closing Dark Card (Spread 9) */
+    .closing-card {
+      background-color: var(--bg-ink);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .closing-card h3 {
+      color: var(--ink-on-dark);
+      font-size: 12pt;
+      margin-bottom: 3px;
+    }
+
+    .closing-card p {
+      margin: 0;
+      font-size: 8.8pt;
+      color: #E2E8F0;
+      line-height: 1.38;
+      max-width: 68%;
+    }
+
+    .closing-links {
+      font-size: 8.6pt;
+      line-height: 1.5;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .closing-links a {
+      color: #FDE68A;
+      display: block;
+      font-weight: 600;
+    }
+
+    .market-anchor {
+      background-color: var(--signal-emerald-soft);
+      border: 1px solid rgba(15, 110, 102, 0.28);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 9.2pt;
+      color: var(--ink-primary);
+    }
+  </style>
+</head>
+<body>
+  <main class="brief-shell">
+
+    <!-- ==================== SPREAD 1: EXECUTIVE BRIEF ==================== -->
+    <section class="spread" id="spread-1">
+      <header class="masthead">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">K</div>
+          <div>
+            <div class="brand-name">Karangkraf 2027 Strategic Audit &amp; Growth Brief</div>
+            <div class="brand-meta">Prepared for <strong>Puan Saila &amp; Sinar Karangkraf Hiring Team</strong> &middot; 12 Nov 2026 Interview Follow-Up</div>
+          </div>
+        </div>
+        <div class="masthead-contact">
+          <strong>Mohd Faiz bin Md Nordin</strong> &middot; Data Analyst &amp; Digital AdOps<br>
+          <a href="mailto:mfaiz.mdnordin@gmail.com">mfaiz.mdnordin@gmail.com</a> &middot; 018-3904690 &middot;
+          <a href="https://faiz-martech-portfolio.pages.dev">faiz-martech-portfolio.pages.dev</a>
+        </div>
+      </header>
+
+      <div>
+        <p class="kicker">Executive Summary &middot; Live Technical Audit (8 December 2026)</p>
+        <h1 class="hero-title">Turning Karangkraf into Southeast Asia's Premier Data-Driven Media &amp; Commerce Network</h1>
+        <p class="hero-lead">Following our 12 November interview in Shah Alam, I audited Karangkraf's live ad stack, <code>ads.txt</code> supply paths, B2B media portal, and regional competitors. Karangkraf already owns an <strong>A- Malay editorial and book-commerce moat</strong>; fixing three Day-1 AdOps leaks unlocks substantial yield with near-zero new software licensing.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="kpi-card kpi-card--crimson">
+          <span class="kpi-label">SPO Bloat Reduction</span>
+          <span class="kpi-val tabular-nums">-85%</span>
+          <span class="kpi-note">Trim 7,854&ndash;9,877 <code>ads.txt</code> lines to &lt;400 curated direct paths</span>
+        </div>
+        <div class="kpi-card kpi-card--emerald">
+          <span class="kpi-label">Active Viewability Target</span>
+          <span class="kpi-val tabular-nums">52% &rarr; 72%</span>
+          <span class="kpi-note">Replace 17 cluttered article GPT slots with 8 lazy-loaded units</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Karangkraf ID Auth Share</span>
+          <span class="kpi-val tabular-nums">18%</span>
+          <span class="kpi-note">Authenticated 1P GAM PPID inventory across Sinar, Mall &amp; App</span>
+        </div>
+        <div class="kpi-card kpi-card--emerald">
+          <span class="kpi-label">Modeled Annual Uplift</span>
+          <span class="kpi-val tabular-nums">RM 4.92M</span>
+          <span class="kpi-note">Base-case scenario: RM 1.08M AdOps/1P + RM 3.84M Subs &amp; Mall</span>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="finding-card">
+          <p class="kicker">Urgent Finding 1 &middot; Grade D</p>
+          <h3>Protect Sinar Premium Conversions</h3>
+          <p>Clicking from a free <em>Sinar Harian</em> article toward a <em>Sinar Premium</em> story spawned <strong>2 unsolicited Shopee affiliate pop-under tabs</strong> (<code>utm_medium=affiliates</code>), alongside <strong>17 GPT slots</strong> and floating overlays. Immediate GAM/AnyMind blocklists + 8 lazy-loaded slots recover intent and lift viewability.</p>
+        </article>
+        <article class="finding-card">
+          <p class="kicker">Urgent Finding 2 &middot; Grade D+</p>
+          <h3>Eliminate 43x&ndash;54x <code>ads.txt</code> Bloat</h3>
+          <p>Live checks show <code>sinardaily.my</code> (9,877 lines / 2,802 dupes), <code>sinarplus</code> (9,548 / 2,906 dupes), and <code>sinarharian.com.my</code> (7,854 / 1,340 dupes, 82.7% reseller) vs. SPH <code>straitstimes.com</code> (182 lines, 0 dupes). A clean <code>&lt;400</code>-line direct diff boosts DSP bid density and eCPM.</p>
+        </article>
+        <article class="finding-card">
+          <p class="kicker">Urgent Finding 3 &middot; Grade F / C-</p>
+          <h3>Modernize B2B Portal &amp; Unify 1P Graph</h3>
+          <p><code>advertising.karangkraf.com</code> serves "Belanjawan 2021" banners, 2015&ndash;2018 videos, dead <code>#</code> links, broken Azure/HTTP 522 assets, and pre-<em>seeNI</em> Ideaktiv branding. Meanwhile Netcore, One Tap, ID5, and split GA4 IDs lack a unified <strong>Karangkraf ID / GAM PPID</strong> under PDPA 2024/2026.</p>
+        </article>
+      </div>
+
+      <div class="disclosure">
+        <strong>Evidence &amp; Modeling Disclosure:</strong> All HTTP statuses, <code>ads.txt</code> counts, Prebid/GAM scripts, DOM slot counts, and broken assets were directly observed on <strong>8 December 2026</strong>. Market figures cite MDA/MSA/MAA Q1 2026, Similarweb, and Malaysia PDPA Amendment Act 2024. Revenue figures (RM 2.36M / RM 4.92M / RM 11.39M) are <strong>illustrative modeled scenarios</strong> calibrated to public traffic benchmarks, not internal Karangkraf financials.
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 2: 6-PILLAR FORENSIC AUDIT ==================== -->
+    <section class="spread" id="spread-2">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">Forensic Diagnostics (Verified 8 December 2026)</p>
+          <h2>Six-Pillar Audit Scorecard of Karangkraf's Digital &amp; AdOps Stack</h2>
+        </div>
+        <div class="spread-tag">All 6 Pillars &middot; Full Evidence &amp; Day-1 Fixes</div>
+      </div>
+
+      <div class="grid-3x2">
+        <article class="audit-card">
+          <div>
+            <div class="audit-top">
+              <div>
+                <h3>Programmatic Supply Path Hygiene</h3>
+                <div class="audit-scope">Critical &middot; Sinar Harian, Daily, Plus</div>
+              </div>
+              <div class="grade-box grade-critical tabular-nums">D+</div>
+            </div>
+            <p class="audit-body" style="margin-top:6px;">Severe <code>ads.txt</code> bloat (7,854&ndash;9,877 lines; 17%&ndash;30% exact dupes; ~80%+ reseller) managed via <code>anymanager.io</code> AnyMind Prebid (<code>prebid_2026_10_12_11_17_34.js</code>), Pubstack PBS, Sparteo, Vidoomy &amp; GliaCloud. Console logs deprecated <code>document.browsingTopics()</code> and Sharethrough DNS <code>ERR_NAME_NOT_RESOLVED</code>.</p>
+          </div>
+          <div class="audit-fix"><strong>Day-1 Fix:</strong> Prepare deduplicated <code>&lt;400</code>-line direct-first <code>ads.txt</code> diff for Senior AdOps sign-off; prune dead bidders and enforce &le;800ms Prebid timeouts.</div>
+        </article>
+
+        <article class="audit-card">
+          <div>
+            <div class="audit-top">
+              <div>
+                <h3>Ad Quality &amp; Subscription Leakage</h3>
+                <div class="audit-scope">Critical &middot; Article to Premium Funnel</div>
+              </div>
+              <div class="grade-box grade-critical tabular-nums">D</div>
+            </div>
+            <p class="audit-body" style="margin-top:6px;">Article-to-Premium click triggered 2 unsolicited background tabs to <code>shopee.com.my/verify/traffic/error</code> (<code>utm_source=an_12480240000</code>, <code>ADX-v2_13843_56805_...</code>). Homepage loads 7 GPT slots (72 iframes); articles load <strong>17 GPT slots</strong>, sticky anchor, floating <code>&gt; baca lgi</code> video, and 2 floating side tabs.</p>
+          </div>
+          <div class="audit-fix"><strong>Day-1 Fix:</strong> Block pop-under/redirect affiliate line items in GAM/AnyMind; consolidate articles to 8 lazy-loaded units; zero popups on <code>/berita-premium</code>.</div>
+        </article>
+
+        <article class="audit-card">
+          <div>
+            <div class="audit-top">
+              <div>
+                <h3>B2B Ad Sales Portal &amp; Corporate UX</h3>
+                <div class="audit-scope">Critical &middot; advertising.karangkraf.com</div>
+              </div>
+              <div class="grade-box grade-critical tabular-nums">F</div>
+            </div>
+            <p class="audit-body" style="margin-top:6px;">Media buyers hit <em>"Belanjawan 2021"</em> hero banners, <em>Sinar Turbo 2015</em>, <em>Iklan Raya 2018</em>, a 404 YouTube thumb, and legacy <em>Ideaktiv</em> nav (pre-Oct 2026 <strong>seeNI</strong> rebrand). <code>Our Solutions</code> &amp; <code>Contact Us</code> link to <code>#</code>; Azure Blob masthead fails; footer image returns <code>HTTP 522</code>; <code>karangkraf.com</code> events stop 23/10/2025 with no Mall link.</p>
+          </div>
+          <div class="audit-fix"><strong>Day-1 Fix:</strong> Deploy automated 404/522 asset audit (adapted from <code>PRJ-02</code>) and relaunch modern 2027 media kit &amp; RFP portal within 45 days.</div>
+        </article>
+
+        <article class="audit-card">
+          <div>
+            <div class="audit-top">
+              <div>
+                <h3>MarTech &amp; First-Party Data Silos</h3>
+                <div class="audit-scope">High Priority &middot; Identity &amp; PDPA</div>
+              </div>
+              <div class="grade-box grade-high tabular-nums">C-</div>
+            </div>
+            <p class="audit-body" style="margin-top:6px;">Karangkraf already runs Netcore Smartech + Hansel CDP, Newsroom BI, Pubstack, ID5, Clarity, iZooto, Google One Tap, Meta/TikTok Pixels &amp; Comscore, yet splits GA4 (<code>G-1GZ4RC9CZ1</code> vs. <code>G-4XQVP7W437</code>) with zero unified <strong>Karangkraf ID / GAM PPID</strong>. PDPA Amendment 2024/2026 enforces RM1M fines, DPOs, 72h breach notice &amp; processor liability.</p>
+          </div>
+          <div class="audit-fix"><strong>Day-1 Fix:</strong> Compile full pixel register for DPO review; deploy granular PDPA CMP and hashed Karangkraf ID &rarr; GAM PPID bridge.</div>
+        </article>
+
+        <article class="audit-card">
+          <div>
+            <div class="audit-top">
+              <div>
+                <h3>AI Search (GEO/AEO) &amp; Tech SEO</h3>
+                <div class="audit-scope">High Priority &middot; LLM &amp; Crawlability</div>
+              </div>
+              <div class="grade-box grade-high tabular-nums">D+</div>
+            </div>
+            <p class="audit-body" style="margin-top:6px;">Both <code>sinarharian.com.my/llms.txt</code> and <code>karangkraf.com/llms.txt</code> return <strong>HTTP 404</strong>. <code>sinarharian.com.my/robots.txt</code> omits a <code>Sitemap:</code> pointer, allows <code>Google-Extended</code> unconditionally, and still references retired <code>User-agent: grapeshot</code> (shut down Sept 2024). Error templates emit insecure <code>http://</code> Open Graph tags.</p>
+          </div>
+          <div class="audit-fix"><strong>Day-1 Fix:</strong> Ship curated <code>/llms.txt</code> indexes for Sinar Harian, Sinar Daily &amp; Mall; add HTTPS canonicals and clean <code>robots.txt</code> directives.</div>
+        </article>
+
+        <article class="audit-card">
+          <div>
+            <div class="audit-top">
+              <div>
+                <h3>Brand, Content &amp; Commerce Moat</h3>
+                <div class="audit-scope">Core Moat &middot; Malay &amp; Nusantara</div>
+              </div>
+              <div class="grade-box grade-moat tabular-nums">A-</div>
+            </div>
+            <p class="audit-body" style="margin-top:6px;">Unmatched Malay trust: <em>Sinar Harian</em> delivers ~7M&ndash;8.7M monthly visits (1m 48s, 2.21 pages/visit, 48.5% bounce via Similarweb) + ~466K YouTube subs. 2025 brand rejuvenation under Firdaus &amp; Farah Hussamuddin, <em>Grup Buku Karangkraf</em> (+15% sales growth), <em>World #QuranHour</em>, and 49% JV in <strong>seeNI</strong> (Oct 2026) anchor growth.</p>
+          </div>
+          <div class="audit-fix"><strong>Strategy Anchor:</strong> Preserve editorial trust while packaging 6 vertical 1P PMPs, <em>seeNI</em> clean-room reach, and Karangkraf Mall D2C commerce.</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 3: LIVE 10-DOMAIN ADS.TXT BENCHMARK ==================== -->
+    <section class="spread" id="spread-3">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">Supply Path Optimization (Live HTTP Fetch 8 Dec 2026)</p>
+          <h2>Live 10-Domain <code>ads.txt</code> SPO Benchmark: Karangkraf vs. Regional Peers</h2>
+        </div>
+        <div class="spread-tag">Red = Karangkraf / JV &middot; Teal = Gold Standard (SPH)</div>
+      </div>
+
+      <div class="chart-box">
+        <svg viewBox="0 0 960 225" role="img" aria-label="Horizontal bar chart comparing total ads.txt lines and exact duplicates across 10 domains">
+          <text x="195" y="14" text-anchor="end" font-size="10.5" font-weight="700" fill="#555C65">PUBLISHER DOMAIN</text>
+          <text x="208" y="14" font-size="10.5" font-weight="700" fill="#555C65">TOTAL ADS.TXT RECORDS (DARKER SEGMENT = EXACT DUPLICATES)</text>
+          <!-- Max = 11,520 mapped to 620px width starting at x=208 -->
+          <!-- 1. kompas.com: 11520, dupes 6300 -->
+          <text x="195" y="34" text-anchor="end" font-size="11" font-weight="600" fill="#111315">kompas.com (ID)</text>
+          <rect x="208" y="22" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="22" width="620" height="14" rx="2" fill="#555C65" />
+          <rect x="208" y="22" width="339" height="14" rx="2" fill="#111315" />
+          <text x="836" y="34" font-size="10.5" font-weight="700" fill="#111315">11,520 (6,300 dupes)</text>
+
+          <!-- 2. sinardaily.my: 9877, dupes 2802 -->
+          <text x="195" y="54" text-anchor="end" font-size="11" font-weight="700" fill="#A81A1A">sinardaily.my</text>
+          <rect x="208" y="42" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="42" width="531.6" height="14" rx="2" fill="#D9534F" />
+          <rect x="208" y="42" width="150.8" height="14" rx="2" fill="#A81A1A" />
+          <text x="747" y="54" font-size="10.5" font-weight="700" fill="#A81A1A">9,877 (2,802 dupes)</text>
+
+          <!-- 3. sinarplus: 9548, dupes 2906 -->
+          <text x="195" y="74" text-anchor="end" font-size="11" font-weight="700" fill="#A81A1A">sinarplus.sinarharian.com.my</text>
+          <rect x="208" y="62" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="62" width="513.9" height="14" rx="2" fill="#D9534F" />
+          <rect x="208" y="62" width="156.4" height="14" rx="2" fill="#A81A1A" />
+          <text x="730" y="74" font-size="10.5" font-weight="700" fill="#A81A1A">9,548 (2,906 dupes)</text>
+
+          <!-- 4. sinarharian.com.my: 7854, dupes 1340 -->
+          <text x="195" y="94" text-anchor="end" font-size="11" font-weight="700" fill="#A81A1A">sinarharian.com.my</text>
+          <rect x="208" y="82" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="82" width="422.7" height="14" rx="2" fill="#D9534F" />
+          <rect x="208" y="82" width="72.1" height="14" rx="2" fill="#A81A1A" />
+          <text x="639" y="94" font-size="10.5" font-weight="700" fill="#A81A1A">7,854 (1,340 dupes)</text>
+
+          <!-- 5. mingguanwanita.my: 4893, dupes 0 -->
+          <text x="195" y="114" text-anchor="end" font-size="11" font-weight="700" fill="#A81A1A">mingguanwanita.my (seeNI)</text>
+          <rect x="208" y="102" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="102" width="263.3" height="14" rx="2" fill="#D9534F" />
+          <text x="479" y="114" font-size="10.5" font-weight="700" fill="#A81A1A">4,893 (0 dupes)</text>
+
+          <!-- 6. thestar.com.my: 3588, dupes 0 -->
+          <text x="195" y="134" text-anchor="end" font-size="11" font-weight="500" fill="#3E444D">thestar.com.my</text>
+          <rect x="208" y="122" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="122" width="193.1" height="14" rx="2" fill="#555C65" />
+          <text x="409" y="134" font-size="10.5" font-weight="600" fill="#3E444D">3,588 (0 dupes)</text>
+
+          <!-- 7. bharian.com.my: 3047, dupes 956 -->
+          <text x="195" y="154" text-anchor="end" font-size="11" font-weight="500" fill="#3E444D">bharian.com.my (REV)</text>
+          <rect x="208" y="142" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="142" width="164" height="14" rx="2" fill="#555C65" />
+          <rect x="208" y="142" width="51.4" height="14" rx="2" fill="#111315" />
+          <text x="380" y="154" font-size="10.5" font-weight="600" fill="#3E444D">3,047 (956 dupes)</text>
+
+          <!-- 8. hmetro.com.my: 2328, dupes 548 -->
+          <text x="195" y="174" text-anchor="end" font-size="11" font-weight="500" fill="#3E444D">hmetro.com.my (REV)</text>
+          <rect x="208" y="162" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="162" width="125.3" height="14" rx="2" fill="#555C65" />
+          <rect x="208" y="162" width="29.5" height="14" rx="2" fill="#111315" />
+          <text x="341" y="174" font-size="10.5" font-weight="600" fill="#3E444D">2,328 (548 dupes)</text>
+
+          <!-- 9. says.com: 1555, dupes 296 -->
+          <text x="195" y="194" text-anchor="end" font-size="11" font-weight="500" fill="#3E444D">says.com (REV)</text>
+          <rect x="208" y="182" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="182" width="83.7" height="14" rx="2" fill="#555C65" />
+          <rect x="208" y="182" width="15.9" height="14" rx="2" fill="#111315" />
+          <text x="300" y="194" font-size="10.5" font-weight="600" fill="#3E444D">1,555 (296 dupes)</text>
+
+          <!-- 10. straitstimes.com: 182, dupes 0 -->
+          <text x="195" y="214" text-anchor="end" font-size="11" font-weight="700" fill="#0F6E66">straitstimes.com (SG Gold)</text>
+          <rect x="208" y="202" width="620" height="14" rx="2" fill="#F2EFE9" />
+          <rect x="208" y="202" width="9.8" height="14" rx="2" fill="#0F6E66" />
+          <text x="226" y="214" font-size="10.5" font-weight="700" fill="#0F6E66">182 lines &middot; 0 dupes &middot; 67 SSPs (Target CleanPipe North Star: &lt;400 lines)</text>
+        </svg>
+      </div>
+
+      <table>
+        <colgroup>
+          <col style="width: 24%;">
+          <col style="width: 19%;">
+          <col style="width: 11%;">
+          <col style="width: 12%;">
+          <col style="width: 11%;">
+          <col style="width: 11%;">
+          <col style="width: 12%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Domain</th>
+            <th>Publisher Group</th>
+            <th class="num">Total Lines</th>
+            <th class="num">Exact Dupes</th>
+            <th class="num">Direct</th>
+            <th class="num">Reseller %</th>
+            <th class="num">Unique SSPs</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-kk">
+            <td><code>sinardaily.my</code></td>
+            <td>Karangkraf</td>
+            <td class="num">9,877</td>
+            <td class="num">2,802</td>
+            <td class="num">1,400</td>
+            <td class="num">79.7%</td>
+            <td class="num">595</td>
+          </tr>
+          <tr class="row-kk">
+            <td><code>sinarplus.sinarharian.com.my</code></td>
+            <td>Karangkraf</td>
+            <td class="num">9,548</td>
+            <td class="num">2,906</td>
+            <td class="num">1,375</td>
+            <td class="num">79.3%</td>
+            <td class="num">576</td>
+          </tr>
+          <tr class="row-kk">
+            <td><code>sinarharian.com.my</code></td>
+            <td>Karangkraf</td>
+            <td class="num">7,854</td>
+            <td class="num">1,340</td>
+            <td class="num">792</td>
+            <td class="num">82.7%</td>
+            <td class="num">564</td>
+          </tr>
+          <tr class="row-kk">
+            <td><code>mingguanwanita.my</code></td>
+            <td>Karangkraf / seeNI JV</td>
+            <td class="num">4,893</td>
+            <td class="num">0</td>
+            <td class="num">1,039</td>
+            <td class="num">78.8%</td>
+            <td class="num">524</td>
+          </tr>
+          <tr>
+            <td><code>thestar.com.my</code></td>
+            <td>Star Media Group</td>
+            <td class="num">3,588</td>
+            <td class="num">0</td>
+            <td class="num">912</td>
+            <td class="num">74.3%</td>
+            <td class="num">373</td>
+          </tr>
+          <tr>
+            <td><code>bharian.com.my</code></td>
+            <td>Media Prima / REV</td>
+            <td class="num">3,047</td>
+            <td class="num">956</td>
+            <td class="num">483</td>
+            <td class="num">83.9%</td>
+            <td class="num">278</td>
+          </tr>
+          <tr>
+            <td><code>hmetro.com.my</code></td>
+            <td>Media Prima / REV</td>
+            <td class="num">2,328</td>
+            <td class="num">548</td>
+            <td class="num">480</td>
+            <td class="num">78.9%</td>
+            <td class="num">248</td>
+          </tr>
+          <tr>
+            <td><code>says.com</code></td>
+            <td>REV Media Group</td>
+            <td class="num">1,555</td>
+            <td class="num">296</td>
+            <td class="num">264</td>
+            <td class="num">82.0%</td>
+            <td class="num">210</td>
+          </tr>
+          <tr>
+            <td><code>kompas.com</code></td>
+            <td>KG Media (ID)</td>
+            <td class="num">11,520</td>
+            <td class="num">6,300</td>
+            <td class="num">2,063</td>
+            <td class="num">81.5%</td>
+            <td class="num">507</td>
+          </tr>
+          <tr class="row-gold">
+            <td><code>straitstimes.com</code></td>
+            <td>SPH Media (SG Gold)</td>
+            <td class="num">182</td>
+            <td class="num">0</td>
+            <td class="num">65</td>
+            <td class="num">64.3%</td>
+            <td class="num">67</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ==================== SPREAD 4: REGIONAL COMPETITOR INTELLIGENCE ==================== -->
+    <section class="spread" id="spread-4">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">Market &amp; Competitor Teardown</p>
+          <h2>Regional Competitor Intelligence &amp; Karangkraf's Asymmetric Wedge</h2>
+        </div>
+        <div class="spread-tag">5 Regional Benchmarks &middot; Malaysia, Indonesia &amp; Singapore</div>
+      </div>
+
+      <div class="market-anchor">
+        <strong>Q1 2026 Malaysia Digital ADEX Anchor (MDA / MSA / MAA):</strong> Digital adex grew <strong>+28.6% YoY to RM442M</strong> reported (<strong>~RM736.5M</strong> market view), led by Social (<strong>44.5%</strong>), Video (<strong>27.2%</strong>), Display (<strong>12%&ndash;14%</strong>), and <strong>68%&ndash;73%</strong> programmatic penetration.
+      </div>
+
+      <table>
+        <colgroup>
+          <col style="width: 15%;">
+          <col style="width: 21%;">
+          <col style="width: 22%;">
+          <col style="width: 20%;">
+          <col style="width: 22%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Competitor</th>
+            <th>Operating Model</th>
+            <th>Signature AdOps / Data Weapon</th>
+            <th>Playbook to Adopt</th>
+            <th>Karangkraf Asymmetric Wedge</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>REV Media Group</strong><br><span style="color:var(--ink-muted); font-size:8.2pt;">Media Prima</span></td>
+            <td>High-reach digital conglomerate spanning SAYS, OhBulan, Vocket, Berita Harian, and Harian Metro (~80%+ digital reach claim).</td>
+            <td>REV ID SSO stitched across 30+ sites, Wowshop, Jom Heboh &amp; Big Tree DOOH, paired with REV Ad Manager (RAM) AI self-serve for SMEs.</td>
+            <td>Build unified SSO identity graph (<strong>Karangkraf ID</strong>) and Phase-2 Halal SME self-serve ad manager capturing direct SME ringgits.</td>
+            <td>REV relies on viral/tabloid volume and reseller-heavy pipes (<code>says.com</code> 82% reseller). Karangkraf owns higher editorial trust, Islamic authority &amp; D2C book/Quran commerce.</td>
+          </tr>
+          <tr>
+            <td><strong>Astro Malaysia &amp; seeNI JV</strong><br><span style="color:var(--ink-muted); font-size:8.2pt;">51% Astro / 49% KK</span></td>
+            <td>Pay-TV, Sooka/Astro Go streaming, Astro Awani, vernacular radio, plus 51% stake in seeNI (rebranded from Nu Ideaktiv in Oct 2026).</td>
+            <td>Household login telemetry enabling Addressable CTV, dynamic audio insertion, and lifestyle reach across Mingguan Wanita, Pa&amp;Ma, Nona &amp; Remaja.</td>
+            <td>Treat Karangkraf's 49% <strong>seeNI</strong> stake as a strategic data clean-room partner rather than a siloed subsidiary.</td>
+            <td>Karangkraf controls Malay daily news frequency (<em>Sinar Harian</em>) and physical/D2C book retail funnel (Karangkraf Mall + PBAKL) that Astro lacks.</td>
+          </tr>
+          <tr>
+            <td><strong>Star Media Group</strong><br><span style="color:var(--ink-muted); font-size:8.2pt;">Malaysia English</span></td>
+            <td>Malaysia's premier English daily (<em>The Star</em>) focusing on corporate, StarBiz, and affluent urban readership.</td>
+            <td>Clean 0-duplicate <code>ads.txt</code> (3,588 lines), aggressive Private Marketplace (PMP) floor discipline, and deterministic contextual taxonomy.</td>
+            <td>Enforce strict PMP floor discipline, zero duplicate SPO lines, and contextual category packages for Tier-1 enterprise buyers.</td>
+            <td>The Star skews urban English; Karangkraf dominates mass Bahasa Malaysia + heartland + English <em>Sinar Daily</em> bilingual reach.</td>
+          </tr>
+          <tr>
+            <td><strong>KG Media / Kompas</strong><br><span style="color:var(--ink-muted); font-size:8.2pt;">Indonesia</span></td>
+            <td>Indonesia's largest multi-platform media, book publishing (Gramedia), research, and events conglomerate.</td>
+            <td>Successful paid journalism paywall (<em>Kompas.id</em>) alongside 100+ web property SSO first-party data.</td>
+            <td>Mirror KG Media's dual engine: link book publishing + journalism + events into one authenticated subscription &amp; 1P flywheel.</td>
+            <td>KG Media carries heavy legacy <code>ads.txt</code> bloat (11,520 lines, 6,300 dupes). Karangkraf can leapfrog on AdOps cleanliness and MY-BN-SG Islamic verticals.</td>
+          </tr>
+          <tr>
+            <td><strong>SPH Media</strong><br><span style="color:var(--ink-muted); font-size:8.2pt;">Singapore</span></td>
+            <td>Public-trust restructured media publisher operating <em>The Straits Times</em>, <em>Lianhe Zaobao</em>, and <em>Berita Harian (SG)</em>.</td>
+            <td>Regional gold-standard SPO hygiene: <code>straitstimes.com</code> runs just 182 lines, 0 dupes, 67 SSPs, 64.3% reseller share, protecting CPMs.</td>
+            <td>Use SPH Media's 182-line <code>ads.txt</code> discipline as Karangkraf's target north star for <strong>Project CleanPipe</strong>.</td>
+            <td>SPH operates inside a mature city-state ceiling; Karangkraf has high-growth Malaysian youth, Halal SME &amp; cross-border Nusantara headroom.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ==================== SPREAD 5: FIVE-PILLAR FUTURE STRATEGY ==================== -->
+    <section class="spread" id="spread-5">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">2027&ndash;2028 Strategic Masterplan</p>
+          <h2>Five Pillars to Make Karangkraf Southeast Asia's #1 Malay Media-Commerce Leader</h2>
+        </div>
+        <div class="spread-tag">Sequenced So Each Phase Self-Funds the Next</div>
+      </div>
+
+      <div class="pillar-top">
+        <article class="pillar-card">
+          <div class="pillar-meta">Pillar 1 &middot; Days 1&ndash;45</div>
+          <h3>Project CleanPipe: Programmatic &amp; UX Reset</h3>
+          <ul class="clean-list">
+            <li>Eliminate unsolicited Shopee affiliate pop-unders immediately via AnyMind &amp; GAM blocklists.</li>
+            <li>Prune <code>ads.txt</code> from 7,854&ndash;9,877 lines to <strong>&lt;400 deduplicated</strong> direct-first &amp; select reseller paths.</li>
+            <li>Consolidate 17 article GPT slots into <strong>8 viewability-first, lazy-loaded</strong> units with &le;800ms Prebid timeouts.</li>
+            <li>Deploy geo-tiered GAM Unified Pricing Rules (Klang Valley, Tier-2 States, SG/BN/ID diaspora).</li>
+          </ul>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-meta">Pillar 2 &middot; Months 2&ndash;5</div>
+          <h3>Karangkraf ID &amp; PDPA 2024/2026 Graph</h3>
+          <ul class="clean-list">
+            <li>Stitch Netcore Smartech, Google One Tap, Sinar Premium, SinarLife App &amp; Karangkraf Mall into hashed <strong>Karangkraf ID &rarr; GAM PPID</strong>.</li>
+            <li>Embed PDPA Amendment 2024/2026 governance: granular CMP consent, DPO audit logs, vendor DPAs &amp; 72h breach telemetry.</li>
+            <li>Build privacy-safe clean-room bridge with 49%-owned <strong>seeNI</strong> (Mingguan Wanita, Pa&amp;Ma, Nona, Remaja).</li>
+            <li>Package 6 vertical 1P PMPs: Islamic Finance, Halal F&amp;B, Parenting, Auto/Telco, Travel/Umrah, Govt/GLC.</li>
+          </ul>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-meta">Pillar 3 &middot; Months 2&ndash;8</div>
+          <h3>Karangkraf Ads &amp; Halal SME Self-Serve</h3>
+          <ul class="clean-list">
+            <li>Rebuild broken <code>advertising.karangkraf.com</code> within 45 days featuring live reach metrics, 2027 rate cards &amp; <em>seeNI</em> case studies.</li>
+            <li>Launch interactive RFP &amp; audience-estimator tool for agency planners aligned to Q1 2026 Social + Video demand.</li>
+            <li>Phase 2: Roll out self-serve SME ad manager targeting Malaysia's Halal F&amp;B, Modest Fashion &amp; EdTech SMEs with automated BM creatives.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="pillar-bottom">
+        <article class="pillar-card" style="border-top-color: var(--signal-emerald);">
+          <div class="pillar-meta" style="color: var(--signal-emerald);">Pillar 4 &middot; Months 4&ndash;10</div>
+          <h3>Karangkraf Plus Media-to-Commerce Flywheel</h3>
+          <ul class="clean-list">
+            <li>Evolve Sinar Premium (RM71.90/yr base) into <strong>Karangkraf Plus</strong>: ad-free news + Karangkraf Mall rebates + PBAKL fast-track + <em>My #QuranTime</em> digital access.</li>
+            <li>Embed contextual native commerce widgets (Alaf 21 novels, Karya Bestari Al-Qurans, Buku Prima) directly inside matching SinarPlus &amp; Sinar Bestari articles.</li>
+            <li>Connect BookTok / TikTok Shop &amp; Shopee campaign UTMs back into BigQuery for true net-cash ROAS attribution.</li>
+          </ul>
+        </article>
+
+        <article class="pillar-card" style="border-top-color: var(--signal-emerald);">
+          <div class="pillar-meta" style="color: var(--signal-emerald);">Pillar 5 &middot; Months 6&ndash;12</div>
+          <h3>Nusantara Scale &amp; AI Search (GEO/AEO) Authority</h3>
+          <ul class="clean-list">
+            <li>Ship structured <code>/llms.txt</code>, clean HTTPS schema markup, and unbranded Bahasa Malaysia + English AEO benchmarks across ChatGPT, Perplexity &amp; Gemini.</li>
+            <li>Package <em>World #QuranHour</em> and <em>Sinar Daily</em> ASEAN desks as cross-border sponsorships spanning Malaysia, Brunei, Singapore &amp; Indonesia.</li>
+            <li>Monetize verified factual journalism AI licensing feeds while blocking uncredited automated scrapers via clean <code>robots.txt</code> rules.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="disclosure">
+        <strong>Zero-Waste Investment Thesis:</strong> Pillars 1&ndash;3 execute primarily on software Karangkraf already pays for (GAM, AnyMind Prebid, Pubstack, Netcore Smartech, Google One Tap, ID5), pairing them with open-source/free-tier tooling (<code>dbt-core</code>, Looker Studio, BigQuery) so incremental yield funds subsequent commerce and ASEAN expansion.
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 6: MODELED FINANCIAL IMPACT & ARCHITECTURE ==================== -->
+    <section class="spread" id="spread-6">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">Illustrative Yield Model &amp; Systems Blueprint</p>
+          <h2>Modeled Financial Impact &amp; Unified 5-Layer Architecture</h2>
+        </div>
+        <div class="spread-tag">Exact <code>src/app.js</code> Formula (3.0 Viewable Slots/PV)</div>
+      </div>
+
+      <div class="grid-sim-arch">
+        <div style="display:flex; flex-direction:column; gap:8px; min-width:0;">
+          <table>
+            <colgroup>
+              <col style="width: 34%;">
+              <col style="width: 22%;">
+              <col style="width: 22%;">
+              <col style="width: 22%;">
+            </colgroup>
+            <thead>
+              <tr>
+                <th>Model Input / Output</th>
+                <th class="num">Conservative</th>
+                <th class="num">Base Case</th>
+                <th class="num">Stretch</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monthly Network Pageviews</td>
+                <td class="num">18.0M</td>
+                <td class="num"><strong>22.0M</strong></td>
+                <td class="num">32.0M</td>
+              </tr>
+              <tr>
+                <td>Baseline Display eCPM</td>
+                <td class="num">RM 3.50</td>
+                <td class="num"><strong>RM 4.20</strong></td>
+                <td class="num">RM 5.00</td>
+              </tr>
+              <tr>
+                <td>SPO + Viewability eCPM Lift</td>
+                <td class="num">+15%</td>
+                <td class="num"><strong>+24%</strong></td>
+                <td class="num">+32%</td>
+              </tr>
+              <tr>
+                <td>Karangkraf ID Auth Share (+38% PMP)</td>
+                <td class="num">10%</td>
+                <td class="num"><strong>18%</strong></td>
+                <td class="num">28%</td>
+              </tr>
+              <tr>
+                <td>Karangkraf Plus Subs (RM71.90/yr)</td>
+                <td class="num">10,000</td>
+                <td class="num"><strong>20,000</strong></td>
+                <td class="num">45,000</td>
+              </tr>
+              <tr>
+                <td>Mall &amp; Retail Media Uplift</td>
+                <td class="num">RM 1.20M</td>
+                <td class="num"><strong>RM 2.40M</strong></td>
+                <td class="num">RM 5.50M</td>
+              </tr>
+              <tr>
+                <td>Programmatic + 1P Annual Uplift</td>
+                <td class="num">RM 439.3K</td>
+                <td class="num"><strong>RM 1.08M</strong></td>
+                <td class="num">RM 2.65M</td>
+              </tr>
+              <tr>
+                <td>Subs + Mall Annual Uplift</td>
+                <td class="num">RM 1.92M</td>
+                <td class="num"><strong>RM 3.84M</strong></td>
+                <td class="num">RM 8.74M</td>
+              </tr>
+              <tr>
+                <td>Effective Page RPM Shift</td>
+                <td class="num">10.50 &rarr; 12.53</td>
+                <td class="num"><strong>12.60 &rarr; 16.69</strong></td>
+                <td class="num">15.00 &rarr; 21.91</td>
+              </tr>
+              <tr class="row-gold">
+                <td><strong>Total Annual Incremental Uplift</strong></td>
+                <td class="num"><strong>RM 2.36M</strong></td>
+                <td class="num" style="color:var(--brand-crimson);"><strong>RM 4.92M</strong></td>
+                <td class="num"><strong>RM 11.39M</strong></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="chart-box" style="padding:7px 10px;">
+            <svg viewBox="0 0 480 124" role="img" aria-label="Base Case RM 4.92M Annual Incremental Revenue Breakdown">
+              <text x="4" y="13" font-size="10" font-weight="700" fill="#555C65">BASE CASE BREAKDOWN (RM 4.92M ANNUAL UPLIFT)</text>
+              <!-- Max = 4.92M -> 230px bar width starting at x=165 -->
+              <text x="158" y="34" text-anchor="end" font-size="10.5" font-weight="600" fill="#111315">SPO &amp; Viewability Lift</text>
+              <rect x="165" y="23" width="230" height="14" rx="2" fill="#F2EFE9" />
+              <rect x="165" y="23" width="37.3" height="14" rx="2" fill="#3E444D" />
+              <text x="208" y="34" font-size="10.5" font-weight="700" fill="#111315">RM 798.3K</text>
+
+              <text x="158" y="55" text-anchor="end" font-size="10.5" font-weight="600" fill="#111315">Karangkraf ID 1P PMP</text>
+              <rect x="165" y="44" width="230" height="14" rx="2" fill="#F2EFE9" />
+              <rect x="165" y="44" width="13.2" height="14" rx="2" fill="#A81A1A" />
+              <text x="184" y="55" font-size="10.5" font-weight="700" fill="#A81A1A">RM 282.1K</text>
+
+              <text x="158" y="76" text-anchor="end" font-size="10.5" font-weight="600" fill="#111315">Karangkraf Plus Subs</text>
+              <rect x="165" y="65" width="230" height="14" rx="2" fill="#F2EFE9" />
+              <rect x="165" y="65" width="67.2" height="14" rx="2" fill="#9A4809" />
+              <text x="238" y="76" font-size="10.5" font-weight="700" fill="#9A4809">RM 1.44M</text>
+
+              <text x="158" y="97" text-anchor="end" font-size="10.5" font-weight="600" fill="#111315">Mall &amp; Retail Media</text>
+              <rect x="165" y="86" width="230" height="14" rx="2" fill="#F2EFE9" />
+              <rect x="165" y="86" width="112.2" height="14" rx="2" fill="#0F6E66" />
+              <text x="283" y="97" font-size="10.5" font-weight="700" fill="#0F6E66">RM 2.40M</text>
+
+              <text x="158" y="118" text-anchor="end" font-size="10.5" font-weight="700" fill="#111315">Total Base Case Uplift</text>
+              <rect x="165" y="107" width="230" height="14" rx="2" fill="#14171A" />
+              <text x="402" y="118" font-size="10.5" font-weight="700" fill="#111315">RM 4.92M</text>
+            </svg>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; justify-content:space-between; min-width:0;">
+          <div class="arch-row">
+            <div class="arch-title">LAYER 1 &middot; AUDIENCE TOUCHPOINTS</div>
+            <p class="arch-text"><strong>Retained:</strong> Sinar Harian, Sinar Daily, SinarPlus, Sinar Bestari, Karangkraf Mall, SinarLife App, 49% seeNI portals.<br><strong>Glue Added:</strong> Standardized UTM governance, unified cross-domain GA4, contextual commerce embeds.</p>
+            <div class="arch-sla">Owner: Editorial Product + Web Engineering &middot; SLA: 99.9% tag parity</div>
+          </div>
+
+          <div class="arch-row" style="background-color: var(--brand-crimson-soft);">
+            <div class="arch-title">LAYER 2 &middot; PDPA CMP &amp; KARANGKRAF ID GRAPH</div>
+            <p class="arch-text"><strong>Retained:</strong> Netcore Smartech + Hansel CDP, Google One Tap GSI, ID5, Sinar Premium &amp; Mall logins.<br><strong>Glue Added:</strong> PDPA 2024/2026 CMP, hashed Karangkraf ID, GAM PPID transmission, seeNI clean-room overlap.</p>
+            <div class="arch-sla">Owner: Data Analyst + DPO / Legal &middot; SLA: 100% consent-gated activation</div>
+          </div>
+
+          <div class="arch-row">
+            <div class="arch-title">LAYER 3 &middot; PROGRAMMATIC YIELD &amp; AD QUALITY</div>
+            <p class="arch-text"><strong>Retained:</strong> Google Ad Manager (GAM), AnyMind Prebid wrapper, Pubstack, Sparteo, Vidoomy, FreeWheel.<br><strong>Glue Added:</strong> &lt;400-line <code>ads.txt</code>, zero pop-unders, 8 lazy slots, &le;800ms timeout cap, geo-tiered UPR floors.</p>
+            <div class="arch-sla">Owner: Digital Ad Operations &middot; SLA: Active View &ge;70%, Discrepancy &lt;5%</div>
+          </div>
+
+          <div class="arch-row arch-row--emerald">
+            <div class="arch-title">LAYER 4 &middot; BIGQUERY + DBT REVENUE WAREHOUSE</div>
+            <p class="arch-text"><strong>Retained:</strong> Newsroom BI events, Microsoft Clarity behavior data, raw GAM &amp; SSP CSV/API exports.<br><strong>Glue Added:</strong> Daily BigQuery ingestion modeled with <code>dbt-core</code> SQL tests joining AdX/Prebid, GA4, Subs &amp; Mall orders.</p>
+            <div class="arch-sla">Owner: Data Analyst &middot; SLA: Daily 08:30 MYT Slack/Email health digest</div>
+          </div>
+
+          <div class="arch-row arch-row--dark">
+            <div class="arch-title">LAYER 5 &middot; COMMERCIAL &amp; EXECUTIVE ACTIVATION</div>
+            <p class="arch-text"><strong>Retained:</strong> Direct sales (<code>advertising@sinarharian.com.my</code>), Sinar Premium tiers (RM7.90&ndash;RM205.90), Shopee/TikTok Shop.<br><strong>Glue Added:</strong> Rebuilt <code>advertising.karangkraf.com</code>, 6x 1P PMPs, Karangkraf Plus, Looker KPI suite &amp; <code>/llms.txt</code>.</p>
+            <div class="arch-sla">Owner: AdOps + Commercial + Management &middot; SLA: Weekly yield &amp; ROAS review</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 7: OSS STACK & PRJ-01 TO PRJ-06 ==================== -->
+    <section class="spread" id="spread-7">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">Open-Source Engineering &amp; Proven Zero-Cost Builds</p>
+          <h2>Open-Source AdOps Stack &amp; Working MarTech Systems (PRJ-01 to PRJ-06)</h2>
+        </div>
+        <div class="spread-tag">RM 0/month Middleware &middot; faiz-martech-portfolio.pages.dev</div>
+      </div>
+
+      <table>
+        <colgroup>
+          <col style="width: 23%;">
+          <col style="width: 25%;">
+          <col style="width: 30%;">
+          <col style="width: 22%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Repository / Framework</th>
+            <th>Core Methodology</th>
+            <th>Karangkraf Operational Application</th>
+            <th>Target Outcome</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>prebid/Prebid.js &amp; PBS</strong></td>
+            <td>Hybrid client + S2S header bidding wrapper, &le;800ms timeout governance, 1P <code>ortb2</code> modules</td>
+            <td>Supplement AnyMind wrapper telemetry with strict bidder pruning, lazy-load <code>fetchMarginPercent</code>, and GAM <code>PPID</code> + ID5</td>
+            <td>Lower mobile latency, 70%+ Active View, less wasted bid load</td>
+          </tr>
+          <tr>
+            <td><strong>dbt-labs/dbt-core</strong></td>
+            <td>Version-controlled SQL transforms, automated data quality tests, lineage graphs</td>
+            <td>Model unified daily revenue joining GAM, Prebid/Pubstack, GA4, Netcore &amp; Karangkraf Mall orders in BigQuery</td>
+            <td>End manual CSV merges; catch &gt;5% SSP billing gaps daily</td>
+          </tr>
+          <tr>
+            <td><strong>graphed-inc/marketing-skills (OpenAEO)</strong></td>
+            <td>AI Search (GEO/AEO) visibility audits, <code>/llms.txt</code> indexing &amp; prompt tracking</td>
+            <td>Ship structured <code>/llms.txt</code> on Sinar Harian, Sinar Daily &amp; Mall; benchmark AI citations for Malay/Islamic queries</td>
+            <td>Capture zero-click AI citations &amp; protect licensing</td>
+          </tr>
+          <tr>
+            <td><strong>indranilbanerjee/digital-marketing-pro</strong></td>
+            <td>Multi-dimensional SEO/GEO audits, competitor telemetry, structured growth reporting</td>
+            <td>Automate weekly editorial SEO/AEO scorecards and B2B advertiser proof-of-performance packs for sales</td>
+            <td>Cut agency RFP turnaround from days to hours</td>
+          </tr>
+          <tr>
+            <td><strong>Ditectrev Growth Engine</strong></td>
+            <td>5-stage lifecycle funnel: Attract &rarr; Engage &rarr; Convert &rarr; Retain &rarr; Expand</td>
+            <td>Link Sinar Harian news &rarr; Sinar Daily/Newsletter &rarr; Karangkraf ID &rarr; Sinar Premium + Mall repeat basket</td>
+            <td>Convert anonymous readers into multi-product LTV users</td>
+          </tr>
+          <tr>
+            <td><strong>ds4cabs/AwesomeMarketing</strong></td>
+            <td>SWOT/PESTLE positioning, segmentation matrices, attribution analytics</td>
+            <td>Standardize 6 vertical PMP personas (Islamic Finance, Halal F&amp;B, Parenting, Auto, Umrah/Travel, Govt/GLC)</td>
+            <td>Command +38% to +55% PMP CPM premiums over open market</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div>
+        <h3 style="font-size:12pt; margin-bottom:6px;">Direct Mapping: How Mohd Faiz's Working Zero-Cost Systems (PRJ-01 to PRJ-06) Support Karangkraf</h3>
+        <div class="grid-2">
+          <div class="prj-card">
+            <strong>PRJ-02: Broken-Link &amp; Net POAS Monitor</strong>
+            Hourly HTTP 404/500 crawler directly adapts to catch broken <code>advertising.karangkraf.com</code> assets (HTTP 522 / Azure Blob) and dead article/campaign links before media buyers encounter them.
+          </div>
+          <div class="prj-card">
+            <strong>PRJ-05: TikTok Shop &amp; Shopee Settlement Ledger</strong>
+            7-tab RM 0.00 variance ledger adapts immediately to reconcile <em>Karangkraf Mall</em>, BookTok, and Shopee net cash after platform fees, vouchers, SST 8%, and RTS returns.
+          </div>
+          <div class="prj-card">
+            <strong>PRJ-06: Attribution Deduplication Engine</strong>
+            Detects +60.8% platform over-claiming against bank-settled cash; adapts to triangulate GAM, GA4, Meta, and TikTok reports against actual Sinar Premium &amp; Mall cash receipts.
+          </div>
+          <div class="prj-card">
+            <strong>PRJ-01 &amp; PRJ-04: Sub-10s B2B Lead Router &amp; WhatsApp CAPI</strong>
+            RM 0/month webhook corporate-domain qualifier and 7-day Meta Messaging CAPI loop; adapts to route <code>advertising.karangkraf.com</code> agency RFPs and attribute WhatsApp sales.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 8: CANDIDATE FIT & 30-60-90 PLAN ==================== -->
+    <section class="spread" id="spread-8">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">Honest Capability Fit &amp; Execution Contract</p>
+          <h2>Candidate Fit &amp; 30-60-90 Day Ramp Plan (Executive: Data Analyst &amp; Digital AdOps)</h2>
+        </div>
+        <div class="spread-tag">Shadow-First Governance &middot; Zero-Risk Week-1 Value</div>
+      </div>
+
+      <div class="grid-2">
+        <article class="cap-card">
+          <h3>Proven Day-1 Strengths (Transferable &amp; Verified)</h3>
+          <ul class="clean-list">
+            <li><strong>Audit-Grade Data &amp; SOP Rigor:</strong> Clinical Research Nurse (Illingworth Research Group: strict protocol compliance, zero-falsification data governance) &amp; HSEQ Executive (Swift &amp; MISC Integrated Logistics, Kaneka Malaysia: SOP design, SLA auditing) built for PDPA 2024/2026 &amp; discrepancy-free AdOps reporting.</li>
+            <li><strong>Certified Analytics &amp; MarTech Execution:</strong> JPK SKM Tahap 3 Operasi Pemasaran Digital (<em>Terampil</em>, Oct 2026), 6 Google-Coursera certificates (<strong>99.37%</strong> in Marketing Analytics &amp; Measurement), and 6 working automation builds (<code>PRJ-01</code>&ndash;<code>PRJ-06</code>).</li>
+            <li><strong>Malay-Market Short-Form Content Fluency:</strong> Active TikTok Affiliate creator (<code>@pesanpesan_exhort</code>: 10s/15s/30s BM conversion hooks) and hands-on SME digital marketing since Oct 2021.</li>
+          </ul>
+        </article>
+
+        <article class="cap-card cap-card--amber">
+          <h3>Candid Learning Curve &amp; Shadow-First Commitment</h3>
+          <ul class="clean-list">
+            <li><strong>Transparent Career-Transition Honesty:</strong> I am newer to formal corporate media publishing and do not claim prior solo tenure running enterprise GAM 360 or high-traffic Prebid wrappers; I study fast and validate every assumption against live telemetry.</li>
+            <li><strong>Weeks 1&ndash;2 Shadow-First Discipline:</strong> I will shadow Senior AdOps, Commercial, Editorial, IT, and DPO leads to master Karangkraf's AnyMind, GAM, Netcore, and change-control SOPs before modifying any live production ad tags.</li>
+            <li><strong>Zero-Risk Reversible Early Output:</strong> All initial deliverables (<code>ads.txt</code> diffs, HTTP 404/522 crawlers, Looker Studio/BigQuery sheets, PDPA pixel register) are non-destructive and peer-reviewed.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="grid-3" style="flex:1; min-height:0;">
+        <div class="horizon-col">
+          <h3>Days 1&ndash;30: Shadow, Audit &amp; Hygiene</h3>
+          <div class="task-item">
+            <strong>Log &amp; Escalate Pop-Under Repro</strong>
+            Shadow Senior AdOps to document Shopee redirect tags with AnyMind AM on article/Premium routes.
+            <span class="task-exit">Exit: 0 unsolicited popups</span>
+          </div>
+          <div class="task-item">
+            <strong>Prepare Clean <code>ads.txt</code> Diff Sheet</strong>
+            Produce deduplicated &lt;400-line candidate file &amp; flag dead Sharethrough/Topics errors for sign-off.
+            <span class="task-exit">Exit: Approved clean diff</span>
+          </div>
+          <div class="task-item">
+            <strong>Deploy Link Monitor &amp; Yield Sheet</strong>
+            Adapt <code>PRJ-02</code> HTTP 404/522 crawler and build GA4 + GAM + Pubstack daily Looker/BigQuery baseline.
+            <span class="task-exit">Exit: Daily morning digest</span>
+          </div>
+          <div class="task-item">
+            <strong>Compile PDPA 2024/2026 Register</strong>
+            Inventory Netcore, Clarity, ID5, TikTok &amp; Meta pixels across portals for DPO review.
+            <span class="task-exit">Exit: Audit-ready register</span>
+          </div>
+        </div>
+
+        <div class="horizon-col">
+          <h3>Days 31&ndash;60: Co-Execute Fixes</h3>
+          <div class="task-item">
+            <strong>Support 8-Slot Lazy-Load A/B Tests</strong>
+            Track Active View, Prebid latency (&le;800ms), and geo-tiered UPR eCPM lift with Senior AdOps &amp; Product.
+            <span class="task-exit">Exit: Active View &ge;68%</span>
+          </div>
+          <div class="task-item">
+            <strong>QA <code>advertising.karangkraf.com</code></strong>
+            Deliver 2027 reach packs, broken-asset QA list &amp; updated <em>seeNI</em> copy to support Sales &amp; Web relaunch.
+            <span class="task-exit">Exit: 0 broken portal assets</span>
+          </div>
+          <div class="task-item">
+            <strong>Assist Karangkraf ID &amp; PPID Mapping</strong>
+            Work with Engineering to map Google One Tap, Netcore &amp; Sinar Premium IDs into hashed GAM PPID specs.
+            <span class="task-exit">Exit: 10%+ pilot match rate</span>
+          </div>
+          <div class="task-item">
+            <strong>Draft <code>/llms.txt</code> &amp; Clean Sitemaps</strong>
+            Prepare curated <code>/llms.txt</code> and cleaned <code>robots.txt</code> (drop retired grapeshot, add Sitemap) for SEO/IT.
+            <span class="task-exit">Exit: HTTP 200 validated</span>
+          </div>
+        </div>
+
+        <div class="horizon-col">
+          <h3>Days 61&ndash;90: Scale ROI &amp; SOPs</h3>
+          <div class="task-item">
+            <strong>Package 6 Vertical 1P PMPs</strong>
+            Deliver audience sizing, delivery pacing &amp; post-campaign wraps for Commercial Sales PMP pitches.
+            <span class="task-exit">Exit: First 5 agency PMP bookings</span>
+          </div>
+          <div class="task-item">
+            <strong>Reconcile BookTok, Shopee &amp; Mall</strong>
+            Adapt <code>PRJ-05</code>/<code>PRJ-06</code> zero-variance ledgers for Karangkraf Mall &amp; Grup Buku editorial UTMs.
+            <span class="task-exit">Exit: Weekly net-cash ROAS log</span>
+          </div>
+          <div class="task-item">
+            <strong>Support seeNI Clean-Room Insights</strong>
+            Assist overlap modeling with Astro's <em>seeNI</em> verticals (Mingguan Wanita, Pa&amp;Ma, Nona) &amp; anomaly alerts.
+            <span class="task-exit">Exit: Joint Q3 media insights</span>
+          </div>
+          <div class="task-item">
+            <strong>Model Karangkraf Plus &amp; SOPs</strong>
+            Run Sinar Premium + Mall bundle sensitivity model and document repeatable AdOps &amp; QA SOPs.
+            <span class="task-exit">Exit: Approved Q3 pricing spec</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPREAD 9: 2027 ROADMAP & VERIFIED SOURCES ==================== -->
+    <section class="spread" id="spread-9">
+      <div class="spread-head">
+        <div>
+          <p class="kicker">12-Month Regional Trajectory &amp; Reproducibility</p>
+          <h2>2027 Quarterly Roadmap &amp; Verified Audit Sources</h2>
+        </div>
+        <div class="spread-tag">Q1&ndash;Q4 Execution Gates &middot; Direct Links</div>
+      </div>
+
+      <table>
+        <colgroup>
+          <col style="width: 11%;">
+          <col style="width: 21%;">
+          <col style="width: 44%;">
+          <col style="width: 24%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Quarter</th>
+            <th>Strategic Theme</th>
+            <th>Key Deliverables</th>
+            <th>Success Gate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Q1 2027</strong></td>
+            <td>Core Hygiene &amp; B2B Reset</td>
+            <td>CleanPipe SPO (&lt;400 <code>ads.txt</code> lines), zero affiliate pop-unders, 8-slot lazy load, unified BigQuery + dbt AdOps warehouse, relaunched <code>advertising.karangkraf.com</code></td>
+            <td>Active View &ge;68%; &ge;18% eCPM lift; 0 broken portal assets</td>
+          </tr>
+          <tr>
+            <td><strong>Q2 2027</strong></td>
+            <td>Identity Graph &amp; 1P PMPs</td>
+            <td>Karangkraf ID SSO + GAM PPID live across Sinar + Mall + App; PDPA DPO consent center; 6 vertical 1P PMPs; <em>seeNI</em> clean-room bridge; <code>/llms.txt</code> AEO baseline</td>
+            <td>15%+ authenticated impressions; +38% PMP CPM premium</td>
+          </tr>
+          <tr>
+            <td><strong>Q3 2027</strong></td>
+            <td>Commerce &amp; SME Self-Serve</td>
+            <td>Launch <strong>Karangkraf Plus</strong> bundle (Sinar Premium + Mall + PBAKL); Halal SME self-serve ad manager pilot; contextual book/Al-Quran cards inside editorial</td>
+            <td>20K+ paid Plus members; positive SME recurring ROAS</td>
+          </tr>
+          <tr>
+            <td><strong>Q4 2027</strong></td>
+            <td>Nusantara &amp; AEO Leadership</td>
+            <td>Cross-border ASEAN sponsorships around <em>World #QuranHour</em> &amp; <em>Sinar Daily</em>; Bahasa Malaysia + English AI Search citation leadership; automated yield optimization</td>
+            <td>#1 Malay digital publisher RPM &amp; authenticated reach benchmark</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="font-size:11pt; margin-bottom:5px;">Live Forensic Endpoints (Verified 8 Dec 2026)</h3>
+          <ul class="clean-list">
+            <li><strong>Group &amp; Media Kit:</strong> <code>karangkraf.com</code> (WordPress 7.1.5, GA4 <code>G-1GZ4RC9CZ1</code>, Netcore Smartech/Hansel, Meta Pixel <code>1659452824068016</code>, Innity, Comscore) &amp; <code>advertising.karangkraf.com</code> (GA4 <code>G-4XQVP7W437</code>).</li>
+            <li><strong>News &amp; Commerce:</strong> <code>sinarharian.com.my</code> (7 homepage / 17 article GPT slots, AnyMind Prebid, Pubstack, Sparteo, Vidoomy, GliaCloud, ID5, Newsroom BI, Clarity, iZooto, TikTok Pixel), <code>karangkrafmall.com</code>, <code>sinardaily.my</code>, <code>mingguanwanita.my</code>, <code>rasa.my</code>.</li>
+            <li><strong>10-Domain SPO &amp; Crawlers:</strong> Live HTTP fetch across all 10 <code>ads.txt</code> files plus <code>robots.txt</code> and <code>/llms.txt</code> checks.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="font-size:11pt; margin-bottom:5px;">Industry, Regulatory &amp; OSS Benchmarks</h3>
+          <ul class="clean-list">
+            <li><strong>Malaysia Digital ADEX:</strong> MDA / MSA / MAA Q1 2026 &amp; 2025 Quarterly Reports (+28.6% YoY to RM442M / ~RM736.5M view; Social 44.5%, Video 27.2%, Display 12%&ndash;14%).</li>
+            <li><strong>Publisher &amp; Corporate Context:</strong> Similarweb <code>sinarharian.com.my</code> (~7M&ndash;8.7M visits), Karangkraf 2025 rebrand under Firdaus &amp; Farah Hussamuddin, Astro/Karangkraf JV rebrand to <strong>seeNI</strong> (Oct 2026), Sinar Premium (RM7.90/mo&ndash;RM205.90/yr).</li>
+            <li><strong>Regulatory &amp; OSS:</strong> Malaysia PDPA (Amendment) Act 2024 (2025&ndash;2026: RM1M cap, DPO, 72h breach rule); Prebid.js, dbt-core, OpenAEO, Digital Growth Engine.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="closing-card">
+        <div>
+          <h3>Closing Commitment from Mohd Faiz bin Md Nordin</h3>
+          <p>Thank you to <strong>Puan Saila</strong> and the <strong>Sinar Karangkraf Hiring Team</strong> for your consideration since our 12 November interview. Even if your hiring timeline has moved forward, I hope these live findings protect Sinar Premium conversions and programmatic yield&mdash;and if an opening remains, I am ready to shadow, learn fast, and deliver measurable QA and AdOps value from Week 1.</p>
+        </div>
+        <div class="closing-links">
+          <a href="https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/">Live Interactive Strategy Deck</a>
+          <a href="https://faizrobiah4690-design.github.io/karangkraf-adops-strategy/study.html">Interactive Research Portal (study.html)</a>
+          <a href="https://faiz-martech-portfolio.pages.dev">MarTech Portfolio (PRJ-01 to PRJ-06)</a>
+          <a href="mailto:mfaiz.mdnordin@gmail.com">mfaiz.mdnordin@gmail.com &middot; 018-3904690</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
